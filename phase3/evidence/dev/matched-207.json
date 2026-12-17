@@ -1,0 +1,471 @@
+{
+  "mode": "examples",
+  "batch": 8,
+  "cap": 80,
+  "seconds": [
+    6.0870781999547035,
+    4.30571859999327,
+    4.8413119000033475
+  ],
+  "peak_mib": 1240.87158203125,
+  "prompts": "8bcebfbba89b6613ed3f356b3034ca406e07ec05a106704eb6d8993df0dac419",
+  "rows": [
+    {
+      "id": "dev-increase-0",
+      "family": "dev-increase",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P81\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":35}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-delta-0",
+      "family": "dev-delta",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":94,\"b\":35}},{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-16\",\"days\":\"$1\"}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 758
+    },
+    {
+      "id": "dev-record-0",
+      "family": "dev-record",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-16\",\"days\":35}},{\"tool\":\"search\",\"args\":{\"sku\":\"P81\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 756
+    },
+    {
+      "id": "dev-independent-0",
+      "family": "dev-independent",
+      "group": "transfer",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P81\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":157,\"b\":35}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-files-0",
+      "family": "dev-files",
+      "group": "transfer",
+      "score": {
+        "valid": false,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"D\",\"right\":\"F\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P81\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":51}}]}",
+      "tokens": 57,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-math-0",
+      "family": "dev-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":923,\"b\":35}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-increase-1",
+      "family": "dev-increase",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P82\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":36}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-delta-1",
+      "family": "dev-delta",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":94,\"b\":36}},{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-17\",\"days\":\"$1\"}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 758
+    },
+    {
+      "id": "dev-record-1",
+      "family": "dev-record",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-17\",\"days\":36}},{\"tool\":\"search\",\"args\":{\"sku\":\"P82\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 756
+    },
+    {
+      "id": "dev-independent-1",
+      "family": "dev-independent",
+      "group": "transfer",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P82\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":157,\"b\":36}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-files-1",
+      "family": "dev-files",
+      "group": "transfer",
+      "score": {
+        "valid": false,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"D\",\"right\":\"F\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P82\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":51}}]}",
+      "tokens": 57,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-math-1",
+      "family": "dev-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":923,\"b\":36}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-increase-2",
+      "family": "dev-increase",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P83\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":37}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-delta-2",
+      "family": "dev-delta",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":94,\"b\":37}},{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-18\",\"days\":\"$1\"}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 758
+    },
+    {
+      "id": "dev-record-2",
+      "family": "dev-record",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-18\",\"days\":37}},{\"tool\":\"search\",\"args\":{\"sku\":\"P83\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 756
+    },
+    {
+      "id": "dev-independent-2",
+      "family": "dev-independent",
+      "group": "transfer",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P83\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":157,\"b\":37}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-files-2",
+      "family": "dev-files",
+      "group": "transfer",
+      "score": {
+        "valid": false,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"D\",\"right\":\"F\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P83\",\"field\":\"stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"F\",\"field\":\"stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"D\",\"field\":\"stock\"}}]}",
+      "tokens": 66,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-math-2",
+      "family": "dev-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":923,\"b\":37}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-increase-3",
+      "family": "dev-increase",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":38}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-delta-3",
+      "family": "dev-delta",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":94,\"b\":38}},{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-19\",\"days\":\"$1\"}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 758
+    },
+    {
+      "id": "dev-record-3",
+      "family": "dev-record",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2047-12-19\",\"days\":38}},{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 756
+    },
+    {
+      "id": "dev-independent-3",
+      "family": "dev-independent",
+      "group": "transfer",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":157,\"b\":38}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 746
+    },
+    {
+      "id": "dev-files-3",
+      "family": "dev-files",
+      "group": "transfer",
+      "score": {
+        "valid": false,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"D\",\"right\":\"F\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"F\",\"field\":\"stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"D\",\"field\":\"stock\"}}]}",
+      "tokens": 66,
+      "capped": false,
+      "input_tokens": 742
+    },
+    {
+      "id": "dev-math-3",
+      "family": "dev-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":923,\"b\":38}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 742
+    }
+  ],
+  "model": "matched-207"
+}

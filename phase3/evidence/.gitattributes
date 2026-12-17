@@ -1,0 +1,2 @@
+# Preserve byte-level SHA-256 identity for the plan and execution records.
+*.json -text

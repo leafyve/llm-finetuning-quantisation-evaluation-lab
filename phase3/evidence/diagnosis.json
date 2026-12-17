@@ -1,0 +1,832 @@
+{
+  "inputs": {
+    "few.json": "195c139b7005dc91bdb3ac0a8ff1879d72c2ec8e250c364b663e32810123dca9",
+    "guided.json": "ddf60d94df9aabf4e98bc6872ea94bd9b7c0251c7f7dbeef33360a042880ce80",
+    "large.json": "b5274dc064b82eb67e6813e3a004a4d48b2b53f02a3ef5d3a53790af5ba0aa30",
+    "lora-matched.json": "9d9953f5d8eafb10bb8d8a7150a6f06ce53cb0fd4be64858b3d0408398b4b094",
+    "lora.json": "f5181918cfc1e7297b039db7e43d41fca3c46dcd85fbe0849ef1ae8380bab4ad",
+    "original.json": "36b0f122572c3532f92ff27ac94252f2b0bfc788008ae9dc0594e4578dd393cc",
+    "qlora-matched.json": "90c4f46a5b17f6a213106cfd195085badf5c721a98b404a664b951674d163bc0",
+    "qlora.json": "54c11092ede1b4d23242ee217559b3257e1bd801580a727a083508730dfaefc6",
+    "sft-long-matched.json": "73313e17d566472cc0331e93ac839cb5dada81188c4d93927272f228acf1346b",
+    "sft-long.json": "4d69d1a0b2d9b04776e7eedd7cd027b2bc7cd16895507457a1c2c2d281b0d876",
+    "sft-repeat.json": "ddc383df16092f5d8b3249e5a755605f0987eda3f85269727deda89caa9b1a2e"
+  },
+  "rows": [
+    {
+      "system": "few",
+      "id": "calendar-chain-0",
+      "shape": "unparsed or empty",
+      "capped": true,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "calendar-chain-1",
+      "shape": "unparsed or empty",
+      "capped": true,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "two-lookups-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "calendar-chain-2",
+      "shape": "unparsed or empty",
+      "capped": true,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "few",
+      "id": "two-lookups-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "calendar-chain-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "calendar-chain-1",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "two-lookups-1",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "calendar-chain-2",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "two-lookups-2",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "calendar-chain-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "guided",
+      "id": "two-lookups-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "calendar-chain-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "two-lookups-0",
+      "shape": "adjacent objects",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "two-lookups-1",
+      "shape": "adjacent objects",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "two-lookups-2",
+      "shape": "adjacent objects",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "large",
+      "id": "two-lookups-3",
+      "shape": "adjacent objects",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "calendar-chain-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "two-lookups-1",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "two-lookups-2",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "calendar-chain-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora-matched",
+      "id": "two-lookups-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "calendar-chain-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "two-lookups-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "lora",
+      "id": "two-lookups-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "calendar-chain-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "two-lookups-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "original",
+      "id": "two-lookups-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "calendar-chain-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "two-lookups-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora-matched",
+      "id": "two-lookups-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "calendar-chain-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "two-lookups-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "calendar-chain-1",
+      "shape": "wrong keys",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "two-lookups-1",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "calendar-chain-2",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "two-lookups-2",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "calendar-chain-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "qlora",
+      "id": "two-lookups-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "calendar-chain-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "two-lookups-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "two-lookups-1",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "calendar-chain-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long-matched",
+      "id": "two-lookups-3",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "calendar-chain-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "two-lookups-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-long",
+      "id": "two-lookups-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "calendar-chain-0",
+      "shape": "unparsed or empty",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "two-lookups-0",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "calendar-chain-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "two-lookups-1",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "calendar-chain-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "two-lookups-2",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "calendar-chain-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": false,
+      "exact": false
+    },
+    {
+      "system": "sft-repeat",
+      "id": "two-lookups-3",
+      "shape": "one tool object",
+      "capped": false,
+      "placeholder": false,
+      "valid": true,
+      "exact": false
+    }
+  ],
+  "gold_tokens": {
+    "calendar-chain-0": 46,
+    "two-lookups-0": 38,
+    "calendar-chain-1": 46,
+    "two-lookups-1": 38,
+    "calendar-chain-2": 46,
+    "two-lookups-2": 38,
+    "calendar-chain-3": 46,
+    "two-lookups-3": 38
+  },
+  "training_plans": 12,
+  "shapes": {
+    "unparsed or empty": 28,
+    "one tool object": 55,
+    "adjacent objects": 4,
+    "wrong keys": 1
+  },
+  "counts": {
+    "capped": 3,
+    "placeholder": 0,
+    "valid": 23,
+    "exact": 0
+  }
+}

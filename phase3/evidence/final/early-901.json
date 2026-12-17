@@ -1,0 +1,1236 @@
+{
+  "mode": "plan",
+  "batch": 8,
+  "cap": 80,
+  "seconds": [
+    3.492143799958285,
+    3.668052500055637,
+    3.568576799996663,
+    3.649193399993237,
+    4.33923689997755,
+    3.451576900028158,
+    3.183541000005789,
+    3.772756499995012
+  ],
+  "peak_mib": 1040.6142578125,
+  "prompts": "5c27f159039047544e12e2b639bb4f5dff8029d3d6dc507bf713f4142152b1c3",
+  "rows": [
+    {
+      "id": "replenish-0",
+      "family": "replenish",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":41}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "invoice-0",
+      "family": "invoice",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P40\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":\"$1\",\"b\":108}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "delay-0",
+      "family": "delay",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":108,\"b\":41}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-24\",\"days\":\"$1\"}}]}",
+      "tokens": 51,
+      "capped": false,
+      "input_tokens": 225
+    },
+    {
+      "id": "pickup-0",
+      "family": "pickup",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-21\",\"days\":41}},{\"tool\":\"search\",\"args\":{\"sku\":\"P40\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 219
+    },
+    {
+      "id": "stock-window-0",
+      "family": "stock-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-21\",\"days\":1}},{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"stock\"}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 224
+    },
+    {
+      "id": "price-window-0",
+      "family": "price-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P40\",\"field\":\"price\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-24\",\"days\":1}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "pair-0",
+      "family": "pair",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"hub\"}},{\"tool\":\"get\",\"args\":{\"tool\":\"get\",\"args\":{\"sku\":\"P40\",\"field\":\"stock\"}}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "same-item-0",
+      "family": "same-item",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"price stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"stock price\"}}]}",
+      "tokens": 41,
+      "capped": false,
+      "input_tokens": 210
+    },
+    {
+      "id": "two-dates-0",
+      "family": "two-dates",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-24\",\"days\":41}},{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-21\",\"days\":15}}]}",
+      "tokens": 54,
+      "capped": false,
+      "input_tokens": 233
+    },
+    {
+      "id": "bill-0",
+      "family": "bill",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":108,\"b\":41}},{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"hub\"}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "schedule-0",
+      "family": "schedule",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-21\",\"days\":41}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":108,\"b\":7}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "audit-0",
+      "family": "audit",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"A\",\"right\":\"C\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-24\",\"days\":41}}]}",
+      "tokens": 44,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "single-date-0",
+      "family": "single-date",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-21\",\"days\":108}}",
+      "tokens": 27,
+      "capped": false,
+      "input_tokens": 216
+    },
+    {
+      "id": "single-math-0",
+      "family": "single-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":108,\"b\":41}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 204
+    },
+    {
+      "id": "cascade-0",
+      "family": "cascade",
+      "group": "stress",
+      "score": {
+        "valid": true,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"stock\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-24\",\"days\":41}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "bundle-0",
+      "family": "bundle",
+      "group": "stress",
+      "score": {
+        "valid": true,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"hub\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":108,\"b\":41}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "replenish-1",
+      "family": "replenish",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":42}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "invoice-1",
+      "family": "invoice",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P20\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":\"$1\",\"b\":109}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "delay-1",
+      "family": "delay",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":109,\"b\":42}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-25\",\"days\":\"$1\"}}]}",
+      "tokens": 51,
+      "capped": false,
+      "input_tokens": 225
+    },
+    {
+      "id": "pickup-1",
+      "family": "pickup",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-22\",\"days\":42}},{\"tool\":\"search\",\"args\":{\"sku\":\"P20\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 219
+    },
+    {
+      "id": "stock-window-1",
+      "family": "stock-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-22\",\"days\":1}},{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"stock\"}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 224
+    },
+    {
+      "id": "price-window-1",
+      "family": "price-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P20\",\"field\":\"price\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-25\",\"days\":\"$1\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "pair-1",
+      "family": "pair",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"hub\"}},{\"tool\":\"get\",\"args\":{\"tool\":\"get\",\"args\":{\"sku\":\"P20\",\"field\":\"stock\"}}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "same-item-1",
+      "family": "same-item",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"price stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"stock price\"}}]}",
+      "tokens": 41,
+      "capped": false,
+      "input_tokens": 210
+    },
+    {
+      "id": "two-dates-1",
+      "family": "two-dates",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-25\",\"days\":42}},{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-22\",\"days\":15}}]}",
+      "tokens": 54,
+      "capped": false,
+      "input_tokens": 233
+    },
+    {
+      "id": "bill-1",
+      "family": "bill",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":109,\"b\":42}},{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"hub\"}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "schedule-1",
+      "family": "schedule",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-22\",\"days\":42}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":109,\"b\":7}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "audit-1",
+      "family": "audit",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"B\",\"right\":\"D\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-25\",\"days\":42}}]}",
+      "tokens": 44,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "single-date-1",
+      "family": "single-date",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-22\",\"days\":109}}",
+      "tokens": 27,
+      "capped": false,
+      "input_tokens": 216
+    },
+    {
+      "id": "single-math-1",
+      "family": "single-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":109,\"b\":42}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 204
+    },
+    {
+      "id": "cascade-1",
+      "family": "cascade",
+      "group": "stress",
+      "score": {
+        "valid": false,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":42}}],\"$1\":\"$2\"}",
+      "tokens": 48,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "bundle-1",
+      "family": "bundle",
+      "group": "stress",
+      "score": {
+        "valid": true,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"hub\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":109,\"b\":42}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "replenish-2",
+      "family": "replenish",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":43}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "invoice-2",
+      "family": "invoice",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":\"$1\",\"b\":110}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "delay-2",
+      "family": "delay",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":110,\"b\":43}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-26\",\"days\":\"$1\"}}]}",
+      "tokens": 51,
+      "capped": false,
+      "input_tokens": 225
+    },
+    {
+      "id": "pickup-2",
+      "family": "pickup",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-23\",\"days\":43}},{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 219
+    },
+    {
+      "id": "stock-window-2",
+      "family": "stock-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-23\",\"days\":1}},{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"stock\"}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 224
+    },
+    {
+      "id": "price-window-2",
+      "family": "price-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"price\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-26\",\"days\":\"$1\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "pair-2",
+      "family": "pair",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"hub\"}},{\"tool\":\"get\",\"args\":{\"tool\":\"get\",\"args\":{\"sku\":\"P10\",\"field\":\"stock\"}}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "same-item-2",
+      "family": "same-item",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"price stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"stock price\"}}]}",
+      "tokens": 41,
+      "capped": false,
+      "input_tokens": 210
+    },
+    {
+      "id": "two-dates-2",
+      "family": "two-dates",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-26\",\"days\":43}},{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-23\",\"days\":15}}]}",
+      "tokens": 54,
+      "capped": false,
+      "input_tokens": 233
+    },
+    {
+      "id": "bill-2",
+      "family": "bill",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":110,\"b\":43}},{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"hub\"}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "schedule-2",
+      "family": "schedule",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-23\",\"days\":43}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":110,\"b\":7}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "audit-2",
+      "family": "audit",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"C\",\"right\":\"E\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-26\",\"days\":43}}]}",
+      "tokens": 44,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "single-date-2",
+      "family": "single-date",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-23\",\"days\":110}}",
+      "tokens": 27,
+      "capped": false,
+      "input_tokens": 216
+    },
+    {
+      "id": "single-math-2",
+      "family": "single-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":110,\"b\":43}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 204
+    },
+    {
+      "id": "cascade-2",
+      "family": "cascade",
+      "group": "stress",
+      "score": {
+        "valid": true,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"stock\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-26\",\"days\":43}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "bundle-2",
+      "family": "bundle",
+      "group": "stress",
+      "score": {
+        "valid": true,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"hub\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":110,\"b\":43}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "replenish-3",
+      "family": "replenish",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":44}}]}",
+      "tokens": 42,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "invoice-3",
+      "family": "invoice",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"price\"}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":\"$1\",\"b\":111}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "delay-3",
+      "family": "delay",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": true,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":111,\"b\":44}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-27\",\"days\":\"$1\"}}]}",
+      "tokens": 51,
+      "capped": false,
+      "input_tokens": 225
+    },
+    {
+      "id": "pickup-3",
+      "family": "pickup",
+      "group": "known",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-24\",\"days\":44}},{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"hub\"}}]}",
+      "tokens": 46,
+      "capped": false,
+      "input_tokens": 219
+    },
+    {
+      "id": "stock-window-3",
+      "family": "stock-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-24\",\"days\":1}},{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"stock\"}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 224
+    },
+    {
+      "id": "price-window-3",
+      "family": "price-window",
+      "group": "revisited",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"price\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-27\",\"days\":1}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "pair-3",
+      "family": "pair",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"hub\"}},{\"tool\":\"get\",\"args\":{\"tool\":\"get\",\"args\":{\"sku\":\"P30\",\"field\":\"stock\"}}}]}",
+      "tokens": 45,
+      "capped": false,
+      "input_tokens": 212
+    },
+    {
+      "id": "same-item-3",
+      "family": "same-item",
+      "group": "revisited",
+      "score": {
+        "valid": false,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": false,
+        "second": true,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"price stock\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"stock\"}}]}",
+      "tokens": 40,
+      "capped": false,
+      "input_tokens": 210
+    },
+    {
+      "id": "two-dates-3",
+      "family": "two-dates",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-27\",\"days\":44}},{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-24\",\"days\":15}}]}",
+      "tokens": 54,
+      "capped": false,
+      "input_tokens": 233
+    },
+    {
+      "id": "bill-3",
+      "family": "bill",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":111,\"b\":44}},{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"hub\"}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 213
+    },
+    {
+      "id": "schedule-3",
+      "family": "schedule",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-24\",\"days\":44}},{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":111,\"b\":7}}]}",
+      "tokens": 50,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "audit-3",
+      "family": "audit",
+      "group": "novel",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": true,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"calls\":[{\"tool\":\"compare\",\"args\":{\"left\":\"D\",\"right\":\"F\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2051-02-27\",\"days\":44}}]}",
+      "tokens": 44,
+      "capped": false,
+      "input_tokens": 221
+    },
+    {
+      "id": "single-date-3",
+      "family": "single-date",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": true,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": true
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2052-12-24\",\"days\":111}}",
+      "tokens": 27,
+      "capped": false,
+      "input_tokens": 216
+    },
+    {
+      "id": "single-math-3",
+      "family": "single-math",
+      "group": "single",
+      "score": {
+        "valid": true,
+        "arity": true,
+        "tools": true,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":44,\"b\":111}}",
+      "tokens": 23,
+      "capped": false,
+      "input_tokens": 204
+    },
+    {
+      "id": "cascade-3",
+      "family": "cascade",
+      "group": "stress",
+      "score": {
+        "valid": false,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": false,
+        "second": false,
+        "reference": false,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"stock\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":\"$1\",\"b\":44}}],\"$1\":\"$2\"}",
+      "tokens": 48,
+      "capped": false,
+      "input_tokens": 222
+    },
+    {
+      "id": "bundle-3",
+      "family": "bundle",
+      "group": "stress",
+      "score": {
+        "valid": true,
+        "arity": false,
+        "tools": false,
+        "args": false,
+        "first": true,
+        "second": false,
+        "reference": null,
+        "exact": false
+      },
+      "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P50\",\"field\":\"hub\"}},{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":111,\"b\":44}}]}",
+      "tokens": 43,
+      "capped": false,
+      "input_tokens": 221
+    }
+  ],
+  "model": "early-901"
+}

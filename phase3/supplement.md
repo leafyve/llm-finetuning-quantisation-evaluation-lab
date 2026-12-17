@@ -1,0 +1,3 @@
+# Checkpoint and prompt sensitivity
+
+Registered after observing seed 207's development failures and before inspecting final scores. Keep the original primary comparisons unchanged. For each seed freeze the epoch of lowest development loss (earliest in case of tie). Score those checkpoints with the plain plan prompt on development and final data. Also run each full three-epoch adapter with the development-selected prompt to match the strongest baseline's exact input. If the selected epoch is three, reference the existing predictions. No checkpoint, seed or prompt is selected on the final results. These are secondary analyses.

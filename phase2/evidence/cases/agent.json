@@ -1,0 +1,310 @@
+[
+  {
+    "id": "agent-catalog-0",
+    "family": "agent-catalog",
+    "query": "Inventory desk request: return only the hub recorded under P10.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P10",
+          "field": "hub"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "East"
+    ]
+  },
+  {
+    "id": "agent-catalog-1",
+    "family": "agent-catalog",
+    "query": "Inventory desk request: return only the price recorded under P30.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P30",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "17"
+    ]
+  },
+  {
+    "id": "agent-catalog-2",
+    "family": "agent-catalog",
+    "query": "Inventory desk request: return only the stock recorded under P40.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P40",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "4"
+    ]
+  },
+  {
+    "id": "agent-catalog-3",
+    "family": "agent-catalog",
+    "query": "Inventory desk request: return only the price recorded under P60.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P60",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "14"
+    ]
+  },
+  {
+    "id": "agent-numbers-0",
+    "family": "agent-numbers",
+    "query": "Use the calculator with first input 562, operation subtract, second input 137.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 562,
+          "b": 137
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "425"
+    ]
+  },
+  {
+    "id": "agent-numbers-1",
+    "family": "agent-numbers",
+    "query": "Use the calculator with first input 324, operation divide, second input 108.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 324,
+          "b": 108
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "id": "agent-numbers-2",
+    "family": "agent-numbers",
+    "query": "Use the calculator with first input 417, operation add, second input 215.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 417,
+          "b": 215
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "632"
+    ]
+  },
+  {
+    "id": "agent-numbers-3",
+    "family": "agent-numbers",
+    "query": "Use the calculator with first input 142, operation multiply, second input 6.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 142,
+          "b": 6
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "852"
+    ]
+  },
+  {
+    "id": "agent-schedule-0",
+    "family": "agent-schedule",
+    "query": "The dispatch day was 2035-01-30. Delivery follows 3 days later. Which day?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2035-01-30",
+          "days": 3
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "2035-02-02"
+    ]
+  },
+  {
+    "id": "agent-schedule-1",
+    "family": "agent-schedule",
+    "query": "The dispatch day was 2036-02-28. Delivery follows 2 days later. Which day?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2036-02-28",
+          "days": 2
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "2036-03-01"
+    ]
+  },
+  {
+    "id": "agent-schedule-2",
+    "family": "agent-schedule",
+    "query": "The dispatch day was 2037-12-30. Delivery follows 4 days later. Which day?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2037-12-30",
+          "days": 4
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "2038-01-03"
+    ]
+  },
+  {
+    "id": "agent-schedule-3",
+    "family": "agent-schedule",
+    "query": "The dispatch day was 2038-06-19. Delivery follows 12 days later. Which day?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2038-06-19",
+          "days": 12
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "2038-07-01"
+    ]
+  },
+  {
+    "id": "agent-documents-0",
+    "family": "agent-documents",
+    "query": "Audit the transition between versions A and B for changed attributes.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "A",
+          "right": "B"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "cap"
+    ]
+  },
+  {
+    "id": "agent-documents-1",
+    "family": "agent-documents",
+    "query": "Audit the transition between versions B and C for changed attributes.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "B",
+          "right": "C"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "region"
+    ]
+  },
+  {
+    "id": "agent-documents-2",
+    "family": "agent-documents",
+    "query": "Audit the transition between versions C and D for changed attributes.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "C",
+          "right": "D"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "owner"
+    ]
+  },
+  {
+    "id": "agent-documents-3",
+    "family": "agent-documents",
+    "query": "Audit the transition between versions E and F for changed attributes.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "E",
+          "right": "F"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": "",
+    "expected": [
+      "owner"
+    ]
+  }
+]

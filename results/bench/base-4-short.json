@@ -1,0 +1,328 @@
+{
+  "kind": "base",
+  "mode": "short",
+  "batch_size": 4,
+  "repeats": 3,
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 207,
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.05,
+    "learning_rate": 0.0004,
+    "batch_size": 2,
+    "gradient_accumulation": 4,
+    "epochs": 3,
+    "sequence_length": 192,
+    "max_new_tokens": 48,
+    "eval_batch_size": 8
+  },
+  "summary": {
+    "n": 12,
+    "exact": 0.5,
+    "valid": 0.5,
+    "tool": 0.5,
+    "args": 0.5,
+    "args_given_tool": 1.0,
+    "mean_prompt_tokens": 59.25,
+    "generated_tokens": 324,
+    "capped": 3,
+    "load_seconds": 0.5527170000132173,
+    "peak_mib": 963.6630859375,
+    "median_batch_ms": 1503.6489999620244,
+    "seconds": 4.495531999971718,
+    "requests_per_second": 2.6693170018755277,
+    "tokens_per_second": 72.07155905063925
+  },
+  "batch_seconds": [
+    1.5291830000351183,
+    1.5036489999620244,
+    1.462699999974575
+  ],
+  "predictions": [
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "I'm sorry, but I don't have the ability to search the internet or access real-time data. I can only provide information based on the data I have been trained on. To find the correct answer, you may want to check a",
+      "tokens": 48,
+      "capped": true,
+      "prompt_tokens": 55,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 60,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 68,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"M\",\"right\":\"K\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 54,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "I'm sorry, but I don't have the ability to search the internet or access real-time data. I can only provide information based on the data I have been trained on. To find the correct answer, you may want to check a",
+      "tokens": 48,
+      "capped": true,
+      "prompt_tokens": 55,
+      "repeat": 1,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 60,
+      "repeat": 1,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 68,
+      "repeat": 1,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"M\",\"right\":\"K\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 54,
+      "repeat": 1,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "I'm sorry, but I don't have the ability to search the internet or access real-time data. I can only provide information based on the data I have been trained on. To find the correct answer, you may want to check a",
+      "tokens": 48,
+      "capped": true,
+      "prompt_tokens": 55,
+      "repeat": 2,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 60,
+      "repeat": 2,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 68,
+      "repeat": 2,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"M\",\"right\":\"K\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 54,
+      "repeat": 2,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,4402 @@
+[
+  {
+    "id": "fit-sum-0-0",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P61, then add 13 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P61",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 13
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-0",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P61 price and multiply it by 13.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P61",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 13
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-0",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 51 and 13, then move 2046-01-01 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 51,
+            "b": 13
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-01",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-0",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 13 from 51. Count that many days after 2046-01-01.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 51,
+            "b": 13
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-01",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-0",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P61 stock. Subtract it from 51.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P61",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 51,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-0",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 51 to 13 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 51,
+            "b": 13
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-0",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 13 days after 2046-01-01, then report P61 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-01",
+            "days": 13
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P61",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-0",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-01-01 forward 13 days then find the price of P61.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-01",
+            "days": 13
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P61",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-0",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P61 and then compare documents A and B.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P61",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "B"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-0",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare A against B, then calculate 51 plus 13.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "B"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 51,
+            "b": 13
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-0",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 13 days beyond 2046-01-01?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-01-01",
+        "days": 13
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-0",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 13 by 51.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 13,
+        "b": 51
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-1",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P62 stock and increase the result by 14.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P62",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 14
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-1",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P62, then multiply that by 14.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P62",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 14
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-1",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 52 and 14. Advance 2046-02-02 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 52,
+            "b": 14
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-02",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-1",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 52 minus 14 and advance 2046-02-02 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 52,
+            "b": 14
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-02",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-1",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P62. Calculate 52 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P62",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 52,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-1",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 52 plus 14. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 52,
+            "b": 14
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-1",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-02-02 by 14 days. Separately get the hub for P62.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-02",
+            "days": 14
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P62",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-1",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 14 days from 2046-02-02. Next, read P62 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-02",
+            "days": 14
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P62",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-1",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P62 hub. Next compare B versus C.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P62",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "C"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-1",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between B and C. Separately add 52 and 14.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "C"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 52,
+            "b": 14
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-1",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-02-02 by 14 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-02-02",
+        "days": 14
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-1",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 14 times 52.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 14,
+        "b": 52
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-2",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P63, then add 15 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P63",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-2",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P63 price and multiply it by 15.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P63",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-2",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 53 and 15, then move 2046-03-03 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 53,
+            "b": 15
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-03",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-2",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 15 from 53. Count that many days after 2046-03-03.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 53,
+            "b": 15
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-03",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-2",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P63 stock. Subtract it from 53.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P63",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 53,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-2",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 53 to 15 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 53,
+            "b": 15
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-2",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 15 days after 2046-03-03, then report P63 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-03",
+            "days": 15
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P63",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-2",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-03-03 forward 15 days then find the price of P63.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-03",
+            "days": 15
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P63",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-2",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P63 and then compare documents C and D.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P63",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "D"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-2",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare C against D, then calculate 53 plus 15.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "D"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 53,
+            "b": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-2",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 15 days beyond 2046-03-03?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-03-03",
+        "days": 15
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-2",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 15 by 53.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 15,
+        "b": 53
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-3",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P64 stock and increase the result by 16.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P64",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 16
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-3",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P64, then multiply that by 16.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P64",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 16
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-3",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 54 and 16. Advance 2046-04-04 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 54,
+            "b": 16
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-04",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-3",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 54 minus 16 and advance 2046-04-04 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 54,
+            "b": 16
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-04",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-3",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P64. Calculate 54 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P64",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 54,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-3",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 54 plus 16. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 54,
+            "b": 16
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-3",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-04-04 by 16 days. Separately get the hub for P64.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-04",
+            "days": 16
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P64",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-3",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 16 days from 2046-04-04. Next, read P64 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-04",
+            "days": 16
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P64",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-3",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P64 hub. Next compare D versus E.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P64",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "E"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-3",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between D and E. Separately add 54 and 16.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "E"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 54,
+            "b": 16
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-3",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-04-04 by 16 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-04-04",
+        "days": 16
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-3",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 16 times 54.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 16,
+        "b": 54
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-4",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P65, then add 17 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P65",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 17
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-4",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P65 price and multiply it by 17.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P65",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 17
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-4",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 55 and 17, then move 2046-05-05 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 55,
+            "b": 17
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-05",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-4",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 17 from 55. Count that many days after 2046-05-05.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 55,
+            "b": 17
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-05",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-4",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P65 stock. Subtract it from 55.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P65",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 55,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-4",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 55 to 17 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 55,
+            "b": 17
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-4",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 17 days after 2046-05-05, then report P65 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-05",
+            "days": 17
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P65",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-4",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-05-05 forward 17 days then find the price of P65.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-05",
+            "days": 17
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P65",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-4",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P65 and then compare documents E and F.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P65",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "E",
+            "right": "F"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-4",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare E against F, then calculate 55 plus 17.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "E",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 55,
+            "b": 17
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-4",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 17 days beyond 2046-05-05?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-05-05",
+        "days": 17
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-4",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 17 by 55.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 17,
+        "b": 55
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-5",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P66 stock and increase the result by 18.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P66",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 18
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-5",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P66, then multiply that by 18.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P66",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 18
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-5",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 56 and 18. Advance 2046-06-06 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 56,
+            "b": 18
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-06",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-5",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 56 minus 18 and advance 2046-06-06 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 56,
+            "b": 18
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-06",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-5",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P66. Calculate 56 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P66",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 56,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-5",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 56 plus 18. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 56,
+            "b": 18
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-5",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-06-06 by 18 days. Separately get the hub for P66.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-06",
+            "days": 18
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P66",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-5",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 18 days from 2046-06-06. Next, read P66 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-06",
+            "days": 18
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P66",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-5",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P66 hub. Next compare F versus A.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P66",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "F",
+            "right": "A"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-5",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between F and A. Separately add 56 and 18.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "F",
+            "right": "A"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 56,
+            "b": 18
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-5",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-06-06 by 18 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-06-06",
+        "days": 18
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-5",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 18 times 56.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 18,
+        "b": 56
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-6",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P67, then add 19 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P67",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 19
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-6",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P67 price and multiply it by 19.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P67",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 19
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-6",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 57 and 19, then move 2046-07-07 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 57,
+            "b": 19
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-07",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-6",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 19 from 57. Count that many days after 2046-07-07.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 57,
+            "b": 19
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-07",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-6",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P67 stock. Subtract it from 57.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P67",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 57,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-6",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 57 to 19 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 57,
+            "b": 19
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-6",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 19 days after 2046-07-07, then report P67 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-07",
+            "days": 19
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P67",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-6",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-07-07 forward 19 days then find the price of P67.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-07",
+            "days": 19
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P67",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-6",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P67 and then compare documents A and B.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P67",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "B"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-6",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare A against B, then calculate 57 plus 19.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "B"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 57,
+            "b": 19
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-6",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 19 days beyond 2046-07-07?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-07-07",
+        "days": 19
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-6",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 19 by 57.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 19,
+        "b": 57
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-7",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P68 stock and increase the result by 20.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P68",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 20
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-7",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P68, then multiply that by 20.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P68",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 20
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-7",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 58 and 20. Advance 2046-08-08 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 58,
+            "b": 20
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-08-08",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-7",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 58 minus 20 and advance 2046-08-08 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 58,
+            "b": 20
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-08-08",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-7",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P68. Calculate 58 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P68",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 58,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-7",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 58 plus 20. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 58,
+            "b": 20
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-7",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-08-08 by 20 days. Separately get the hub for P68.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-08-08",
+            "days": 20
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P68",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-7",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 20 days from 2046-08-08. Next, read P68 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-08-08",
+            "days": 20
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P68",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-7",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P68 hub. Next compare B versus C.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P68",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "C"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-7",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between B and C. Separately add 58 and 20.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "C"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 58,
+            "b": 20
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-7",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-08-08 by 20 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-08-08",
+        "days": 20
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-7",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 20 times 58.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 20,
+        "b": 58
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-8",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P69, then add 21 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P69",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 21
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-8",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P69 price and multiply it by 21.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P69",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 21
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-8",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 59 and 21, then move 2046-09-09 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 59,
+            "b": 21
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-09-09",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-8",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 21 from 59. Count that many days after 2046-09-09.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 59,
+            "b": 21
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-09-09",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-8",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P69 stock. Subtract it from 59.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P69",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 59,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-8",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 59 to 21 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 59,
+            "b": 21
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-8",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 21 days after 2046-09-09, then report P69 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-09-09",
+            "days": 21
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P69",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-8",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-09-09 forward 21 days then find the price of P69.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-09-09",
+            "days": 21
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P69",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-8",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P69 and then compare documents C and D.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P69",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "D"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-8",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare C against D, then calculate 59 plus 21.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "D"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 59,
+            "b": 21
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-8",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 21 days beyond 2046-09-09?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-09-09",
+        "days": 21
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-8",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 21 by 59.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 21,
+        "b": 59
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-9",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P70 stock and increase the result by 22.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P70",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 22
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-9",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P70, then multiply that by 22.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P70",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 22
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-9",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 60 and 22. Advance 2046-01-10 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 60,
+            "b": 22
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-10",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-9",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 60 minus 22 and advance 2046-01-10 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 60,
+            "b": 22
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-10",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-9",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P70. Calculate 60 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P70",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 60,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-9",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 60 plus 22. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 60,
+            "b": 22
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-9",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-01-10 by 22 days. Separately get the hub for P70.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-10",
+            "days": 22
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P70",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-9",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 22 days from 2046-01-10. Next, read P70 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-01-10",
+            "days": 22
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P70",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-9",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P70 hub. Next compare D versus E.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P70",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "E"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-9",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between D and E. Separately add 60 and 22.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "E"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 60,
+            "b": 22
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-9",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-01-10 by 22 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-01-10",
+        "days": 22
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-9",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 22 times 60.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 22,
+        "b": 60
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-10",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P71, then add 23 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P71",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 23
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-10",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P71 price and multiply it by 23.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P71",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 23
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-10",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 61 and 23, then move 2046-02-11 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 61,
+            "b": 23
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-11",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-10",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 23 from 61. Count that many days after 2046-02-11.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 61,
+            "b": 23
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-11",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-10",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P71 stock. Subtract it from 61.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P71",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 61,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-10",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 61 to 23 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 61,
+            "b": 23
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-10",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 23 days after 2046-02-11, then report P71 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-11",
+            "days": 23
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P71",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-10",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-02-11 forward 23 days then find the price of P71.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-02-11",
+            "days": 23
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P71",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-10",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P71 and then compare documents E and F.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P71",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "E",
+            "right": "F"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-10",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare E against F, then calculate 61 plus 23.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "E",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 61,
+            "b": 23
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-10",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 23 days beyond 2046-02-11?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-02-11",
+        "days": 23
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-10",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 23 by 61.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 23,
+        "b": 61
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-11",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P72 stock and increase the result by 24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P72",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 24
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-11",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P72, then multiply that by 24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P72",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 24
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-11",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 62 and 24. Advance 2046-03-12 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 62,
+            "b": 24
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-12",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-11",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 62 minus 24 and advance 2046-03-12 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 62,
+            "b": 24
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-12",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-11",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P72. Calculate 62 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P72",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 62,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-11",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 62 plus 24. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 62,
+            "b": 24
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-11",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-03-12 by 24 days. Separately get the hub for P72.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-12",
+            "days": 24
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P72",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-11",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 24 days from 2046-03-12. Next, read P72 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-03-12",
+            "days": 24
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P72",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-11",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P72 hub. Next compare F versus A.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P72",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "F",
+            "right": "A"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-11",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between F and A. Separately add 62 and 24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "F",
+            "right": "A"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 62,
+            "b": 24
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-11",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-03-12 by 24 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-03-12",
+        "days": 24
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-11",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 24 times 62.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 24,
+        "b": 62
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-12",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P73, then add 25 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P73",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 25
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-12",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P73 price and multiply it by 25.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P73",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 25
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-12",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 63 and 25, then move 2046-04-13 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 63,
+            "b": 25
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-13",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-12",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 25 from 63. Count that many days after 2046-04-13.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 63,
+            "b": 25
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-13",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-12",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P73 stock. Subtract it from 63.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P73",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 63,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-12",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 63 to 25 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 63,
+            "b": 25
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-12",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 25 days after 2046-04-13, then report P73 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-13",
+            "days": 25
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P73",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-12",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-04-13 forward 25 days then find the price of P73.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-04-13",
+            "days": 25
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P73",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-12",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P73 and then compare documents A and B.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P73",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "B"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-12",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare A against B, then calculate 63 plus 25.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "B"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 63,
+            "b": 25
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-12",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 25 days beyond 2046-04-13?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-04-13",
+        "days": 25
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-12",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 25 by 63.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 25,
+        "b": 63
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-13",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P74 stock and increase the result by 26.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P74",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 26
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-13",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P74, then multiply that by 26.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P74",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 26
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-13",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 64 and 26. Advance 2046-05-14 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 64,
+            "b": 26
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-14",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-13",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 64 minus 26 and advance 2046-05-14 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 64,
+            "b": 26
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-14",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-13",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P74. Calculate 64 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P74",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 64,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-13",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 64 plus 26. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 64,
+            "b": 26
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-13",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-05-14 by 26 days. Separately get the hub for P74.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-14",
+            "days": 26
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P74",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-13",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 26 days from 2046-05-14. Next, read P74 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-05-14",
+            "days": 26
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P74",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-13",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P74 hub. Next compare B versus C.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P74",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "C"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-13",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between B and C. Separately add 64 and 26.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "C"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 64,
+            "b": 26
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-13",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-05-14 by 26 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-05-14",
+        "days": 26
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-13",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 26 times 64.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 26,
+        "b": 64
+      }
+    }
+  },
+  {
+    "id": "fit-sum-0-14",
+    "family": "fit-sum-0",
+    "group": "train",
+    "query": "Find stock for P75, then add 27 to that quantity.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P75",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 27
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-0-14",
+    "family": "fit-cost-0",
+    "group": "train",
+    "query": "Look up P75 price and multiply it by 27.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P75",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 27
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-0-14",
+    "family": "fit-offset-0",
+    "group": "train",
+    "query": "Add 65 and 27, then move 2046-06-15 forward by that many days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 65,
+            "b": 27
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-15",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-0-14",
+    "family": "fit-diff-0",
+    "group": "train",
+    "query": "Subtract 27 from 65. Count that many days after 2046-06-15.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 65,
+            "b": 27
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-15",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-0-14",
+    "family": "fit-qty-0",
+    "group": "train",
+    "query": "Fetch P75 stock. Subtract it from 65.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P75",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 65,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-0-14",
+    "family": "fit-factor-0",
+    "group": "train",
+    "query": "Add 65 to 27 in that order, then multiply the sum by 3.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 65,
+            "b": 27
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-0-14",
+    "family": "fit-logistics-0",
+    "group": "train",
+    "query": "Find 27 days after 2046-06-15, then report P75 hub.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-15",
+            "days": 27
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P75",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-0-14",
+    "family": "fit-list-0",
+    "group": "train",
+    "query": "Move 2046-06-15 forward 27 days then find the price of P75.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-06-15",
+            "days": 27
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P75",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-0-14",
+    "family": "fit-review-0",
+    "group": "train",
+    "query": "Get the hub for P75 and then compare documents C and D.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P75",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "D"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-0-14",
+    "family": "fit-check-0",
+    "group": "train",
+    "query": "Compare C against D, then calculate 65 plus 27.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "D"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 65,
+            "b": 27
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-0-14",
+    "family": "fit-one-0",
+    "group": "train",
+    "query": "Which date falls 27 days beyond 2046-06-15?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-06-15",
+        "days": 27
+      }
+    }
+  },
+  {
+    "id": "fit-calc-0-14",
+    "family": "fit-calc-0",
+    "group": "train",
+    "query": "Just multiply 27 by 65.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 27,
+        "b": 65
+      }
+    }
+  },
+  {
+    "id": "fit-sum-1-15",
+    "family": "fit-sum-1",
+    "group": "train",
+    "query": "Check P76 stock and increase the result by 28.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P76",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 28
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-cost-1-15",
+    "family": "fit-cost-1",
+    "group": "train",
+    "query": "Get price of P76, then multiply that by 28.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P76",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 28
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-offset-1-15",
+    "family": "fit-offset-1",
+    "group": "train",
+    "query": "Sum 66 and 28. Advance 2046-07-16 by the result in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 66,
+            "b": 28
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-16",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-diff-1-15",
+    "family": "fit-diff-1",
+    "group": "train",
+    "query": "Compute 66 minus 28 and advance 2046-07-16 by that number of days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 66,
+            "b": 28
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-16",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-qty-1-15",
+    "family": "fit-qty-1",
+    "group": "train",
+    "query": "Read the stock of P76. Calculate 66 minus the returned value.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P76",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 66,
+            "b": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-factor-1-15",
+    "family": "fit-factor-1",
+    "group": "train",
+    "query": "Calculate 66 plus 28. Triple the result.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 66,
+            "b": 28
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-logistics-1-15",
+    "family": "fit-logistics-1",
+    "group": "train",
+    "query": "Advance 2046-07-16 by 28 days. Separately get the hub for P76.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-16",
+            "days": 28
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P76",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-list-1-15",
+    "family": "fit-list-1",
+    "group": "train",
+    "query": "Count 28 days from 2046-07-16. Next, read P76 price.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2046-07-16",
+            "days": 28
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P76",
+            "field": "price"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-review-1-15",
+    "family": "fit-review-1",
+    "group": "train",
+    "query": "Look up P76 hub. Next compare D versus E.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P76",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "E"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-check-1-15",
+    "family": "fit-check-1",
+    "group": "train",
+    "query": "Check differences between D and E. Separately add 66 and 28.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "E"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 66,
+            "b": 28
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "fit-one-1-15",
+    "family": "fit-one-1",
+    "group": "train",
+    "query": "Advance 2046-07-16 by 28 days only.",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2046-07-16",
+        "days": 28
+      }
+    }
+  },
+  {
+    "id": "fit-calc-1-15",
+    "family": "fit-calc-1",
+    "group": "train",
+    "query": "Compute 28 times 66.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "multiply",
+        "a": 28,
+        "b": 66
+      }
+    }
+  }
+]

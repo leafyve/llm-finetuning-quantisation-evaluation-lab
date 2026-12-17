@@ -1,0 +1,127 @@
+{
+  "model": "sft-long",
+  "mode": "basic",
+  "prefix": "{\"calls\":[{\"",
+  "rows": [
+    {
+      "id": "calendar-chain-0",
+      "calls_minus_tool": -3.875,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"stock\",\"start\":\"2041-10-11\",\"days\":2041-10-11}}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "two-lookups-0",
+      "calls_minus_tool": -2.5,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"price\"}},{\"tool\":\"clarify\",\"args\":{\"tool\":\"search\",\"args\":{\"sku\":\"P00\",\"field\":\"hub\"}}}}]",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "calendar-chain-1",
+      "calls_minus_tool": -3.75,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"stock\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-12\",\"days\":2041-10-12}}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "two-lookups-1",
+      "calls_minus_tool": -2.5,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"price\"}},{\"tool\":\"clarify\",\"args\":{}}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "calendar-chain-2",
+      "calls_minus_tool": -3.75,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"stock\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-13\",\"days\":2041-10-13}}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "two-lookups-2",
+      "calls_minus_tool": -2.75,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"price\"}},{\"tool\":\"clarify\",\"args\":{}}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "calendar-chain-3",
+      "calls_minus_tool": -3.75,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"stock\"}},{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-14\",\"days\":2041-10-14}}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    },
+    {
+      "id": "two-lookups-3",
+      "calls_minus_tool": -2.875,
+      "aligned": {
+        "output": "{\"calls\":[{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"price\"}},{\"tool\":\"search\",\"args\":{\"sku\":\"P03\",\"field\":\"hub\"}]}]}",
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    }
+  ]
+}

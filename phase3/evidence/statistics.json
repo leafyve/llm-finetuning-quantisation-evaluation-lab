@@ -1,0 +1,1277 @@
+{
+  "primary": {
+    "legacy": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4230769230769231,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 0,
+          "date-search": -4,
+          "search-date": -5,
+          "search-search": 0,
+          "date-date": 0,
+          "math-search": 0,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4166666666666667,
+          0.0
+        ],
+        "p": 0.25,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": -4,
+          "stock-window": -1,
+          "price-window": -4,
+          "pair": 0,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 0,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    },
+    "clean": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4230769230769231,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 0,
+          "date-search": -4,
+          "search-date": -5,
+          "search-search": 0,
+          "date-date": 0,
+          "math-search": 0,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4166666666666667,
+          0.0
+        ],
+        "p": 0.25,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": -4,
+          "stock-window": -1,
+          "price-window": -4,
+          "pair": 0,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 0,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    },
+    "plan": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4230769230769231,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 0,
+          "date-search": -4,
+          "search-date": -5,
+          "search-search": 0,
+          "date-date": 0,
+          "math-search": 0,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4166666666666667,
+          0.0
+        ],
+        "p": 0.25,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": -4,
+          "stock-window": -1,
+          "price-window": -4,
+          "pair": 0,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 0,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    },
+    "examples": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 9,
+        "rate": 0.1875,
+        "ci": [
+          0.0,
+          0.4230769230769231
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 0,
+          "date-search": 0,
+          "search-date": 0,
+          "search-search": 0,
+          "date-date": 0,
+          "math-search": 0,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 9,
+        "rate": 0.1875,
+        "ci": [
+          0.0,
+          0.4166666666666667
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": 0,
+          "stock-window": 0,
+          "price-window": 0,
+          "pair": 0,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 0,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    },
+    "previous": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4230769230769231,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 0,
+          "date-search": -4,
+          "search-date": -5,
+          "search-search": 0,
+          "date-date": 0,
+          "math-search": 0,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.1875,
+        "delta_ci": [
+          -0.4166666666666667,
+          0.0
+        ],
+        "p": 0.25,
+        "gains": 0,
+        "losses": 9,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": -4,
+          "stock-window": -1,
+          "price-window": -4,
+          "pair": 0,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 0,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    },
+    "large": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 30,
+        "rate": 0.625,
+        "ci": [
+          0.35,
+          0.8571428571428571
+        ],
+        "delta": 0.4375,
+        "delta_ci": [
+          0.08333333333333333,
+          0.7666964285714282
+        ],
+        "p": 0.125,
+        "gains": 25,
+        "losses": 4,
+        "family_deltas": {
+          "search-math": 6,
+          "math-date": 0,
+          "date-search": 0,
+          "search-date": -1,
+          "search-search": 8,
+          "date-date": 4,
+          "math-search": 0,
+          "date-math": 4,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 30,
+        "rate": 0.625,
+        "ci": [
+          0.375,
+          0.875
+        ],
+        "delta": 0.4375,
+        "delta_ci": [
+          0.0625,
+          0.75
+        ],
+        "p": 0.0703125,
+        "gains": 25,
+        "losses": 4,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 2,
+          "delay": 0,
+          "pickup": 0,
+          "stock-window": 3,
+          "price-window": -4,
+          "pair": 4,
+          "same-item": 4,
+          "two-dates": 4,
+          "bill": 0,
+          "schedule": 4,
+          "audit": 0
+        }
+      }
+    },
+    "planner-207": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 23,
+        "rate": 0.4791666666666667,
+        "ci": [
+          0.2708333333333333,
+          0.7083333333333334
+        ],
+        "delta": 0.2916666666666667,
+        "delta_ci": [
+          0.0625,
+          0.5625
+        ],
+        "p": 0.09375,
+        "gains": 15,
+        "losses": 1,
+        "family_deltas": {
+          "search-math": 4,
+          "math-date": 0,
+          "date-search": 0,
+          "search-date": -1,
+          "search-search": 1,
+          "date-date": 0,
+          "math-search": 4,
+          "date-math": 4,
+          "compare-date": 2
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 23,
+        "rate": 0.4791666666666667,
+        "ci": [
+          0.22916666666666666,
+          0.75
+        ],
+        "delta": 0.2916666666666667,
+        "delta_ci": [
+          0.0625,
+          0.5625
+        ],
+        "p": 0.09375,
+        "gains": 15,
+        "losses": 1,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": 0,
+          "stock-window": -1,
+          "price-window": 0,
+          "pair": 1,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 4,
+          "schedule": 4,
+          "audit": 2
+        }
+      }
+    },
+    "planner-901": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 34,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.4166666666666667,
+          1.0
+        ],
+        "delta": 0.5208333333333334,
+        "delta_ci": [
+          0.09615384615384616,
+          1.0
+        ],
+        "p": 0.0625,
+        "gains": 29,
+        "losses": 4,
+        "family_deltas": {
+          "search-math": 8,
+          "math-date": 4,
+          "date-search": 0,
+          "search-date": -4,
+          "search-search": 1,
+          "date-date": 4,
+          "math-search": 4,
+          "date-math": 4,
+          "compare-date": 4
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 34,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.4583333333333333,
+          0.9375
+        ],
+        "delta": 0.5208333333333334,
+        "delta_ci": [
+          0.16666666666666666,
+          0.8333333333333334
+        ],
+        "p": 0.02734375,
+        "gains": 29,
+        "losses": 4,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 4,
+          "delay": 4,
+          "pickup": 0,
+          "stock-window": -1,
+          "price-window": -3,
+          "pair": 1,
+          "same-item": 0,
+          "two-dates": 4,
+          "bill": 4,
+          "schedule": 4,
+          "audit": 4
+        }
+      }
+    },
+    "early-207": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 29,
+        "rate": 0.6041666666666666,
+        "ci": [
+          0.32142857142857145,
+          0.8928571428571429
+        ],
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          -0.016696428571428543,
+          0.8181818181818182
+        ],
+        "p": 0.109375,
+        "gains": 25,
+        "losses": 5,
+        "family_deltas": {
+          "search-math": 8,
+          "math-date": 0,
+          "date-search": 0,
+          "search-date": -5,
+          "search-search": 3,
+          "date-date": 3,
+          "math-search": 4,
+          "date-math": 4,
+          "compare-date": 3
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 29,
+        "rate": 0.6041666666666666,
+        "ci": [
+          0.3541666666666667,
+          0.8333333333333334
+        ],
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          0.041666666666666664,
+          0.75
+        ],
+        "p": 0.0703125,
+        "gains": 25,
+        "losses": 5,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 4,
+          "delay": 0,
+          "pickup": 0,
+          "stock-window": -1,
+          "price-window": -4,
+          "pair": 0,
+          "same-item": 3,
+          "two-dates": 3,
+          "bill": 4,
+          "schedule": 4,
+          "audit": 3
+        }
+      }
+    },
+    "matched-207": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 20,
+        "rate": 0.4166666666666667,
+        "ci": [
+          0.11363636363636363,
+          0.75
+        ],
+        "delta": 0.22916666666666666,
+        "delta_ci": [
+          0.045454545454545456,
+          0.45
+        ],
+        "p": 0.125,
+        "gains": 11,
+        "losses": 0,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 4,
+          "date-search": 0,
+          "search-date": 3,
+          "search-search": 1,
+          "date-date": 0,
+          "math-search": 3,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 20,
+        "rate": 0.4166666666666667,
+        "ci": [
+          0.16666666666666666,
+          0.6875
+        ],
+        "delta": 0.22916666666666666,
+        "delta_ci": [
+          0.041666666666666664,
+          0.4583333333333333
+        ],
+        "p": 0.125,
+        "gains": 11,
+        "losses": 0,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 4,
+          "pickup": 0,
+          "stock-window": 3,
+          "price-window": 0,
+          "pair": 0,
+          "same-item": 1,
+          "two-dates": 0,
+          "bill": 3,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    },
+    "early-901": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 34,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.4,
+          1.0
+        ],
+        "delta": 0.5208333333333334,
+        "delta_ci": [
+          0.125,
+          1.0
+        ],
+        "p": 0.03125,
+        "gains": 28,
+        "losses": 3,
+        "family_deltas": {
+          "search-math": 8,
+          "math-date": 4,
+          "date-search": 0,
+          "search-date": -3,
+          "search-search": 0,
+          "date-date": 4,
+          "math-search": 4,
+          "date-math": 4,
+          "compare-date": 4
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 34,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.4583333333333333,
+          0.9166666666666666
+        ],
+        "delta": 0.5208333333333334,
+        "delta_ci": [
+          0.1875,
+          0.8333333333333334
+        ],
+        "p": 0.015625,
+        "gains": 28,
+        "losses": 3,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 4,
+          "delay": 4,
+          "pickup": 0,
+          "stock-window": -1,
+          "price-window": -2,
+          "pair": 0,
+          "same-item": 0,
+          "two-dates": 4,
+          "bill": 4,
+          "schedule": 4,
+          "audit": 4
+        }
+      }
+    },
+    "matched-901": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 26,
+        "rate": 0.5416666666666666,
+        "ci": [
+          0.20833333333333334,
+          0.8333333333333334
+        ],
+        "delta": 0.3541666666666667,
+        "delta_ci": [
+          0.1,
+          0.6153846153846154
+        ],
+        "p": 0.125,
+        "gains": 17,
+        "losses": 0,
+        "family_deltas": {
+          "search-math": 0,
+          "math-date": 4,
+          "date-search": 0,
+          "search-date": 3,
+          "search-search": 6,
+          "date-date": 0,
+          "math-search": 4,
+          "date-math": 0,
+          "compare-date": 0
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 26,
+        "rate": 0.5416666666666666,
+        "ci": [
+          0.2916666666666667,
+          0.8333333333333334
+        ],
+        "delta": 0.3541666666666667,
+        "delta_ci": [
+          0.125,
+          0.625
+        ],
+        "p": 0.0625,
+        "gains": 17,
+        "losses": 0,
+        "family_deltas": {
+          "replenish": 0,
+          "invoice": 0,
+          "delay": 4,
+          "pickup": 0,
+          "stock-window": 3,
+          "price-window": 0,
+          "pair": 2,
+          "same-item": 4,
+          "two-dates": 0,
+          "bill": 4,
+          "schedule": 0,
+          "audit": 0
+        }
+      }
+    }
+  },
+  "vs_plain_prompt": {
+    "planner-207": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 23,
+        "rate": 0.4791666666666667,
+        "ci": [
+          0.2708333333333333,
+          0.7083333333333334
+        ],
+        "delta": 0.4791666666666667,
+        "delta_ci": [
+          0.2708333333333333,
+          0.7083333333333334
+        ],
+        "p": 0.015625,
+        "gains": 23,
+        "losses": 0,
+        "family_deltas": {
+          "search-math": 4,
+          "math-date": 0,
+          "date-search": 4,
+          "search-date": 4,
+          "search-search": 1,
+          "date-date": 0,
+          "math-search": 4,
+          "date-math": 4,
+          "compare-date": 2
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 23,
+        "rate": 0.4791666666666667,
+        "ci": [
+          0.22916666666666666,
+          0.75
+        ],
+        "delta": 0.4791666666666667,
+        "delta_ci": [
+          0.22916666666666666,
+          0.75
+        ],
+        "p": 0.015625,
+        "gains": 23,
+        "losses": 0,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 0,
+          "delay": 0,
+          "pickup": 4,
+          "stock-window": 0,
+          "price-window": 4,
+          "pair": 1,
+          "same-item": 0,
+          "two-dates": 0,
+          "bill": 4,
+          "schedule": 4,
+          "audit": 2
+        }
+      }
+    },
+    "planner-901": {
+      "pair": {
+        "n": 48,
+        "groups": 9,
+        "hits": 34,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.4166666666666667,
+          1.0
+        ],
+        "delta": 0.7083333333333334,
+        "delta_ci": [
+          0.4166666666666667,
+          1.0
+        ],
+        "p": 0.00390625,
+        "gains": 34,
+        "losses": 0,
+        "family_deltas": {
+          "search-math": 8,
+          "math-date": 4,
+          "date-search": 4,
+          "search-date": 1,
+          "search-search": 1,
+          "date-date": 4,
+          "math-search": 4,
+          "date-math": 4,
+          "compare-date": 4
+        }
+      },
+      "frame": {
+        "n": 48,
+        "groups": 12,
+        "hits": 34,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.4583333333333333,
+          0.9375
+        ],
+        "delta": 0.7083333333333334,
+        "delta_ci": [
+          0.4583333333333333,
+          0.9375
+        ],
+        "p": 0.001953125,
+        "gains": 34,
+        "losses": 0,
+        "family_deltas": {
+          "replenish": 4,
+          "invoice": 4,
+          "delay": 4,
+          "pickup": 4,
+          "stock-window": 0,
+          "price-window": 1,
+          "pair": 1,
+          "same-item": 0,
+          "two-dates": 4,
+          "bill": 4,
+          "schedule": 4,
+          "audit": 4
+        }
+      }
+    }
+  },
+  "subcalls": {
+    "overlap": {
+      "train": [],
+      "dev": [
+        "audit-3"
+      ],
+      "history": [
+        "replenish-0",
+        "invoice-0",
+        "stock-window-0",
+        "price-window-0",
+        "pair-0",
+        "same-item-0",
+        "bill-0",
+        "invoice-1",
+        "price-window-1",
+        "same-item-1",
+        "pickup-2",
+        "pair-2",
+        "same-item-2",
+        "replenish-3",
+        "invoice-3",
+        "stock-window-3",
+        "price-window-3",
+        "same-item-3"
+      ]
+    },
+    "summary": {
+      "legacy": {
+        "n": 29,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.13793103448275862,
+        "delta_ci": [
+          -0.37037037037037035,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": -3,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": -1,
+          "search-search": 0,
+          "math-search": 0
+        }
+      },
+      "clean": {
+        "n": 29,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.13793103448275862,
+        "delta_ci": [
+          -0.37037037037037035,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": -3,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": -1,
+          "search-search": 0,
+          "math-search": 0
+        }
+      },
+      "plan": {
+        "n": 29,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.13793103448275862,
+        "delta_ci": [
+          -0.37037037037037035,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": -3,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": -1,
+          "search-search": 0,
+          "math-search": 0
+        }
+      },
+      "examples": {
+        "n": 29,
+        "groups": 9,
+        "hits": 4,
+        "rate": 0.13793103448275862,
+        "ci": [
+          0.0,
+          0.37037037037037035
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": 0,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": 0,
+          "search-search": 0,
+          "math-search": 0
+        }
+      },
+      "previous": {
+        "n": 29,
+        "groups": 9,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.13793103448275862,
+        "delta_ci": [
+          -0.37037037037037035,
+          0.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": -3,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": -1,
+          "search-search": 0,
+          "math-search": 0
+        }
+      },
+      "large": {
+        "n": 29,
+        "groups": 9,
+        "hits": 17,
+        "rate": 0.5862068965517241,
+        "ci": [
+          0.27586206896551724,
+          0.8620689655172413
+        ],
+        "delta": 0.4482758620689655,
+        "delta_ci": [
+          0.14285714285714285,
+          0.7407407407407407
+        ],
+        "p": 0.0625,
+        "gains": 14,
+        "losses": 1,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": 0,
+          "date-date": 4,
+          "date-math": 4,
+          "compare-date": 0,
+          "search-math": 2,
+          "search-date": 1,
+          "search-search": 2,
+          "math-search": 0
+        }
+      },
+      "planner-207": {
+        "n": 29,
+        "groups": 9,
+        "hits": 14,
+        "rate": 0.4827586206896552,
+        "ci": [
+          0.2,
+          0.7777777777777778
+        ],
+        "delta": 0.3448275862068966,
+        "delta_ci": [
+          0.07142857142857142,
+          0.6451612903225806
+        ],
+        "p": 0.125,
+        "gains": 10,
+        "losses": 0,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": 0,
+          "date-date": 0,
+          "date-math": 4,
+          "compare-date": 1,
+          "search-math": 2,
+          "search-date": 0,
+          "search-search": 0,
+          "math-search": 3
+        }
+      },
+      "planner-901": {
+        "n": 29,
+        "groups": 9,
+        "hits": 24,
+        "rate": 0.8275862068965517,
+        "ci": [
+          0.5416666666666666,
+          1.0
+        ],
+        "delta": 0.6896551724137931,
+        "delta_ci": [
+          0.3333333333333333,
+          1.0
+        ],
+        "p": 0.03125,
+        "gains": 21,
+        "losses": 1,
+        "family_deltas": {
+          "math-date": 4,
+          "date-search": 0,
+          "date-date": 4,
+          "date-math": 4,
+          "compare-date": 3,
+          "search-math": 3,
+          "search-date": -1,
+          "search-search": 0,
+          "math-search": 3
+        }
+      },
+      "early-207": {
+        "n": 29,
+        "groups": 9,
+        "hits": 18,
+        "rate": 0.6206896551724138,
+        "ci": [
+          0.31424107142857144,
+          0.8928571428571429
+        ],
+        "delta": 0.4827586206896552,
+        "delta_ci": [
+          0.14285714285714285,
+          0.7931034482758621
+        ],
+        "p": 0.0625,
+        "gains": 15,
+        "losses": 1,
+        "family_deltas": {
+          "math-date": 0,
+          "date-search": 0,
+          "date-date": 3,
+          "date-math": 4,
+          "compare-date": 2,
+          "search-math": 3,
+          "search-date": -1,
+          "search-search": 0,
+          "math-search": 3
+        }
+      },
+      "matched-207": {
+        "n": 29,
+        "groups": 9,
+        "hits": 13,
+        "rate": 0.4482758620689655,
+        "ci": [
+          0.1111111111111111,
+          0.7857142857142857
+        ],
+        "delta": 0.3103448275862069,
+        "delta_ci": [
+          0.0,
+          0.6206896551724138
+        ],
+        "p": 0.25,
+        "gains": 9,
+        "losses": 0,
+        "family_deltas": {
+          "math-date": 4,
+          "date-search": 0,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": 2,
+          "search-search": 0,
+          "math-search": 3
+        }
+      },
+      "early-901": {
+        "n": 29,
+        "groups": 9,
+        "hits": 25,
+        "rate": 0.8620689655172413,
+        "ci": [
+          0.6296296296296297,
+          1.0
+        ],
+        "delta": 0.7241379310344828,
+        "delta_ci": [
+          0.4,
+          1.0
+        ],
+        "p": 0.03125,
+        "gains": 21,
+        "losses": 0,
+        "family_deltas": {
+          "math-date": 4,
+          "date-search": 0,
+          "date-date": 4,
+          "date-math": 4,
+          "compare-date": 3,
+          "search-math": 3,
+          "search-date": 0,
+          "search-search": 0,
+          "math-search": 3
+        }
+      },
+      "matched-901": {
+        "n": 29,
+        "groups": 9,
+        "hits": 14,
+        "rate": 0.4827586206896552,
+        "ci": [
+          0.1724137931034483,
+          0.8148148148148148
+        ],
+        "delta": 0.3448275862068966,
+        "delta_ci": [
+          0.07142857142857142,
+          0.6551724137931034
+        ],
+        "p": 0.125,
+        "gains": 10,
+        "losses": 0,
+        "family_deltas": {
+          "math-date": 4,
+          "date-search": 0,
+          "date-date": 0,
+          "date-math": 0,
+          "compare-date": 0,
+          "search-math": 0,
+          "search-date": 2,
+          "search-search": 1,
+          "math-search": 3
+        }
+      }
+    }
+  },
+  "workflow_counts": {
+    "search-math": 8,
+    "math-date": 4,
+    "date-search": 4,
+    "search-date": 8,
+    "search-search": 8,
+    "date-date": 4,
+    "math-search": 4,
+    "date-math": 4,
+    "compare-date": 4
+  }
+}

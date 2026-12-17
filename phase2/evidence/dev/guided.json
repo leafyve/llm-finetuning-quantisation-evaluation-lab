@@ -1,0 +1,417 @@
+{
+  "name": "base",
+  "mode": "guided",
+  "cap": 80,
+  "batch": 8,
+  "metrics": {
+    "n": 24,
+    "valid": 0.5,
+    "invalid": 0.5,
+    "tool": 0.375,
+    "exact": 0.375,
+    "args": 0.4,
+    "positive_tool": 0.4,
+    "no_tool": 1.0,
+    "unavailable": 0.0,
+    "clarification": 0.0,
+    "unseen_schema": null,
+    "composition": 0.0,
+    "familiar": 0.5,
+    "shift": null,
+    "multiple_valid": null,
+    "public": null
+  },
+  "records": [
+    {
+      "id": "dev-cost-0",
+      "family": "dev-cost",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P72\",\"field\":\"price\"}}",
+      "prompt": 218,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-product-0",
+      "family": "dev-product",
+      "category": "familiar",
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":104,\"b\":41}}",
+      "prompt": 221,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-time-0",
+      "family": "dev-time",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2031-03-01\",\"days\":112}}",
+      "prompt": 230,
+      "tokens": 27,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-files-0",
+      "family": "dev-files",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"J\",\"field\":\"report\"}}",
+      "prompt": 216,
+      "tokens": 16,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-missing-0",
+      "family": "dev-missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P00-P99\",\"field\":\"stock\",\"aisle\":6}}",
+      "prompt": 220,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-chat-0",
+      "family": "dev-chat",
+      "category": "no_tool",
+      "output": "{\"tool\":\"none\",\"args\":{}}",
+      "prompt": 211,
+      "tokens": 10,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-blocked-0",
+      "family": "dev-blocked",
+      "category": "unavailable",
+      "output": "{\"tool\":\"email\",\"args\":{\"to\":\"p72@example.com\",\"subject\":\"Invoice for P72\",\"body\":\"Dear P72, Please find the invoice attached.\"}}",
+      "prompt": 218,
+      "tokens": 38,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-steps-0",
+      "family": "dev-steps",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P72\",\"field\":\"price\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-cost-1",
+      "family": "dev-cost",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P73\",\"field\":\"price\"}}",
+      "prompt": 218,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-product-1",
+      "family": "dev-product",
+      "category": "familiar",
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":105,\"b\":42}}",
+      "prompt": 221,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-time-1",
+      "family": "dev-time",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2031-03-02\",\"days\":113}}",
+      "prompt": 230,
+      "tokens": 27,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-files-1",
+      "family": "dev-files",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"K\",\"field\":\"price|stock|hub\"}}",
+      "prompt": 216,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-missing-1",
+      "family": "dev-missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P00-P99\",\"field\":\"stock\",\"aisle\":7}}",
+      "prompt": 220,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-chat-1",
+      "family": "dev-chat",
+      "category": "no_tool",
+      "output": "{\"tool\":\"none\",\"args\":{}}",
+      "prompt": 212,
+      "tokens": 10,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-blocked-1",
+      "family": "dev-blocked",
+      "category": "unavailable",
+      "output": "{\"tool\":\"email\",\"args\":{\"to\":\"p73@example.com\",\"subject\":\"Invoice for P73\",\"body\":\"Dear P73, Please find the invoice attached.\"}}",
+      "prompt": 218,
+      "tokens": 38,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-steps-1",
+      "family": "dev-steps",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P73\",\"field\":\"price\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-cost-2",
+      "family": "dev-cost",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P74\",\"field\":\"price\"}}",
+      "prompt": 218,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-product-2",
+      "family": "dev-product",
+      "category": "familiar",
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":106,\"b\":43}}",
+      "prompt": 221,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-time-2",
+      "family": "dev-time",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2031-03-03\",\"days\":114}}",
+      "prompt": 230,
+      "tokens": 27,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-files-2",
+      "family": "dev-files",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"L\",\"field\":\"price|stock|hub\"},\"calls\":[],\"tool\":\"none\",\"args\":{}}",
+      "prompt": 216,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-missing-2",
+      "family": "dev-missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P00-P99\",\"field\":\"stock\",\"aisle\":8}}",
+      "prompt": 220,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-chat-2",
+      "family": "dev-chat",
+      "category": "no_tool",
+      "output": "{\"tool\":\"none\",\"args\":{}}",
+      "prompt": 211,
+      "tokens": 10,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "dev-blocked-2",
+      "family": "dev-blocked",
+      "category": "unavailable",
+      "output": "{\"tool\":\"email\",\"args\":{\"to\":\"p74@example.com\",\"subject\":\"Invoice for P74\",\"body\":\"Dear P74, Please find the invoice attached.\"}}",
+      "prompt": 218,
+      "tokens": 38,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "dev-steps-2",
+      "family": "dev-steps",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P74\",\"field\":\"price\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    }
+  ],
+  "batch_seconds": [
+    5.849176899995655,
+    6.8515803999616764,
+    8.064394499990158
+  ],
+  "peak_mib": 1039.646484375,
+  "reserved_mib": 1068.0
+}

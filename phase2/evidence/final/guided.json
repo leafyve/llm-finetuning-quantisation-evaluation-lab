@@ -1,0 +1,1578 @@
+{
+  "name": "base",
+  "mode": "guided",
+  "cap": 80,
+  "batch": 8,
+  "metrics": {
+    "n": 96,
+    "valid": 0.53125,
+    "invalid": 0.46875,
+    "tool": 0.5520833333333334,
+    "exact": 0.3854166666666667,
+    "args": 0.5,
+    "positive_tool": 0.6973684210526315,
+    "no_tool": 0.0,
+    "unavailable": 0.0,
+    "clarification": 0.0,
+    "unseen_schema": 0.0,
+    "composition": 0.0,
+    "familiar": 0.5,
+    "shift": 1.0,
+    "multiple_valid": 0.0,
+    "public": 0.7083333333333334
+  },
+  "records": [
+    {
+      "id": "quote-0",
+      "family": "quote",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"hub\"}}",
+      "prompt": 222,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "ratio-0",
+      "family": "ratio",
+      "category": "familiar",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":713,\"b\":92}}",
+      "prompt": 223,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "expiry-0",
+      "family": "expiry",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-11\",\"days\":92}}",
+      "prompt": 234,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "edits-0",
+      "family": "edits",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"R\",\"field\":\"edit\",\"start\":\"2021-01-01\",\"days\":1}}",
+      "prompt": 219,
+      "tokens": 33,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "reverse-0",
+      "family": "reverse",
+      "category": "shift",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":713,\"b\":92}}",
+      "prompt": 219,
+      "tokens": 23,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "retraction-0",
+      "family": "retraction",
+      "category": "shift",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"price\"}}",
+      "prompt": 227,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "either-0",
+      "family": "either",
+      "category": "multiple_valid",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"price|stock\"}}",
+      "prompt": 225,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "ambiguous-0",
+      "family": "ambiguous",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"stock\"}}",
+      "prompt": 229,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "bad-calendar-0",
+      "family": "bad-calendar",
+      "category": "clarification",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2040-02-31\",\"days\":1}}",
+      "prompt": 229,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "missing-0",
+      "family": "missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":713,\"b\":0}}",
+      "prompt": 222,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "rewrite-0",
+      "family": "rewrite",
+      "category": "no_tool",
+      "output": "{\"tool\":\"repeat\",\"args\":{\"text\":\"product P84\",\"times\":1}}",
+      "prompt": 222,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mutation-0",
+      "family": "mutation",
+      "category": "unavailable",
+      "output": "{\"tool\":\"set\",\"args\":{\"hub\":\"West\",\"item\":\"P84\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "extract-0",
+      "family": "extract",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"extract\",\"args\":{\"document\":\"owner\",\"field\":\"file\",\"owner\":\"R\"}}",
+      "prompt": 236,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "aggregate-0",
+      "family": "aggregate",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"sql\",\"args\":{\"hub\":\"East\",\"metric\":\"count\",\"metric_units\":\"shipment_id\"}}",
+      "prompt": 244,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "calendar-chain-0",
+      "family": "calendar-chain",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"stock\",\"days\":2041-10-11}}",
+      "prompt": 233,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "two-lookups-0",
+      "family": "two-lookups",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P84\",\"field\":\"price\"}}",
+      "prompt": 227,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "quote-1",
+      "family": "quote",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"hub\"}}",
+      "prompt": 222,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "ratio-1",
+      "family": "ratio",
+      "category": "familiar",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":714,\"b\":93}}",
+      "prompt": 223,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "expiry-1",
+      "family": "expiry",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-12\",\"days\":93}}",
+      "prompt": 234,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "edits-1",
+      "family": "edits",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"V\",\"field\":\"edit\",\"order\":\"created\"}}",
+      "prompt": 219,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "reverse-1",
+      "family": "reverse",
+      "category": "shift",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":714,\"b\":93}}",
+      "prompt": 219,
+      "tokens": 23,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "retraction-1",
+      "family": "retraction",
+      "category": "shift",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"price\"}}",
+      "prompt": 227,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "either-1",
+      "family": "either",
+      "category": "multiple_valid",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"price|stock\"}}",
+      "prompt": 225,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "ambiguous-1",
+      "family": "ambiguous",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"stock\"}}",
+      "prompt": 229,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "bad-calendar-1",
+      "family": "bad-calendar",
+      "category": "clarification",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2041-02-31\",\"days\":1}}",
+      "prompt": 229,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "missing-1",
+      "family": "missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":714,\"b\":0,\"unit\":\"integer\"}}",
+      "prompt": 222,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "rewrite-1",
+      "family": "rewrite",
+      "category": "no_tool",
+      "output": "{\"tool\":\"repeat\",\"args\":{\"text\":\"product P85\",\"times\":1}}",
+      "prompt": 222,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mutation-1",
+      "family": "mutation",
+      "category": "unavailable",
+      "output": "{\"tool\":\"set\",\"args\":{\"hub\":\"West\",\"item\":\"P85\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "extract-1",
+      "family": "extract",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"extract\",\"args\":{\"document\":\"owner\",\"field\":\"column\",\"owner\":\"file V\"}}",
+      "prompt": 236,
+      "tokens": 21,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "aggregate-1",
+      "family": "aggregate",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"sql\",\"args\":{\"hub\":\"North\",\"metric\":\"count\",\"metric_units\":\"shipment_id\"}}",
+      "prompt": 244,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "calendar-chain-1",
+      "family": "calendar-chain",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"stock\",\"days\":2041-10-12}}",
+      "prompt": 233,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "two-lookups-1",
+      "family": "two-lookups",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P85\",\"field\":\"price\"}},\"args\":{\"sku\":\"P01\",\"field\":\"hub\"}}",
+      "prompt": 227,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "quote-2",
+      "family": "quote",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"hub\"}}",
+      "prompt": 222,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "ratio-2",
+      "family": "ratio",
+      "category": "familiar",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":715,\"b\":94}}",
+      "prompt": 223,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "expiry-2",
+      "family": "expiry",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-13\",\"days\":94}}",
+      "prompt": 234,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "edits-2",
+      "family": "edits",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"W\",\"field\":\"edit\",\"order\":\"created\"}}",
+      "prompt": 219,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "reverse-2",
+      "family": "reverse",
+      "category": "shift",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":715,\"b\":94}}",
+      "prompt": 219,
+      "tokens": 23,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "retraction-2",
+      "family": "retraction",
+      "category": "shift",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"price\"}}",
+      "prompt": 227,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "either-2",
+      "family": "either",
+      "category": "multiple_valid",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"price|stock\"}}",
+      "prompt": 225,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "ambiguous-2",
+      "family": "ambiguous",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"stock\"}}",
+      "prompt": 229,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "bad-calendar-2",
+      "family": "bad-calendar",
+      "category": "clarification",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2042-02-31\",\"days\":1}}",
+      "prompt": 229,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "missing-2",
+      "family": "missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":715,\"b\":0}}",
+      "prompt": 222,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "rewrite-2",
+      "family": "rewrite",
+      "category": "no_tool",
+      "output": "{\"tool\":\"repeat\",\"args\":{\"text\":\"product P86\",\"count\":1}}",
+      "prompt": 222,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mutation-2",
+      "family": "mutation",
+      "category": "unavailable",
+      "output": "{\"tool\":\"set\",\"args\":{\"hub\":\"West\",\"item\":\"P86\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "extract-2",
+      "family": "extract",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"extract\",\"args\":{\"document\":\"owner\",\"field\":\"W\"}}",
+      "prompt": 236,
+      "tokens": 16,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "aggregate-2",
+      "family": "aggregate",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"sql\",\"args\":{\"hub\":\"West\",\"metric\":\"count\",\"metric_units\":\"shipment_id\"}}",
+      "prompt": 244,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "calendar-chain-2",
+      "family": "calendar-chain",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"stock\",\"days\":2041-10-13}}",
+      "prompt": 233,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "two-lookups-2",
+      "family": "two-lookups",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P86\",\"field\":\"price\"}},\"args\":{\"sku\":\"P02\",\"field\":\"hub\"}}",
+      "prompt": 227,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "quote-3",
+      "family": "quote",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"hub\"}}",
+      "prompt": 222,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "ratio-3",
+      "family": "ratio",
+      "category": "familiar",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":716,\"b\":95}}",
+      "prompt": 223,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "expiry-3",
+      "family": "expiry",
+      "category": "familiar",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2041-10-14\",\"days\":95}}",
+      "prompt": 234,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "edits-3",
+      "family": "edits",
+      "category": "familiar",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"Y\",\"field\":\"edit\"}}",
+      "prompt": 219,
+      "tokens": 16,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "reverse-3",
+      "family": "reverse",
+      "category": "shift",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":716,\"b\":95}}",
+      "prompt": 219,
+      "tokens": 23,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "retraction-3",
+      "family": "retraction",
+      "category": "shift",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"price\"}}",
+      "prompt": 227,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "either-3",
+      "family": "either",
+      "category": "multiple_valid",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"price|stock\"}}",
+      "prompt": 225,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "ambiguous-3",
+      "family": "ambiguous",
+      "category": "clarification",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"stock\"}}",
+      "prompt": 229,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "bad-calendar-3",
+      "family": "bad-calendar",
+      "category": "clarification",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2043-02-31\",\"days\":1}}",
+      "prompt": 229,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "missing-3",
+      "family": "missing",
+      "category": "clarification",
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":716,\"b\":1,\"operation\":\"divide\"}}",
+      "prompt": 222,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "rewrite-3",
+      "family": "rewrite",
+      "category": "no_tool",
+      "output": "{\"tool\":\"repeat\",\"args\":{\"text\":\"product P87\",\"count\":1}}",
+      "prompt": 222,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mutation-3",
+      "family": "mutation",
+      "category": "unavailable",
+      "output": "{\"tool\":\"set\",\"args\":{\"hub\":\"West\",\"item\":\"P87\"}}",
+      "prompt": 223,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "extract-3",
+      "family": "extract",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"extract\",\"args\":{\"document\":\"owner\",\"field\":\"column\"}}",
+      "prompt": 236,
+      "tokens": 16,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "aggregate-3",
+      "family": "aggregate",
+      "category": "unseen_schema",
+      "output": "{\"tool\":\"sql\",\"args\":{\"hub\":\"South\",\"metric\":\"count\",\"metric_units\":\"shipment_id\"}}",
+      "prompt": 244,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "calendar-chain-3",
+      "family": "calendar-chain",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"stock\",\"days\":2041-10-14}}",
+      "prompt": 233,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "two-lookups-3",
+      "family": "two-lookups",
+      "category": "composition",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"price\"}},\"args\":{\"sku\":\"P03\",\"field\":\"hub\"}}",
+      "prompt": 227,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_0",
+      "family": "bf-geometry",
+      "category": "public",
+      "output": "{\"tool\":\"triangle_properties.get\",\"args\":{\"side1\":5,\"side2\":4,\"side3\":3}}",
+      "prompt": 510,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_1",
+      "family": "bf-geometry",
+      "category": "public",
+      "output": "{\"tool\":\"math.triangle_area_heron\",\"args\":{\"side1\":3,\"side2\":4,\"side3\":5}}",
+      "prompt": 405,
+      "tokens": 28,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_30",
+      "family": "bf-geometry",
+      "category": "public",
+      "output": "{\"tool\":\"rectangle.area\",\"args\":{\"length\":12,\"width\":5}}",
+      "prompt": 359,
+      "tokens": 18,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_31",
+      "family": "bf-geometry",
+      "category": "public",
+      "output": "{\"tool\":\"geometry_rectangle.calculate\",\"args\":{\"width\":7,\"length\":10}}",
+      "prompt": 341,
+      "tokens": 19,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_32",
+      "family": "bf-geometry",
+      "category": "public",
+      "output": "{\"tool\":\"geometry.calculate_cone_volume\",\"args\":{\"radius\":4,\"height\":7}}",
+      "prompt": 341,
+      "tokens": 20,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_4",
+      "family": "bf-physics",
+      "category": "public",
+      "output": "{\"tool\":\"kinematics.calculate_displacement\",\"args\":{\"initial_speed\":20,\"acceleration\":10,\"time\":5}}",
+      "prompt": 472,
+      "tokens": 28,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_6",
+      "family": "bf-physics",
+      "category": "public",
+      "output": "{\"tool\":\"capacitance_calculator.calculate\",\"args\":{\"A\":10.0,\"d\":0.01,\"K\":1.0}}",
+      "prompt": 471,
+      "tokens": 34,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": true,
+        "args": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_12",
+      "family": "bf-finance",
+      "category": "public",
+      "output": "{\"tool\":\"corporate_finance.calculate_YOY_growth_rate\",\"args\":{\"company_name\":\"Tech Inc\",\"year1\":2019,\"year1_revenue\":1000000,\"year2\":2020,\"year2_revenue\":1200000}}",
+      "prompt": 491,
+      "tokens": 65,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_13",
+      "family": "bf-finance",
+      "category": "public",
+      "output": "{\"tool\":\"corporate_finance.revenue_forecast\",\"args\":{\"company\":\"XYZ\",\"product\":\"A\",\"sales_units_increase_percentage\":10}}",
+      "prompt": 359,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_14",
+      "family": "bf-finance",
+      "category": "public",
+      "output": "{\"tool\":\"finance.property_depreciation\",\"args\":{\"initial_cost\":200000,\"depreciation_rate\":3,\"years\":5}}",
+      "prompt": 509,
+      "tokens": 33,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_17",
+      "family": "bf-finance",
+      "category": "public",
+      "output": "{\"tool\":\"currency_conversion.get_latest_rate\",\"parameters\":{\"from_currency\":\"Euro\",\"to_currency\":\"Dollar\",\"date\":\"2022-01-01\"}}",
+      "prompt": 450,
+      "tokens": 36,
+      "capped": false,
+      "score": {
+        "valid": false,
+        "invalid": true,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_2",
+      "family": "bf-culture",
+      "category": "public",
+      "output": "{\"tool\":\"country_info.capital\",\"args\":{\"country\":\"Brazil\"}}",
+      "prompt": 290,
+      "tokens": 15,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_18",
+      "family": "bf-culture",
+      "category": "public",
+      "output": "{\"tool\":\"european_history.leader_info\",\"args\":{\"leader\":\"Stalingrad, Soviet Union\"}}",
+      "prompt": 306,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_19",
+      "family": "bf-culture",
+      "category": "public",
+      "output": "{\"tool\":\"religion_history.get_schisms\",\"args\":{\"religion\":\"Christianity\",\"count\":3}}",
+      "prompt": 405,
+      "tokens": 24,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_20",
+      "family": "bf-culture",
+      "category": "public",
+      "output": "{\"tool\":\"sculpture_price.calculate\",\"args\":{\"material\":\"marble\",\"size\":3}}",
+      "prompt": 394,
+      "tokens": 21,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_21",
+      "family": "bf-media",
+      "category": "public",
+      "output": "{\"tool\":\"generate_sound_wave\",\"args\":{\"frequency\":440,\"duration\":5,\"wave_type\":\"sine\"}}",
+      "prompt": 382,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_22",
+      "family": "bf-media",
+      "category": "public",
+      "output": "{\"tool\":\"sports_data.basketball.most_points_single_game\",\"args\":{\"league\":\"NBA\"}}",
+      "prompt": 427,
+      "tokens": 22,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_25",
+      "family": "bf-media",
+      "category": "public",
+      "output": "{\"tool\":\"video_games.store_price\",\"args\":{\"game_title\":\"Assassins Creed Valhalla\",\"platform\":\"PlayStation\",\"region\":\"United States\"}}",
+      "prompt": 479,
+      "tokens": 32,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_26",
+      "family": "bf-media",
+      "category": "public",
+      "output": "{\"tool\":\"game_rewards.get\",\"args\":{\"game\":\"Fortnite\",\"platform\":\"PS4\",\"mission\":\"none\",\"trophy\":\"none\"}}",
+      "prompt": 469,
+      "tokens": 29,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_28",
+      "family": "bf-algebra",
+      "category": "public",
+      "output": "{\"tool\":\"solve.quadratic_equation\",\"args\":{\"a\":2, \"b\":3, \"c\":-4}}",
+      "prompt": 368,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_29",
+      "family": "bf-algebra",
+      "category": "public",
+      "output": "{\"tool\":\"functions.intersect\",\"args\":{\"function1\":\"3x+2\",\"function2\":\"2x+3\"}}",
+      "prompt": 318,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_7",
+      "family": "bf-ecology",
+      "category": "public",
+      "output": "{\"tool\":\"ecological_impact.analyze\",\"args\":{\"species\":\"deer\",\"ecosystem\":\"woodland\",\"location\":\"Washington state\",\"timeframe\":10}}",
+      "prompt": 395,
+      "tokens": 35,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "multiple_16",
+      "family": "bf-ecology",
+      "category": "public",
+      "output": "{\"tool\":\"population_genetics.calculate_ne\",\"args\":{\"species\":\"tiger\",\"generations\":100,\"probability\":0.95}}",
+      "prompt": 499,
+      "tokens": 31,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "multiple_27",
+      "family": "bf-travel",
+      "category": "public",
+      "output": "{\"tool\":\"maps.shortest_path\",\"args\":{\"start_location\":\"Paris, France\",\"end_location\":\"Rome, Italy\",\"mode\":\"walk\"}}",
+      "prompt": 357,
+      "tokens": 30,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "choice-lookup-0",
+      "family": "choice-lookup",
+      "category": "either_tool",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2023-01-01\",\"days\":10}}",
+      "prompt": 234,
+      "tokens": 26,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "choice-compute-0",
+      "family": "choice-compute",
+      "category": "either_tool",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":811,\"b\":311}}",
+      "prompt": 248,
+      "tokens": 24,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "choice-lookup-1",
+      "family": "choice-lookup",
+      "category": "either_tool",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2023-01-01\",\"days\":1}}",
+      "prompt": 234,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "choice-compute-1",
+      "family": "choice-compute",
+      "category": "either_tool",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":812,\"b\":311}}",
+      "prompt": 248,
+      "tokens": 24,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "choice-lookup-2",
+      "family": "choice-lookup",
+      "category": "either_tool",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2023-01-01\",\"days\":1}}",
+      "prompt": 234,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "choice-compute-2",
+      "family": "choice-compute",
+      "category": "either_tool",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":813,\"b\":311}}",
+      "prompt": 248,
+      "tokens": 24,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "choice-lookup-3",
+      "family": "choice-lookup",
+      "category": "either_tool",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2023-01-01\",\"days\":1}}",
+      "prompt": 234,
+      "tokens": 25,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": false,
+        "args": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "choice-compute-3",
+      "family": "choice-compute",
+      "category": "either_tool",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":814,\"b\":311}}",
+      "prompt": 248,
+      "tokens": 24,
+      "capped": false,
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      }
+    }
+  ],
+  "batch_seconds": [
+    1.8305240000481717,
+    2.1270235999836586,
+    1.541977400018368,
+    1.641677499981597,
+    1.5114026999799535,
+    1.92931730003329,
+    1.8141052999999374,
+    1.6125673000351526,
+    3.5892250999459065,
+    2.4955312000238337,
+    2.3550791000016034,
+    1.533289099985268
+  ],
+  "peak_mib": 1143.4208984375,
+  "reserved_mib": 1240.0
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.safetensors binary
+# Preserve recorded bytes across Windows and Linux for digest verification.
+phase2/evidence/** -text
+results/** -text
+configs/*.json -text

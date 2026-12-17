@@ -1,0 +1,337 @@
+{
+  "kind": "base",
+  "mode": "base",
+  "batch_size": 1,
+  "repeats": 3,
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 207,
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.05,
+    "learning_rate": 0.0004,
+    "batch_size": 2,
+    "gradient_accumulation": 4,
+    "epochs": 3,
+    "sequence_length": 192,
+    "max_new_tokens": 48,
+    "eval_batch_size": 8
+  },
+  "summary": {
+    "n": 12,
+    "exact": 0.25,
+    "valid": 0.25,
+    "tool": 0.25,
+    "args": 0.25,
+    "args_given_tool": 1.0,
+    "mean_prompt_tokens": 114.25,
+    "generated_tokens": 231,
+    "capped": 0,
+    "load_seconds": 0.5750411999761127,
+    "peak_mib": 956.98388671875,
+    "median_batch_ms": 591.7750500084367,
+    "seconds": 7.29316220007604,
+    "requests_per_second": 1.6453768160915008,
+    "tokens_per_second": 31.67350370976139
+  },
+  "batch_seconds": [
+    0.47254059999249876,
+    0.6068314000149257,
+    0.8152412000345066,
+    0.5661221999907866,
+    0.4179289000458084,
+    0.5509292999631725,
+    0.7940225999918766,
+    0.6082687000161968,
+    0.4524330999702215,
+    0.5767187000019476,
+    0.8248606000561267,
+    0.607264899997972
+  ],
+  "predictions": [
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"hub\",\"args\":{\"sku\":\"P74\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"put M beside K\",\"args\":{\"K\":\"K\",\"M\":\"M\"}}",
+      "tokens": 19,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"hub\",\"args\":{\"sku\":\"P74\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 1,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 1,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 1,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"put M beside K\",\"args\":{\"K\":\"K\",\"M\":\"M\"}}",
+      "tokens": 19,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 1,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"hub\",\"args\":{\"sku\":\"P74\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 2,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 2,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 2,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"put M beside K\",\"args\":{\"K\":\"K\",\"M\":\"M\"}}",
+      "tokens": 19,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 2,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    }
+  ]
+}

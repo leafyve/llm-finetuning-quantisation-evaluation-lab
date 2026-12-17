@@ -1,0 +1,8 @@
+{
+  "prompt": "few",
+  "final": [
+    "sft-long",
+    "sft-repeat"
+  ],
+  "winner": "long"
+}

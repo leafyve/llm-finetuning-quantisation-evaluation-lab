@@ -1,0 +1,540 @@
+{
+  "engine": {
+    "tools.py": "eef882031a1664c14382a99a8db15863bbe7448822f76e9810c614fd466c116c",
+    "contracts.py": "973bd88cd9f62e9cf3d6af949434323587940c41bb1a52faf935edbd37b39e26",
+    "fixtures.json": "930a922984c5c4ad899ff133a41d85d39b37437abd1df39fdbd013412f719ec7",
+    "bm25.py": "5042c6ff001c79106ce4597ffb55c9df325888be6f57ab22574adcaf2049a7c8"
+  },
+  "plans": "3e0d1f63d92722b546dd22254ac4b877f69c9ea104fb7bfc1145875867e28925",
+  "rows": [
+    {
+      "id": "replenish-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "delay-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "pickup-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "stock-window-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-21",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-21:1",
+              "value": "2052-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "pair-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "same-item-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "schedule-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "audit-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-21",
+              "days": 108
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-21:108",
+              "value": "2053-04-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bundle-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "replenish-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "delay-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "pickup-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "stock-window-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-22",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-22:1",
+              "value": "2052-12-23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2051-02-25",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2051-02-25:1",
+              "value": "2051-02-26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "same-item-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "schedule-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "audit-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-22",
+              "days": 109
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-22:109",
+              "value": "2053-04-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bundle-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "replenish-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "delay-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "pickup-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "stock-window-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-23",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-23:1",
+              "value": "2052-12-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2051-02-26",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2051-02-26:1",
+              "value": "2051-02-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "same-item-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "schedule-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "audit-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-23",
+              "days": 110
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-23:110",
+              "value": "2053-04-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bundle-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "replenish-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2023-01-01",
+              "days": 4
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2023-01-01:4",
+              "value": "2023-01-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invoice-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "multiply",
+              "a": 111,
+              "b": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:multiply:111:1",
+              "value": "111"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delay-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "pickup-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "stock-window-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-24",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-24:1",
+              "value": "2052-12-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2051-02-27",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2051-02-27:1",
+              "value": "2051-02-28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "same-item-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "schedule-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "audit-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-24",
+              "days": 111
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-24:111",
+              "value": "2053-04-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bundle-3",
+      "error": "schema",
+      "trace": []
+    }
+  ]
+}

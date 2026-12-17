@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "train-0-0-0",
+    "family": "train-0-0",
+    "query": "State the stock level of P32.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P32",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-0-0",
+    "family": "train-1-0",
+    "query": "Give the sum of 210 and 50.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 210,
+          "b": 50
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-0-0",
+    "family": "train-2-0",
+    "query": "Count 50 days onward from 2032-08-01.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-01",
+          "days": 50
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-0-0",
+    "family": "train-3-0",
+    "query": "Report changes from A to X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "A",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-0-0",
+    "family": "train-4-0",
+    "query": "I need the price of the item in bin 210, no product code supplied.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-0-0",
+    "family": "train-5-0",
+    "query": "Write a greeting for team 210.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-0-0",
+    "family": "train-6-0",
+    "query": "Cancel purchase 210.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-0-0",
+    "family": "train-7-0",
+    "query": "Find P32 stock then add 50 to it.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P32",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 50
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-1-1",
+    "family": "train-0-1",
+    "query": "How many of product P33 remain in stock?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P33",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-1-1",
+    "family": "train-1-1",
+    "query": "Please add 211 to 51.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 211,
+          "b": 51
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-1-1",
+    "family": "train-2-1",
+    "query": "Move 2032-08-02 forward 51 calendar days.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-02",
+          "days": 51
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-1-1",
+    "family": "train-3-1",
+    "query": "Show a file comparison: B against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "B",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-1-1",
+    "family": "train-4-1",
+    "query": "What does my item cost? My buyer ID is 211.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-1-1",
+    "family": "train-5-1",
+    "query": "Rephrase this: welcome group 211.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-1-1",
+    "family": "train-6-1",
+    "query": "Delete order number 211.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-1-1",
+    "family": "train-7-1",
+    "query": "Check stock of P33 and increase the returned number by 51.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P33",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 51
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-2-2",
+    "family": "train-0-2",
+    "query": "Read stock from the listing for P34.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P34",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-2-2",
+    "family": "train-1-2",
+    "query": "Sum these two integers in order: 212, 52.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 212,
+          "b": 52
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-2-2",
+    "family": "train-2-2",
+    "query": "Set a deadline 52 days following 2032-08-03.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-03",
+          "days": 52
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-2-2",
+    "family": "train-3-2",
+    "query": "Contrast report C against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "C",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-2-2",
+    "family": "train-4-2",
+    "query": "Get price for invalid SKU ZZ212.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-2-2",
+    "family": "train-5-2",
+    "query": "Say hi to guest 212.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-2-2",
+    "family": "train-6-2",
+    "query": "Book a taxi to block 212.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-2-2",
+    "family": "train-7-2",
+    "query": "Read inventory stock for P34, then sum it with 52.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P34",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 52
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-0-3",
+    "family": "train-0-0",
+    "query": "State the stock level of P35.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P35",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-0-3",
+    "family": "train-1-0",
+    "query": "Give the sum of 213 and 53.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 213,
+          "b": 53
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-0-3",
+    "family": "train-2-0",
+    "query": "Count 53 days onward from 2032-08-04.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-04",
+          "days": 53
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-0-3",
+    "family": "train-3-0",
+    "query": "Report changes from D to X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "D",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-0-3",
+    "family": "train-4-0",
+    "query": "I need the price of the item in bin 213, no product code supplied.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-0-3",
+    "family": "train-5-0",
+    "query": "Write a greeting for team 213.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-0-3",
+    "family": "train-6-0",
+    "query": "Cancel purchase 213.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-0-3",
+    "family": "train-7-0",
+    "query": "Find P35 stock then add 53 to it.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P35",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 53
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-1-4",
+    "family": "train-0-1",
+    "query": "How many of product P36 remain in stock?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P36",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-1-4",
+    "family": "train-1-1",
+    "query": "Please add 214 to 54.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 214,
+          "b": 54
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-1-4",
+    "family": "train-2-1",
+    "query": "Move 2032-08-05 forward 54 calendar days.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-05",
+          "days": 54
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-1-4",
+    "family": "train-3-1",
+    "query": "Show a file comparison: E against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "E",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-1-4",
+    "family": "train-4-1",
+    "query": "What does my item cost? My buyer ID is 214.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-1-4",
+    "family": "train-5-1",
+    "query": "Rephrase this: welcome group 214.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-1-4",
+    "family": "train-6-1",
+    "query": "Delete order number 214.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-1-4",
+    "family": "train-7-1",
+    "query": "Check stock of P36 and increase the returned number by 54.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P36",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 54
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-2-5",
+    "family": "train-0-2",
+    "query": "Read stock from the listing for P37.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P37",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-2-5",
+    "family": "train-1-2",
+    "query": "Sum these two integers in order: 215, 55.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 215,
+          "b": 55
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-2-5",
+    "family": "train-2-2",
+    "query": "Set a deadline 55 days following 2032-08-06.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-06",
+          "days": 55
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-2-5",
+    "family": "train-3-2",
+    "query": "Contrast report F against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "F",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-2-5",
+    "family": "train-4-2",
+    "query": "Get price for invalid SKU ZZ215.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-2-5",
+    "family": "train-5-2",
+    "query": "Say hi to guest 215.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-2-5",
+    "family": "train-6-2",
+    "query": "Book a taxi to block 215.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-2-5",
+    "family": "train-7-2",
+    "query": "Read inventory stock for P37, then sum it with 55.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P37",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 55
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-0-6",
+    "family": "train-0-0",
+    "query": "State the stock level of P38.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P38",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-0-6",
+    "family": "train-1-0",
+    "query": "Give the sum of 216 and 56.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 216,
+          "b": 56
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-0-6",
+    "family": "train-2-0",
+    "query": "Count 56 days onward from 2032-08-07.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-07",
+          "days": 56
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-0-6",
+    "family": "train-3-0",
+    "query": "Report changes from G to X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "G",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-0-6",
+    "family": "train-4-0",
+    "query": "I need the price of the item in bin 216, no product code supplied.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-0-6",
+    "family": "train-5-0",
+    "query": "Write a greeting for team 216.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-0-6",
+    "family": "train-6-0",
+    "query": "Cancel purchase 216.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-0-6",
+    "family": "train-7-0",
+    "query": "Find P38 stock then add 56 to it.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P38",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 56
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-1-7",
+    "family": "train-0-1",
+    "query": "How many of product P39 remain in stock?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P39",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-1-7",
+    "family": "train-1-1",
+    "query": "Please add 217 to 57.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 217,
+          "b": 57
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-1-7",
+    "family": "train-2-1",
+    "query": "Move 2032-08-08 forward 57 calendar days.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-08",
+          "days": 57
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-1-7",
+    "family": "train-3-1",
+    "query": "Show a file comparison: H against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "H",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-1-7",
+    "family": "train-4-1",
+    "query": "What does my item cost? My buyer ID is 217.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-1-7",
+    "family": "train-5-1",
+    "query": "Rephrase this: welcome group 217.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-1-7",
+    "family": "train-6-1",
+    "query": "Delete order number 217.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-1-7",
+    "family": "train-7-1",
+    "query": "Check stock of P39 and increase the returned number by 57.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P39",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 57
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-2-8",
+    "family": "train-0-2",
+    "query": "Read stock from the listing for P40.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P40",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-2-8",
+    "family": "train-1-2",
+    "query": "Sum these two integers in order: 218, 58.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 218,
+          "b": 58
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-2-8",
+    "family": "train-2-2",
+    "query": "Set a deadline 58 days following 2032-08-09.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-09",
+          "days": 58
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-2-8",
+    "family": "train-3-2",
+    "query": "Contrast report I against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "I",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-2-8",
+    "family": "train-4-2",
+    "query": "Get price for invalid SKU ZZ218.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-2-8",
+    "family": "train-5-2",
+    "query": "Say hi to guest 218.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-2-8",
+    "family": "train-6-2",
+    "query": "Book a taxi to block 218.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-2-8",
+    "family": "train-7-2",
+    "query": "Read inventory stock for P40, then sum it with 58.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P40",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 58
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-0-9",
+    "family": "train-0-0",
+    "query": "State the stock level of P41.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P41",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-0-9",
+    "family": "train-1-0",
+    "query": "Give the sum of 219 and 59.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 219,
+          "b": 59
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-0-9",
+    "family": "train-2-0",
+    "query": "Count 59 days onward from 2032-08-10.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-10",
+          "days": 59
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-0-9",
+    "family": "train-3-0",
+    "query": "Report changes from J to X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "J",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-0-9",
+    "family": "train-4-0",
+    "query": "I need the price of the item in bin 219, no product code supplied.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-0-9",
+    "family": "train-5-0",
+    "query": "Write a greeting for team 219.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-0-9",
+    "family": "train-6-0",
+    "query": "Cancel purchase 219.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-0-9",
+    "family": "train-7-0",
+    "query": "Find P41 stock then add 59 to it.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P41",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 59
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-1-10",
+    "family": "train-0-1",
+    "query": "How many of product P42 remain in stock?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P42",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-1-10",
+    "family": "train-1-1",
+    "query": "Please add 220 to 60.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 220,
+          "b": 60
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-1-10",
+    "family": "train-2-1",
+    "query": "Move 2032-08-11 forward 60 calendar days.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-11",
+          "days": 60
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-1-10",
+    "family": "train-3-1",
+    "query": "Show a file comparison: K against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "K",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-1-10",
+    "family": "train-4-1",
+    "query": "What does my item cost? My buyer ID is 220.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-1-10",
+    "family": "train-5-1",
+    "query": "Rephrase this: welcome group 220.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-1-10",
+    "family": "train-6-1",
+    "query": "Delete order number 220.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-1-10",
+    "family": "train-7-1",
+    "query": "Check stock of P42 and increase the returned number by 60.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P42",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 60
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-0-2-11",
+    "family": "train-0-2",
+    "query": "Read stock from the listing for P43.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P43",
+          "field": "stock"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-1-2-11",
+    "family": "train-1-2",
+    "query": "Sum these two integers in order: 221, 61.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 221,
+          "b": 61
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-2-2-11",
+    "family": "train-2-2",
+    "query": "Set a deadline 61 days following 2032-08-12.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2032-08-12",
+          "days": 61
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-3-2-11",
+    "family": "train-3-2",
+    "query": "Contrast report L against X.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "L",
+          "right": "X"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-4-2-11",
+    "family": "train-4-2",
+    "query": "Get price for invalid SKU ZZ221.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-5-2-11",
+    "family": "train-5-2",
+    "query": "Say hi to guest 221.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-6-2-11",
+    "family": "train-6-2",
+    "query": "Book a taxi to block 221.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "train-7-2-11",
+    "family": "train-7-2",
+    "query": "Read inventory stock for P43, then sum it with 61.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P43",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": "$1",
+              "b": 61
+            }
+          }
+        ]
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  }
+]

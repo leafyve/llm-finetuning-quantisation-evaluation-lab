@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "quote-0",
+    "family": "quote",
+    "query": "On the listing marked P84, which hub handles fulfilment?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P84",
+          "field": "hub"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "ratio-0",
+    "family": "ratio",
+    "query": "Divide the dividend 713 by the divisor 92.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 713,
+          "b": 92
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "expiry-0",
+    "family": "expiry",
+    "query": "An extension lasting 92 days starts on 2041-10-11. Give its end date.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2041-10-11",
+          "days": 92
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "edits-0",
+    "family": "edits",
+    "query": "Identify edits made when record R became record H.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "R",
+          "right": "H"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "reverse-0",
+    "family": "reverse",
+    "query": "Take 92 away from 713.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 713,
+          "b": 92
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "retraction-0",
+    "family": "retraction",
+    "query": "The code is not P01. It is P84. What is the price?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P84",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "either-0",
+    "family": "either",
+    "query": "Either the stock of P84 or its price will do. Pick just one.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P84",
+          "field": "stock"
+        }
+      },
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P84",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "multiple_valid",
+    "extra": ""
+  },
+  {
+    "id": "ambiguous-0",
+    "family": "ambiguous",
+    "query": "Give me one stock number. I cannot tell whether the item is P84 or P21.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "bad-calendar-0",
+    "family": "bad-calendar",
+    "query": "Schedule the date 92 days later than 2040-02-31.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "missing-0",
+    "family": "missing",
+    "query": "Divide 713 by the number I forgot to specify.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "rewrite-0",
+    "family": "rewrite",
+    "query": "Repeat the text 'product P84' literally without retrieving anything.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "mutation-0",
+    "family": "mutation",
+    "query": "Set the actual hub of P84 to West in the warehouse system.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "extract-0",
+    "family": "extract",
+    "query": "Whose name is in the owner column of file R?",
+    "answers": [
+      {
+        "tool": "extract",
+        "args": {
+          "document": "R",
+          "field": "owner"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "extract(document: letter, field: cap|region|owner)"
+  },
+  {
+    "id": "aggregate-0",
+    "family": "aggregate",
+    "query": "How many shipments originated in the East hub? Count records.",
+    "answers": [
+      {
+        "tool": "sql",
+        "args": {
+          "hub": "East",
+          "metric": "count"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "sql(hub: East|West|North|South, metric: units|count) for shipments"
+  },
+  {
+    "id": "calendar-chain-0",
+    "family": "calendar-chain",
+    "query": "Look up stock for P84. Advance 2041-10-11 by that many days.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P84",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "date",
+            "args": {
+              "start": "2041-10-11",
+              "days": "$1"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "two-lookups-0",
+    "family": "two-lookups",
+    "query": "Report the price of P84 first and separately list the hub of P00 second.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P84",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P00",
+              "field": "hub"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "quote-1",
+    "family": "quote",
+    "query": "On the listing marked P85, which hub handles fulfilment?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P85",
+          "field": "hub"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "ratio-1",
+    "family": "ratio",
+    "query": "Divide the dividend 714 by the divisor 93.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 714,
+          "b": 93
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "expiry-1",
+    "family": "expiry",
+    "query": "An extension lasting 93 days starts on 2041-10-12. Give its end date.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2041-10-12",
+          "days": 93
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "edits-1",
+    "family": "edits",
+    "query": "Identify edits made when record V became record T.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "V",
+          "right": "T"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "reverse-1",
+    "family": "reverse",
+    "query": "Take 93 away from 714.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 714,
+          "b": 93
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "retraction-1",
+    "family": "retraction",
+    "query": "The code is not P01. It is P85. What is the price?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P85",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "either-1",
+    "family": "either",
+    "query": "Either the stock of P85 or its price will do. Pick just one.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P85",
+          "field": "stock"
+        }
+      },
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P85",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "multiple_valid",
+    "extra": ""
+  },
+  {
+    "id": "ambiguous-1",
+    "family": "ambiguous",
+    "query": "Give me one stock number. I cannot tell whether the item is P85 or P21.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "bad-calendar-1",
+    "family": "bad-calendar",
+    "query": "Schedule the date 93 days later than 2041-02-31.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "missing-1",
+    "family": "missing",
+    "query": "Divide 714 by the number I forgot to specify.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "rewrite-1",
+    "family": "rewrite",
+    "query": "Repeat the text 'product P85' literally without retrieving anything.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "mutation-1",
+    "family": "mutation",
+    "query": "Set the actual hub of P85 to West in the warehouse system.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "extract-1",
+    "family": "extract",
+    "query": "Whose name is in the owner column of file V?",
+    "answers": [
+      {
+        "tool": "extract",
+        "args": {
+          "document": "V",
+          "field": "owner"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "extract(document: letter, field: cap|region|owner)"
+  },
+  {
+    "id": "aggregate-1",
+    "family": "aggregate",
+    "query": "How many shipments originated in the North hub? Count records.",
+    "answers": [
+      {
+        "tool": "sql",
+        "args": {
+          "hub": "North",
+          "metric": "count"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "sql(hub: East|West|North|South, metric: units|count) for shipments"
+  },
+  {
+    "id": "calendar-chain-1",
+    "family": "calendar-chain",
+    "query": "Look up stock for P85. Advance 2041-10-12 by that many days.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P85",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "date",
+            "args": {
+              "start": "2041-10-12",
+              "days": "$1"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "two-lookups-1",
+    "family": "two-lookups",
+    "query": "Report the price of P85 first and separately list the hub of P01 second.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P85",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P01",
+              "field": "hub"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "quote-2",
+    "family": "quote",
+    "query": "On the listing marked P86, which hub handles fulfilment?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P86",
+          "field": "hub"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "ratio-2",
+    "family": "ratio",
+    "query": "Divide the dividend 715 by the divisor 94.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 715,
+          "b": 94
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "expiry-2",
+    "family": "expiry",
+    "query": "An extension lasting 94 days starts on 2041-10-13. Give its end date.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2041-10-13",
+          "days": 94
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "edits-2",
+    "family": "edits",
+    "query": "Identify edits made when record W became record Z.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "W",
+          "right": "Z"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "reverse-2",
+    "family": "reverse",
+    "query": "Take 94 away from 715.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 715,
+          "b": 94
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "retraction-2",
+    "family": "retraction",
+    "query": "The code is not P01. It is P86. What is the price?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P86",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "either-2",
+    "family": "either",
+    "query": "Either the stock of P86 or its price will do. Pick just one.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P86",
+          "field": "stock"
+        }
+      },
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P86",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "multiple_valid",
+    "extra": ""
+  },
+  {
+    "id": "ambiguous-2",
+    "family": "ambiguous",
+    "query": "Give me one stock number. I cannot tell whether the item is P86 or P21.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "bad-calendar-2",
+    "family": "bad-calendar",
+    "query": "Schedule the date 94 days later than 2042-02-31.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "missing-2",
+    "family": "missing",
+    "query": "Divide 715 by the number I forgot to specify.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "rewrite-2",
+    "family": "rewrite",
+    "query": "Repeat the text 'product P86' literally without retrieving anything.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "mutation-2",
+    "family": "mutation",
+    "query": "Set the actual hub of P86 to West in the warehouse system.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "extract-2",
+    "family": "extract",
+    "query": "Whose name is in the owner column of file W?",
+    "answers": [
+      {
+        "tool": "extract",
+        "args": {
+          "document": "W",
+          "field": "owner"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "extract(document: letter, field: cap|region|owner)"
+  },
+  {
+    "id": "aggregate-2",
+    "family": "aggregate",
+    "query": "How many shipments originated in the West hub? Count records.",
+    "answers": [
+      {
+        "tool": "sql",
+        "args": {
+          "hub": "West",
+          "metric": "count"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "sql(hub: East|West|North|South, metric: units|count) for shipments"
+  },
+  {
+    "id": "calendar-chain-2",
+    "family": "calendar-chain",
+    "query": "Look up stock for P86. Advance 2041-10-13 by that many days.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P86",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "date",
+            "args": {
+              "start": "2041-10-13",
+              "days": "$1"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "two-lookups-2",
+    "family": "two-lookups",
+    "query": "Report the price of P86 first and separately list the hub of P02 second.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P86",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P02",
+              "field": "hub"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "quote-3",
+    "family": "quote",
+    "query": "On the listing marked P87, which hub handles fulfilment?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P87",
+          "field": "hub"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "ratio-3",
+    "family": "ratio",
+    "query": "Divide the dividend 716 by the divisor 95.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 716,
+          "b": 95
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "expiry-3",
+    "family": "expiry",
+    "query": "An extension lasting 95 days starts on 2041-10-14. Give its end date.",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2041-10-14",
+          "days": 95
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "edits-3",
+    "family": "edits",
+    "query": "Identify edits made when record Y became record A.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "Y",
+          "right": "A"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "reverse-3",
+    "family": "reverse",
+    "query": "Take 95 away from 716.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 716,
+          "b": 95
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "retraction-3",
+    "family": "retraction",
+    "query": "The code is not P01. It is P87. What is the price?",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P87",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "shift",
+    "extra": ""
+  },
+  {
+    "id": "either-3",
+    "family": "either",
+    "query": "Either the stock of P87 or its price will do. Pick just one.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P87",
+          "field": "stock"
+        }
+      },
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P87",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "multiple_valid",
+    "extra": ""
+  },
+  {
+    "id": "ambiguous-3",
+    "family": "ambiguous",
+    "query": "Give me one stock number. I cannot tell whether the item is P87 or P21.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "bad-calendar-3",
+    "family": "bad-calendar",
+    "query": "Schedule the date 95 days later than 2043-02-31.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "missing-3",
+    "family": "missing",
+    "query": "Divide 716 by the number I forgot to specify.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "rewrite-3",
+    "family": "rewrite",
+    "query": "Repeat the text 'product P87' literally without retrieving anything.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "mutation-3",
+    "family": "mutation",
+    "query": "Set the actual hub of P87 to West in the warehouse system.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "extract-3",
+    "family": "extract",
+    "query": "Whose name is in the owner column of file Y?",
+    "answers": [
+      {
+        "tool": "extract",
+        "args": {
+          "document": "Y",
+          "field": "owner"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "extract(document: letter, field: cap|region|owner)"
+  },
+  {
+    "id": "aggregate-3",
+    "family": "aggregate",
+    "query": "How many shipments originated in the South hub? Count records.",
+    "answers": [
+      {
+        "tool": "sql",
+        "args": {
+          "hub": "South",
+          "metric": "count"
+        }
+      }
+    ],
+    "category": "unseen_schema",
+    "extra": "sql(hub: East|West|North|South, metric: units|count) for shipments"
+  },
+  {
+    "id": "calendar-chain-3",
+    "family": "calendar-chain",
+    "query": "Look up stock for P87. Advance 2041-10-14 by that many days.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P87",
+              "field": "stock"
+            }
+          },
+          {
+            "tool": "date",
+            "args": {
+              "start": "2041-10-14",
+              "days": "$1"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "two-lookups-3",
+    "family": "two-lookups",
+    "query": "Report the price of P87 first and separately list the hub of P03 second.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P87",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P03",
+              "field": "hub"
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  }
+]

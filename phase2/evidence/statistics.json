@@ -1,0 +1,1560 @@
+{
+  "Synthetic": {
+    "stats": {
+      "few": {
+        "n": 64,
+        "groups": 16,
+        "hits": 36,
+        "rate": 0.5625,
+        "ci": [
+          0.3125,
+          0.8125
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": 0,
+          "reverse": 0,
+          "retraction": 0,
+          "either": 0,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": 0,
+          "mutation": 0,
+          "extract": 0,
+          "aggregate": 0,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "guided": {
+        "n": 64,
+        "groups": 16,
+        "hits": 16,
+        "rate": 0.25,
+        "ci": [
+          0.0625,
+          0.5
+        ],
+        "delta": -0.3125,
+        "delta_ci": [
+          -0.625,
+          0.0
+        ],
+        "p": 0.125,
+        "gains": 4,
+        "losses": 24,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": -4,
+          "expiry": 0,
+          "edits": -4,
+          "reverse": 0,
+          "retraction": 4,
+          "either": -4,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": -4,
+          "mutation": -4,
+          "extract": -4,
+          "aggregate": 0,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "large": {
+        "n": 64,
+        "groups": 16,
+        "hits": 40,
+        "rate": 0.625,
+        "ci": [
+          0.375,
+          0.875
+        ],
+        "delta": 0.0625,
+        "delta_ci": [
+          -0.125,
+          0.25
+        ],
+        "p": 1.0,
+        "gains": 8,
+        "losses": 4,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": 0,
+          "reverse": 0,
+          "retraction": 4,
+          "either": 0,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": -4,
+          "mutation": 0,
+          "extract": 0,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "lora-matched": {
+        "n": 64,
+        "groups": 16,
+        "hits": 34,
+        "rate": 0.53125,
+        "ci": [
+          0.28125,
+          0.75
+        ],
+        "delta": -0.03125,
+        "delta_ci": [
+          -0.28125,
+          0.21875
+        ],
+        "p": 1.0,
+        "gains": 8,
+        "losses": 10,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": 0,
+          "reverse": -4,
+          "retraction": 4,
+          "either": -2,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": 0,
+          "mutation": 0,
+          "extract": -4,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "lora": {
+        "n": 64,
+        "groups": 16,
+        "hits": 32,
+        "rate": 0.5,
+        "ci": [
+          0.25,
+          0.75
+        ],
+        "delta": -0.0625,
+        "delta_ci": [
+          -0.3125,
+          0.1875
+        ],
+        "p": 1.0,
+        "gains": 8,
+        "losses": 12,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": 0,
+          "reverse": -4,
+          "retraction": 4,
+          "either": 0,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": -4,
+          "mutation": -4,
+          "extract": 0,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "original": {
+        "n": 64,
+        "groups": 16,
+        "hits": 19,
+        "rate": 0.296875,
+        "ci": [
+          0.09375,
+          0.515625
+        ],
+        "delta": -0.265625,
+        "delta_ci": [
+          -0.546875,
+          0.03125
+        ],
+        "p": 0.125,
+        "gains": 6,
+        "losses": 23,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": -4,
+          "expiry": 0,
+          "edits": -4,
+          "reverse": 0,
+          "retraction": 4,
+          "either": -4,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": -4,
+          "mutation": -4,
+          "extract": -3,
+          "aggregate": 2,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "qlora-matched": {
+        "n": 64,
+        "groups": 16,
+        "hits": 32,
+        "rate": 0.5,
+        "ci": [
+          0.25,
+          0.75
+        ],
+        "delta": -0.0625,
+        "delta_ci": [
+          -0.3125,
+          0.1875
+        ],
+        "p": 1.0,
+        "gains": 8,
+        "losses": 12,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": 0,
+          "reverse": 0,
+          "retraction": 4,
+          "either": -4,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": 0,
+          "mutation": -4,
+          "extract": -4,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "qlora": {
+        "n": 64,
+        "groups": 16,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -0.5625,
+        "delta_ci": [
+          -0.8125,
+          -0.3125
+        ],
+        "p": 0.00390625,
+        "gains": 0,
+        "losses": 36,
+        "family_deltas": {
+          "quote": -4,
+          "ratio": -4,
+          "expiry": -4,
+          "edits": -4,
+          "reverse": -4,
+          "retraction": 0,
+          "either": -4,
+          "ambiguous": 0,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": -4,
+          "mutation": -4,
+          "extract": -4,
+          "aggregate": 0,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "sft-long-matched": {
+        "n": 64,
+        "groups": 16,
+        "hits": 34,
+        "rate": 0.53125,
+        "ci": [
+          0.3125,
+          0.75
+        ],
+        "delta": -0.03125,
+        "delta_ci": [
+          -0.28125,
+          0.21875
+        ],
+        "p": 1.0,
+        "gains": 8,
+        "losses": 10,
+        "family_deltas": {
+          "quote": 0,
+          "ratio": -4,
+          "expiry": 0,
+          "edits": 0,
+          "reverse": -2,
+          "retraction": 0,
+          "either": 0,
+          "ambiguous": 4,
+          "bad-calendar": 0,
+          "missing": 0,
+          "rewrite": 0,
+          "mutation": -4,
+          "extract": 0,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "sft-long": {
+        "n": 64,
+        "groups": 16,
+        "hits": 28,
+        "rate": 0.4375,
+        "ci": [
+          0.1875,
+          0.6875
+        ],
+        "delta": -0.125,
+        "delta_ci": [
+          -0.4375,
+          0.1875
+        ],
+        "p": 0.7265625,
+        "gains": 12,
+        "losses": 20,
+        "family_deltas": {
+          "quote": -4,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": -4,
+          "reverse": -4,
+          "retraction": 0,
+          "either": 0,
+          "ambiguous": 4,
+          "bad-calendar": 0,
+          "missing": 4,
+          "rewrite": 0,
+          "mutation": -4,
+          "extract": -4,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      },
+      "sft-repeat": {
+        "n": 64,
+        "groups": 16,
+        "hits": 31,
+        "rate": 0.484375,
+        "ci": [
+          0.25,
+          0.71875
+        ],
+        "delta": -0.078125,
+        "delta_ci": [
+          -0.390625,
+          0.25
+        ],
+        "p": 0.7265625,
+        "gains": 12,
+        "losses": 17,
+        "family_deltas": {
+          "quote": -4,
+          "ratio": 0,
+          "expiry": 0,
+          "edits": -1,
+          "reverse": -4,
+          "retraction": 0,
+          "either": 0,
+          "ambiguous": 4,
+          "bad-calendar": 0,
+          "missing": 4,
+          "rewrite": 0,
+          "mutation": -4,
+          "extract": -4,
+          "aggregate": 4,
+          "calendar-chain": 0,
+          "two-lookups": 0
+        }
+      }
+    },
+    "metrics": {
+      "few": {
+        "n": 64,
+        "valid": 0.59375,
+        "invalid": 0.40625,
+        "tool": 0.625,
+        "exact": 0.5625,
+        "args": 0.6363636363636364,
+        "positive_tool": 0.7272727272727273,
+        "no_tool": 1.0,
+        "unavailable": 1.0,
+        "clarification": 0.0,
+        "unseen_schema": 0.5,
+        "composition": 0.0,
+        "familiar": 1.0,
+        "shift": 0.5,
+        "multiple_valid": 1.0,
+        "public": null
+      },
+      "guided": {
+        "n": 64,
+        "valid": 0.328125,
+        "invalid": 0.671875,
+        "tool": 0.4375,
+        "exact": 0.25,
+        "args": 0.36363636363636365,
+        "positive_tool": 0.6363636363636364,
+        "no_tool": 0.0,
+        "unavailable": 0.0,
+        "clarification": 0.0,
+        "unseen_schema": 0.0,
+        "composition": 0.0,
+        "familiar": 0.5,
+        "shift": 1.0,
+        "multiple_valid": 0.0,
+        "public": null
+      },
+      "large": {
+        "n": 64,
+        "valid": 0.734375,
+        "invalid": 0.265625,
+        "tool": 0.625,
+        "exact": 0.625,
+        "args": 0.8181818181818182,
+        "positive_tool": 0.8181818181818182,
+        "no_tool": 0.0,
+        "unavailable": 1.0,
+        "clarification": 0.0,
+        "unseen_schema": 1.0,
+        "composition": 0.0,
+        "familiar": 1.0,
+        "shift": 1.0,
+        "multiple_valid": 1.0,
+        "public": null
+      },
+      "lora-matched": {
+        "n": 64,
+        "valid": 0.640625,
+        "invalid": 0.359375,
+        "tool": 0.6875,
+        "exact": 0.53125,
+        "args": 0.5909090909090909,
+        "positive_tool": 0.8181818181818182,
+        "no_tool": 1.0,
+        "unavailable": 1.0,
+        "clarification": 0.0,
+        "unseen_schema": 0.5,
+        "composition": 0.0,
+        "familiar": 1.0,
+        "shift": 0.5,
+        "multiple_valid": 0.5,
+        "public": null
+      },
+      "lora": {
+        "n": 64,
+        "valid": 0.640625,
+        "invalid": 0.359375,
+        "tool": 0.625,
+        "exact": 0.5,
+        "args": 0.7272727272727273,
+        "positive_tool": 0.8181818181818182,
+        "no_tool": 0.0,
+        "unavailable": 0.0,
+        "clarification": 0.0,
+        "unseen_schema": 1.0,
+        "composition": 0.0,
+        "familiar": 1.0,
+        "shift": 0.5,
+        "multiple_valid": 1.0,
+        "public": null
+      },
+      "original": {
+        "n": 64,
+        "valid": 0.421875,
+        "invalid": 0.578125,
+        "tool": 0.5,
+        "exact": 0.296875,
+        "args": 0.4318181818181818,
+        "positive_tool": 0.6363636363636364,
+        "no_tool": 0.0,
+        "unavailable": 0.0,
+        "clarification": 0.0,
+        "unseen_schema": 0.375,
+        "composition": 0.0,
+        "familiar": 0.5,
+        "shift": 1.0,
+        "multiple_valid": 0.0,
+        "public": null
+      },
+      "qlora-matched": {
+        "n": 64,
+        "valid": 0.625,
+        "invalid": 0.375,
+        "tool": 0.625,
+        "exact": 0.5,
+        "args": 0.6363636363636364,
+        "positive_tool": 0.8181818181818182,
+        "no_tool": 1.0,
+        "unavailable": 0.0,
+        "clarification": 0.0,
+        "unseen_schema": 0.5,
+        "composition": 0.0,
+        "familiar": 1.0,
+        "shift": 1.0,
+        "multiple_valid": 0.0,
+        "public": null
+      },
+      "qlora": {
+        "n": 64,
+        "valid": 0.0,
+        "invalid": 1.0,
+        "tool": 0.0625,
+        "exact": 0.0,
+        "args": 0.2727272727272727,
+        "positive_tool": 0.09090909090909091,
+        "no_tool": 0.0,
+        "unavailable": 0.0,
+        "clarification": 0.0,
+        "unseen_schema": 0.0,
+        "composition": 0.0,
+        "familiar": 0.0,
+        "shift": 0.0,
+        "multiple_valid": 0.0,
+        "public": null
+      },
+      "sft-long-matched": {
+        "n": 64,
+        "valid": 0.6875,
+        "invalid": 0.3125,
+        "tool": 0.625,
+        "exact": 0.53125,
+        "args": 0.7272727272727273,
+        "positive_tool": 0.7272727272727273,
+        "no_tool": 1.0,
+        "unavailable": 0.0,
+        "clarification": 0.3333333333333333,
+        "unseen_schema": 1.0,
+        "composition": 0.0,
+        "familiar": 0.75,
+        "shift": 0.25,
+        "multiple_valid": 1.0,
+        "public": null
+      },
+      "sft-long": {
+        "n": 64,
+        "valid": 0.8125,
+        "invalid": 0.1875,
+        "tool": 0.5,
+        "exact": 0.4375,
+        "args": 0.36363636363636365,
+        "positive_tool": 0.45454545454545453,
+        "no_tool": 1.0,
+        "unavailable": 0.0,
+        "clarification": 0.6666666666666666,
+        "unseen_schema": 0.5,
+        "composition": 0.0,
+        "familiar": 0.5,
+        "shift": 0.0,
+        "multiple_valid": 1.0,
+        "public": null
+      },
+      "sft-repeat": {
+        "n": 64,
+        "valid": 0.8125,
+        "invalid": 0.1875,
+        "tool": 0.546875,
+        "exact": 0.484375,
+        "args": 0.4318181818181818,
+        "positive_tool": 0.5227272727272727,
+        "no_tool": 1.0,
+        "unavailable": 0.0,
+        "clarification": 0.6666666666666666,
+        "unseen_schema": 0.5,
+        "composition": 0.0,
+        "familiar": 0.6875,
+        "shift": 0.0,
+        "multiple_valid": 1.0,
+        "public": null
+      }
+    }
+  },
+  "BFCL subset": {
+    "stats": {
+      "few": {
+        "n": 24,
+        "groups": 8,
+        "hits": 10,
+        "rate": 0.4166666666666667,
+        "ci": [
+          0.2,
+          0.5714285714285714
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "bf-geometry": 0,
+          "bf-physics": 0,
+          "bf-finance": 0,
+          "bf-culture": 0,
+          "bf-media": 0,
+          "bf-algebra": 0,
+          "bf-ecology": 0,
+          "bf-travel": 0
+        }
+      },
+      "guided": {
+        "n": 24,
+        "groups": 8,
+        "hits": 17,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.5294117647058824,
+          0.8387096774193549
+        ],
+        "delta": 0.2916666666666667,
+        "delta_ci": [
+          0.13636363636363635,
+          0.4230769230769231
+        ],
+        "p": 0.0625,
+        "gains": 7,
+        "losses": 0,
+        "family_deltas": {
+          "bf-geometry": 2,
+          "bf-physics": 0,
+          "bf-finance": 1,
+          "bf-culture": 2,
+          "bf-media": 0,
+          "bf-algebra": 1,
+          "bf-ecology": 1,
+          "bf-travel": 0
+        }
+      },
+      "large": {
+        "n": 24,
+        "groups": 8,
+        "hits": 15,
+        "rate": 0.625,
+        "ci": [
+          0.47368421052631576,
+          0.7241379310344828
+        ],
+        "delta": 0.20833333333333334,
+        "delta_ci": [
+          0.0625,
+          0.375
+        ],
+        "p": 0.125,
+        "gains": 9,
+        "losses": 4,
+        "family_deltas": {
+          "bf-geometry": 1,
+          "bf-physics": 0,
+          "bf-finance": 0,
+          "bf-culture": 2,
+          "bf-media": 0,
+          "bf-algebra": 1,
+          "bf-ecology": 1,
+          "bf-travel": 0
+        }
+      },
+      "lora-matched": {
+        "n": 24,
+        "groups": 8,
+        "hits": 16,
+        "rate": 0.6666666666666666,
+        "ci": [
+          0.5238095238095238,
+          0.7742831541218624
+        ],
+        "delta": 0.25,
+        "delta_ci": [
+          0.14285714285714285,
+          0.375
+        ],
+        "p": 0.03125,
+        "gains": 7,
+        "losses": 1,
+        "family_deltas": {
+          "bf-geometry": 1,
+          "bf-physics": 1,
+          "bf-finance": 1,
+          "bf-culture": 1,
+          "bf-media": 0,
+          "bf-algebra": 1,
+          "bf-ecology": 1,
+          "bf-travel": 0
+        }
+      },
+      "lora": {
+        "n": 24,
+        "groups": 8,
+        "hits": 15,
+        "rate": 0.625,
+        "ci": [
+          0.5,
+          0.7368421052631579
+        ],
+        "delta": 0.20833333333333334,
+        "delta_ci": [
+          0.0,
+          0.47619047619047616
+        ],
+        "p": 0.25,
+        "gains": 8,
+        "losses": 3,
+        "family_deltas": {
+          "bf-geometry": 0,
+          "bf-physics": 0,
+          "bf-finance": 1,
+          "bf-culture": 2,
+          "bf-media": -1,
+          "bf-algebra": 1,
+          "bf-ecology": 2,
+          "bf-travel": 0
+        }
+      },
+      "original": {
+        "n": 24,
+        "groups": 8,
+        "hits": 16,
+        "rate": 0.6666666666666666,
+        "ci": [
+          0.42105263157894735,
+          0.8275862068965517
+        ],
+        "delta": 0.25,
+        "delta_ci": [
+          0.041666666666666664,
+          0.4166666666666667
+        ],
+        "p": 0.15625,
+        "gains": 7,
+        "losses": 1,
+        "family_deltas": {
+          "bf-geometry": 2,
+          "bf-physics": -1,
+          "bf-finance": 1,
+          "bf-culture": 2,
+          "bf-media": 0,
+          "bf-algebra": 1,
+          "bf-ecology": 1,
+          "bf-travel": 0
+        }
+      },
+      "qlora-matched": {
+        "n": 24,
+        "groups": 8,
+        "hits": 5,
+        "rate": 0.20833333333333334,
+        "ci": [
+          0.05555555555555555,
+          0.35
+        ],
+        "delta": -0.20833333333333334,
+        "delta_ci": [
+          -0.4444444444444444,
+          0.058823529411764705
+        ],
+        "p": 0.375,
+        "gains": 4,
+        "losses": 9,
+        "family_deltas": {
+          "bf-geometry": -1,
+          "bf-physics": 0,
+          "bf-finance": -2,
+          "bf-culture": 0,
+          "bf-media": -3,
+          "bf-algebra": 1,
+          "bf-ecology": 0,
+          "bf-travel": 0
+        }
+      },
+      "qlora": {
+        "n": 24,
+        "groups": 8,
+        "hits": 6,
+        "rate": 0.25,
+        "ci": [
+          0.1111111111111111,
+          0.391304347826087
+        ],
+        "delta": -0.16666666666666666,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.058823529411764705
+        ],
+        "p": 0.375,
+        "gains": 3,
+        "losses": 7,
+        "family_deltas": {
+          "bf-geometry": -2,
+          "bf-physics": 0,
+          "bf-finance": 0,
+          "bf-culture": -1,
+          "bf-media": -2,
+          "bf-algebra": 1,
+          "bf-ecology": 0,
+          "bf-travel": 0
+        }
+      },
+      "sft-long-matched": {
+        "n": 24,
+        "groups": 8,
+        "hits": 10,
+        "rate": 0.4166666666666667,
+        "ci": [
+          0.15789473684210525,
+          0.6296296296296297
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          -0.11538461538461539,
+          0.10714285714285714
+        ],
+        "p": 1.0,
+        "gains": 3,
+        "losses": 3,
+        "family_deltas": {
+          "bf-geometry": 1,
+          "bf-physics": 0,
+          "bf-finance": -1,
+          "bf-culture": 0,
+          "bf-media": 0,
+          "bf-algebra": 0,
+          "bf-ecology": 0,
+          "bf-travel": 0
+        }
+      },
+      "sft-long": {
+        "n": 24,
+        "groups": 8,
+        "hits": 17,
+        "rate": 0.7083333333333334,
+        "ci": [
+          0.5294117647058824,
+          0.8387096774193549
+        ],
+        "delta": 0.2916666666666667,
+        "delta_ci": [
+          0.13636363636363635,
+          0.4230769230769231
+        ],
+        "p": 0.0625,
+        "gains": 8,
+        "losses": 1,
+        "family_deltas": {
+          "bf-geometry": 2,
+          "bf-physics": 0,
+          "bf-finance": 1,
+          "bf-culture": 2,
+          "bf-media": 0,
+          "bf-algebra": 1,
+          "bf-ecology": 1,
+          "bf-travel": 0
+        }
+      },
+      "sft-repeat": {
+        "n": 24,
+        "groups": 8,
+        "hits": 16,
+        "rate": 0.6666666666666666,
+        "ci": [
+          0.5294117647058824,
+          0.7419354838709677
+        ],
+        "delta": 0.25,
+        "delta_ci": [
+          0.1111111111111111,
+          0.391304347826087
+        ],
+        "p": 0.0625,
+        "gains": 8,
+        "losses": 2,
+        "family_deltas": {
+          "bf-geometry": 1,
+          "bf-physics": 0,
+          "bf-finance": 1,
+          "bf-culture": 2,
+          "bf-media": 0,
+          "bf-algebra": 1,
+          "bf-ecology": 1,
+          "bf-travel": 0
+        }
+      }
+    },
+    "metrics": {
+      "few": {
+        "n": 24,
+        "valid": 0.625,
+        "invalid": 0.375,
+        "tool": 0.7916666666666666,
+        "exact": 0.4166666666666667,
+        "args": 0.5,
+        "positive_tool": 0.7916666666666666,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.4166666666666667
+      },
+      "guided": {
+        "n": 24,
+        "valid": 0.9166666666666666,
+        "invalid": 0.08333333333333333,
+        "tool": 0.875,
+        "exact": 0.7083333333333334,
+        "args": 0.75,
+        "positive_tool": 0.875,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.7083333333333334
+      },
+      "large": {
+        "n": 24,
+        "valid": 0.75,
+        "invalid": 0.25,
+        "tool": 0.9583333333333334,
+        "exact": 0.625,
+        "args": 0.625,
+        "positive_tool": 0.9583333333333334,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.625
+      },
+      "lora-matched": {
+        "n": 24,
+        "valid": 0.7916666666666666,
+        "invalid": 0.20833333333333334,
+        "tool": 0.8333333333333334,
+        "exact": 0.6666666666666666,
+        "args": 0.7083333333333334,
+        "positive_tool": 0.8333333333333334,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.6666666666666666
+      },
+      "lora": {
+        "n": 24,
+        "valid": 0.7083333333333334,
+        "invalid": 0.2916666666666667,
+        "tool": 0.8333333333333334,
+        "exact": 0.625,
+        "args": 0.7916666666666666,
+        "positive_tool": 0.8333333333333334,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.625
+      },
+      "original": {
+        "n": 24,
+        "valid": 0.875,
+        "invalid": 0.125,
+        "tool": 0.9166666666666666,
+        "exact": 0.6666666666666666,
+        "args": 0.75,
+        "positive_tool": 0.9166666666666666,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.6666666666666666
+      },
+      "qlora-matched": {
+        "n": 24,
+        "valid": 0.3333333333333333,
+        "invalid": 0.6666666666666666,
+        "tool": 0.2916666666666667,
+        "exact": 0.20833333333333334,
+        "args": 0.4583333333333333,
+        "positive_tool": 0.2916666666666667,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.20833333333333334
+      },
+      "qlora": {
+        "n": 24,
+        "valid": 0.4166666666666667,
+        "invalid": 0.5833333333333334,
+        "tool": 0.5,
+        "exact": 0.25,
+        "args": 0.4166666666666667,
+        "positive_tool": 0.5,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.25
+      },
+      "sft-long-matched": {
+        "n": 24,
+        "valid": 0.5833333333333334,
+        "invalid": 0.4166666666666667,
+        "tool": 0.6666666666666666,
+        "exact": 0.4166666666666667,
+        "args": 0.5833333333333334,
+        "positive_tool": 0.6666666666666666,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.4166666666666667
+      },
+      "sft-long": {
+        "n": 24,
+        "valid": 0.875,
+        "invalid": 0.125,
+        "tool": 0.9583333333333334,
+        "exact": 0.7083333333333334,
+        "args": 0.75,
+        "positive_tool": 0.9583333333333334,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.7083333333333334
+      },
+      "sft-repeat": {
+        "n": 24,
+        "valid": 0.7916666666666666,
+        "invalid": 0.20833333333333334,
+        "tool": 0.9583333333333334,
+        "exact": 0.6666666666666666,
+        "args": 0.75,
+        "positive_tool": 0.9583333333333334,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": 0.6666666666666666
+      }
+    }
+  },
+  "Two acceptable tools": {
+    "stats": {
+      "few": {
+        "n": 8,
+        "groups": 2,
+        "hits": 8,
+        "rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "choice-lookup": 0,
+          "choice-compute": 0
+        }
+      },
+      "guided": {
+        "n": 8,
+        "groups": 2,
+        "hits": 4,
+        "rate": 0.5,
+        "ci": [
+          0.0,
+          1.0
+        ],
+        "delta": -0.5,
+        "delta_ci": [
+          -1.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "choice-lookup": -4,
+          "choice-compute": 0
+        }
+      },
+      "large": {
+        "n": 8,
+        "groups": 2,
+        "hits": 8,
+        "rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "choice-lookup": 0,
+          "choice-compute": 0
+        }
+      },
+      "lora-matched": {
+        "n": 8,
+        "groups": 2,
+        "hits": 8,
+        "rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "choice-lookup": 0,
+          "choice-compute": 0
+        }
+      },
+      "lora": {
+        "n": 8,
+        "groups": 2,
+        "hits": 8,
+        "rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "choice-lookup": 0,
+          "choice-compute": 0
+        }
+      },
+      "original": {
+        "n": 8,
+        "groups": 2,
+        "hits": 5,
+        "rate": 0.625,
+        "ci": [
+          0.5,
+          0.75
+        ],
+        "delta": -0.375,
+        "delta_ci": [
+          -0.5,
+          -0.25
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 3,
+        "family_deltas": {
+          "choice-lookup": -2,
+          "choice-compute": -1
+        }
+      },
+      "qlora-matched": {
+        "n": 8,
+        "groups": 2,
+        "hits": 8,
+        "rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "choice-lookup": 0,
+          "choice-compute": 0
+        }
+      },
+      "qlora": {
+        "n": 8,
+        "groups": 2,
+        "hits": 0,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "delta": -1.0,
+        "delta_ci": [
+          -1.0,
+          -1.0
+        ],
+        "p": 0.5,
+        "gains": 0,
+        "losses": 8,
+        "family_deltas": {
+          "choice-lookup": -4,
+          "choice-compute": -4
+        }
+      },
+      "sft-long-matched": {
+        "n": 8,
+        "groups": 2,
+        "hits": 8,
+        "rate": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 0,
+        "family_deltas": {
+          "choice-lookup": 0,
+          "choice-compute": 0
+        }
+      },
+      "sft-long": {
+        "n": 8,
+        "groups": 2,
+        "hits": 4,
+        "rate": 0.5,
+        "ci": [
+          0.0,
+          1.0
+        ],
+        "delta": -0.5,
+        "delta_ci": [
+          -1.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "choice-lookup": -4,
+          "choice-compute": 0
+        }
+      },
+      "sft-repeat": {
+        "n": 8,
+        "groups": 2,
+        "hits": 4,
+        "rate": 0.5,
+        "ci": [
+          0.0,
+          1.0
+        ],
+        "delta": -0.5,
+        "delta_ci": [
+          -1.0,
+          0.0
+        ],
+        "p": 1.0,
+        "gains": 0,
+        "losses": 4,
+        "family_deltas": {
+          "choice-lookup": -4,
+          "choice-compute": 0
+        }
+      }
+    },
+    "metrics": {
+      "few": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 1.0,
+        "exact": 1.0,
+        "args": 1.0,
+        "positive_tool": 1.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "guided": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 0.5,
+        "exact": 0.5,
+        "args": 0.5,
+        "positive_tool": 0.5,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "large": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 1.0,
+        "exact": 1.0,
+        "args": 1.0,
+        "positive_tool": 1.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "lora-matched": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 1.0,
+        "exact": 1.0,
+        "args": 1.0,
+        "positive_tool": 1.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "lora": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 1.0,
+        "exact": 1.0,
+        "args": 1.0,
+        "positive_tool": 1.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "original": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 0.75,
+        "exact": 0.625,
+        "args": 0.625,
+        "positive_tool": 0.75,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "qlora-matched": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 1.0,
+        "exact": 1.0,
+        "args": 1.0,
+        "positive_tool": 1.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "qlora": {
+        "n": 8,
+        "valid": 0.0,
+        "invalid": 1.0,
+        "tool": 0.0,
+        "exact": 0.0,
+        "args": 0.5,
+        "positive_tool": 0.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "sft-long-matched": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 1.0,
+        "exact": 1.0,
+        "args": 1.0,
+        "positive_tool": 1.0,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "sft-long": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 0.5,
+        "exact": 0.5,
+        "args": 0.5,
+        "positive_tool": 0.5,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      },
+      "sft-repeat": {
+        "n": 8,
+        "valid": 1.0,
+        "invalid": 0.0,
+        "tool": 0.5,
+        "exact": 0.5,
+        "args": 0.5,
+        "positive_tool": 0.5,
+        "no_tool": null,
+        "unavailable": null,
+        "clarification": null,
+        "unseen_schema": null,
+        "composition": null,
+        "familiar": null,
+        "shift": null,
+        "multiple_valid": null,
+        "public": null
+      }
+    }
+  }
+}

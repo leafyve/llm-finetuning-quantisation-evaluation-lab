@@ -1,0 +1,550 @@
+[
+  {
+    "id": "dev-increase-0",
+    "family": "dev-increase",
+    "group": "known",
+    "query": "How much is the stock count on P81 plus 35? Retrieve it first.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P81",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 35
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-delta-0",
+    "family": "dev-delta",
+    "group": "known",
+    "query": "Take the difference of 94 and 35. Use it as a day offset from 2047-12-16.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 94,
+            "b": 35
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-16",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-record-0",
+    "family": "dev-record",
+    "group": "known",
+    "query": "Return the date 35 days past 2047-12-16 followed by the hub assigned to P81.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-16",
+            "days": 35
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P81",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-independent-0",
+    "family": "dev-independent",
+    "group": "transfer",
+    "query": "Find P81's price. Separately evaluate 157 minus 35.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P81",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 157,
+            "b": 35
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-files-0",
+    "family": "dev-files",
+    "group": "transfer",
+    "query": "Compare files D and F before reporting the stock count for P81.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P81",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-math-0",
+    "family": "dev-math",
+    "group": "single",
+    "query": "I only want the sum of 923 and 35.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "add",
+        "a": 923,
+        "b": 35
+      }
+    }
+  },
+  {
+    "id": "dev-increase-1",
+    "family": "dev-increase",
+    "group": "known",
+    "query": "How much is the stock count on P82 plus 36? Retrieve it first.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P82",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 36
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-delta-1",
+    "family": "dev-delta",
+    "group": "known",
+    "query": "Take the difference of 94 and 36. Use it as a day offset from 2047-12-17.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 94,
+            "b": 36
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-17",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-record-1",
+    "family": "dev-record",
+    "group": "known",
+    "query": "Return the date 36 days past 2047-12-17 followed by the hub assigned to P82.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-17",
+            "days": 36
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P82",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-independent-1",
+    "family": "dev-independent",
+    "group": "transfer",
+    "query": "Find P82's price. Separately evaluate 157 minus 36.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P82",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 157,
+            "b": 36
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-files-1",
+    "family": "dev-files",
+    "group": "transfer",
+    "query": "Compare files D and F before reporting the stock count for P82.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P82",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-math-1",
+    "family": "dev-math",
+    "group": "single",
+    "query": "I only want the sum of 923 and 36.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "add",
+        "a": 923,
+        "b": 36
+      }
+    }
+  },
+  {
+    "id": "dev-increase-2",
+    "family": "dev-increase",
+    "group": "known",
+    "query": "How much is the stock count on P83 plus 37? Retrieve it first.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P83",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 37
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-delta-2",
+    "family": "dev-delta",
+    "group": "known",
+    "query": "Take the difference of 94 and 37. Use it as a day offset from 2047-12-18.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 94,
+            "b": 37
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-18",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-record-2",
+    "family": "dev-record",
+    "group": "known",
+    "query": "Return the date 37 days past 2047-12-18 followed by the hub assigned to P83.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-18",
+            "days": 37
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P83",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-independent-2",
+    "family": "dev-independent",
+    "group": "transfer",
+    "query": "Find P83's price. Separately evaluate 157 minus 37.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P83",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 157,
+            "b": 37
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-files-2",
+    "family": "dev-files",
+    "group": "transfer",
+    "query": "Compare files D and F before reporting the stock count for P83.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P83",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-math-2",
+    "family": "dev-math",
+    "group": "single",
+    "query": "I only want the sum of 923 and 37.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "add",
+        "a": 923,
+        "b": 37
+      }
+    }
+  },
+  {
+    "id": "dev-increase-3",
+    "family": "dev-increase",
+    "group": "known",
+    "query": "How much is the stock count on P84 plus 38? Retrieve it first.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P84",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 38
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-delta-3",
+    "family": "dev-delta",
+    "group": "known",
+    "query": "Take the difference of 94 and 38. Use it as a day offset from 2047-12-19.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 94,
+            "b": 38
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-19",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-record-3",
+    "family": "dev-record",
+    "group": "known",
+    "query": "Return the date 38 days past 2047-12-19 followed by the hub assigned to P84.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2047-12-19",
+            "days": 38
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P84",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-independent-3",
+    "family": "dev-independent",
+    "group": "transfer",
+    "query": "Find P84's price. Separately evaluate 157 minus 38.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P84",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 157,
+            "b": 38
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-files-3",
+    "family": "dev-files",
+    "group": "transfer",
+    "query": "Compare files D and F before reporting the stock count for P84.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P84",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dev-math-3",
+    "family": "dev-math",
+    "group": "single",
+    "query": "I only want the sum of 923 and 38.",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "add",
+        "a": 923,
+        "b": 38
+      }
+    }
+  }
+]

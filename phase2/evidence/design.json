@@ -1,0 +1,275 @@
+{
+  "hashes": {
+    "historical": "2c175d5ab681bd8bbf8348b8cf147fe612706568c3650772fb8a726a2a9e8303",
+    "train": "04105cfde32956e0f9a1ff7f8a5bcca0d2c8f7569ffc2994572c8ce86cde9bd7",
+    "dev": "f38ec89b91e4822b9c6499e3388ab646c3651bf4ea9bb6261f5ddc4d5e753fa3",
+    "synthetic": "6d2c63a9bfc899ac813a59bf6504556e9f038b16085bc48f484a84e47b1d7621",
+    "public": "4aec30d24d90ab38d16868a1a94e3c2627e9a0d5c689269f1728e65f7d9adb28",
+    "agent": "22ffe5ea50a38f1a7a50f5fa02bfa083c67f42e1d284d506fb575a5ed908a09d"
+  },
+  "overlap": {
+    "historical-train": {
+      "exact": 0,
+      "peak": 0.4,
+      "near": 0
+    },
+    "historical-dev": {
+      "exact": 0,
+      "peak": 0.2727272727272727,
+      "near": 0
+    },
+    "historical-synthetic": {
+      "exact": 0,
+      "peak": 0.35714285714285715,
+      "near": 0
+    },
+    "historical-public": {
+      "exact": 0,
+      "peak": 0.23529411764705882,
+      "near": 0
+    },
+    "historical-agent": {
+      "exact": 0,
+      "peak": 0.29411764705882354,
+      "near": 0
+    },
+    "train-dev": {
+      "exact": 0,
+      "peak": 0.23076923076923078,
+      "near": 0
+    },
+    "train-synthetic": {
+      "exact": 0,
+      "peak": 0.2,
+      "near": 0
+    },
+    "train-public": {
+      "exact": 0,
+      "peak": 0.2,
+      "near": 0
+    },
+    "train-agent": {
+      "exact": 0,
+      "peak": 0.21428571428571427,
+      "near": 0
+    },
+    "dev-synthetic": {
+      "exact": 0,
+      "peak": 0.2631578947368421,
+      "near": 0
+    },
+    "dev-public": {
+      "exact": 0,
+      "peak": 0.21052631578947367,
+      "near": 0
+    },
+    "dev-agent": {
+      "exact": 0,
+      "peak": 0.15,
+      "near": 0
+    },
+    "synthetic-public": {
+      "exact": 0,
+      "peak": 0.25,
+      "near": 0
+    },
+    "synthetic-agent": {
+      "exact": 0,
+      "peak": 0.21052631578947367,
+      "near": 0
+    },
+    "public-agent": {
+      "exact": 0,
+      "peak": 0.15,
+      "near": 0
+    }
+  },
+  "sizes": {
+    "historical": 320,
+    "train": 96,
+    "dev": 24,
+    "synthetic": 64,
+    "public": 24,
+    "agent": 16
+  },
+  "counts": {
+    "historical": {
+      "math": 80,
+      "search": 80,
+      "compare": 80,
+      "date": 80
+    },
+    "train": {
+      "familiar": 96
+    },
+    "dev": {
+      "familiar": 12,
+      "clarification": 3,
+      "no_tool": 3,
+      "unavailable": 3,
+      "composition": 3
+    },
+    "synthetic": {
+      "familiar": 16,
+      "shift": 8,
+      "multiple_valid": 4,
+      "clarification": 12,
+      "no_tool": 4,
+      "unavailable": 4,
+      "unseen_schema": 8,
+      "composition": 8
+    },
+    "public": {
+      "public": 24
+    },
+    "agent": {
+      "familiar": 16
+    }
+  },
+  "families": {
+    "historical": {
+      "math-3": 8,
+      "search-1": 8,
+      "math-5": 8,
+      "search-2": 8,
+      "math-4": 8,
+      "search-3": 8,
+      "compare-3": 8,
+      "search-0": 8,
+      "compare-0": 8,
+      "date-0": 8,
+      "compare-4": 8,
+      "date-2": 8,
+      "math-0": 8,
+      "math-2": 8,
+      "date-4": 8,
+      "search-5": 8,
+      "search-4": 8,
+      "date-5": 8,
+      "compare-1": 8,
+      "compare-2": 8,
+      "date-3": 8,
+      "math-1": 8,
+      "date-1": 8,
+      "compare-5": 8,
+      "math-6": 8,
+      "search-6": 8,
+      "compare-7": 8,
+      "compare-6": 8,
+      "search-7": 8,
+      "math-7": 8,
+      "date-6": 8,
+      "date-7": 8,
+      "search-9": 8,
+      "math-9": 8,
+      "date-9": 8,
+      "compare-9": 8,
+      "math-8": 8,
+      "search-8": 8,
+      "compare-8": 8,
+      "date-8": 8
+    },
+    "train": {
+      "train-0-0": 4,
+      "train-1-0": 4,
+      "train-2-0": 4,
+      "train-3-0": 4,
+      "train-4-0": 4,
+      "train-5-0": 4,
+      "train-6-0": 4,
+      "train-7-0": 4,
+      "train-0-1": 4,
+      "train-1-1": 4,
+      "train-2-1": 4,
+      "train-3-1": 4,
+      "train-4-1": 4,
+      "train-5-1": 4,
+      "train-6-1": 4,
+      "train-7-1": 4,
+      "train-0-2": 4,
+      "train-1-2": 4,
+      "train-2-2": 4,
+      "train-3-2": 4,
+      "train-4-2": 4,
+      "train-5-2": 4,
+      "train-6-2": 4,
+      "train-7-2": 4
+    },
+    "dev": {
+      "dev-cost": 3,
+      "dev-product": 3,
+      "dev-time": 3,
+      "dev-files": 3,
+      "dev-missing": 3,
+      "dev-chat": 3,
+      "dev-blocked": 3,
+      "dev-steps": 3
+    },
+    "synthetic": {
+      "quote": 4,
+      "ratio": 4,
+      "expiry": 4,
+      "edits": 4,
+      "reverse": 4,
+      "retraction": 4,
+      "either": 4,
+      "ambiguous": 4,
+      "bad-calendar": 4,
+      "missing": 4,
+      "rewrite": 4,
+      "mutation": 4,
+      "extract": 4,
+      "aggregate": 4,
+      "calendar-chain": 4,
+      "two-lookups": 4
+    },
+    "public": {
+      "bf-geometry": 5,
+      "bf-physics": 2,
+      "bf-finance": 4,
+      "bf-culture": 4,
+      "bf-media": 4,
+      "bf-algebra": 2,
+      "bf-ecology": 2,
+      "bf-travel": 1
+    },
+    "agent": {
+      "agent-catalog": 4,
+      "agent-numbers": 4,
+      "agent-schedule": 4,
+      "agent-documents": 4
+    }
+  },
+  "ids": [
+    "multiple_0",
+    "multiple_1",
+    "multiple_30",
+    "multiple_31",
+    "multiple_32",
+    "multiple_4",
+    "multiple_6",
+    "multiple_12",
+    "multiple_13",
+    "multiple_14",
+    "multiple_17",
+    "multiple_2",
+    "multiple_18",
+    "multiple_19",
+    "multiple_20",
+    "multiple_21",
+    "multiple_22",
+    "multiple_25",
+    "multiple_26",
+    "multiple_28",
+    "multiple_29",
+    "multiple_7",
+    "multiple_16",
+    "multiple_27"
+  ],
+  "prompts": {
+    "literal": "ce957dda2118071753e6d53a7e1ef9c2c0fbc0db2d53d0b02c565320341a7381",
+    "basic": "55f9327440d1bb4877eab1babca3bd71a95022c2dd8509c2166f0334dde3e3c2",
+    "guided": "10db3b6348d31363b8a5ae7dccb92e580d708be169d9b1675bf6530d9336e639",
+    "few": "147110fbffbb979893cf690732d6f34db43a0f407a010bb2ac90cea3f04bec39"
+  }
+}

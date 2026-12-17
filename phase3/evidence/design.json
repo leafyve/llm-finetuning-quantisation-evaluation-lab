@@ -1,0 +1,86 @@
+{
+  "protocol": "5ff05f16ac3b4ea22c18ab358da4e575c86c057a8e01ac71d658b70a1c43ee5b",
+  "overlap": {
+    "old-train": {
+      "exact": 0,
+      "peak": 0.5,
+      "near": 0,
+      "targets": 0
+    },
+    "old-dev": {
+      "exact": 0,
+      "peak": 0.45454545454545453,
+      "near": 0,
+      "targets": 0
+    },
+    "old-final": {
+      "exact": 0,
+      "peak": 0.2727272727272727,
+      "near": 0,
+      "targets": 0
+    },
+    "train-dev": {
+      "exact": 0,
+      "peak": 0.2777777777777778,
+      "near": 0,
+      "targets": 0
+    },
+    "train-final": {
+      "exact": 0,
+      "peak": 0.34782608695652173,
+      "near": 0,
+      "targets": 0
+    },
+    "dev-final": {
+      "exact": 0,
+      "peak": 0.18181818181818182,
+      "near": 0,
+      "targets": 0
+    }
+  },
+  "hashes": {
+    "train": "b53516f0f15c06e6cc8d298cfc8ff87c09972300f3d18a06cfce6bc5709f86f6",
+    "dev": "ffde22bc2a76c1b227a55d69554c99400e398bb9b3b497489ec2e2c84af4a842",
+    "final": "f98a4005f883b758a49e3b3cc1a440de514fada88cc3d1e31676dcfa6705fc98"
+  },
+  "counts": {
+    "train": {
+      "search-math": 48,
+      "math-date": 32,
+      "math-math": 16,
+      "date-search": 32,
+      "search-compare": 16,
+      "compare-math": 16,
+      "date": 16,
+      "math": 16
+    },
+    "dev": {
+      "search-math": 8,
+      "math-date": 4,
+      "date-search": 4,
+      "compare-search": 4,
+      "math": 4
+    },
+    "final": {
+      "search-math": 8,
+      "math-date": 4,
+      "date-search": 4,
+      "search-date": 8,
+      "search-search": 8,
+      "date-date": 4,
+      "math-search": 4,
+      "date-math": 4,
+      "compare-date": 4,
+      "date": 4,
+      "math": 4,
+      "search-math-date": 4,
+      "search-search-math": 4
+    }
+  },
+  "prompts": {
+    "legacy": "be0b88e04f61dcf6b3db1c2d3839a082048973d0989c05645f611d17723de8ac",
+    "clean": "0f0519ce83903e22a0725425abb15404bf49ce1800e3fd31cb646443b719caef",
+    "plan": "42389afacd5a926f45c7ed36a4e35162642a7e480d5704504c915411cd18347a",
+    "examples": "eda09dab1bc5c97f1de8529ccc6c4163b9ed3b58c30f5a19055b007e7cc8bfe5"
+  }
+}

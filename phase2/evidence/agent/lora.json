@@ -1,0 +1,1818 @@
+{
+  "engine_hashes": {
+    "benchmark.py": "9e434af0182bd7e97b26e4df12cb6a87fe4b45f37fad7b72c9b81a3d5c9e5d09",
+    "bm25.py": "5042c6ff001c79106ce4597ffb55c9df325888be6f57ab22574adcaf2049a7c8",
+    "cli.py": "cef4a3dd5b8e91be064a825bc7b420e91871fff27152157cdf3c116e4bac0b85",
+    "contracts.py": "973bd88cd9f62e9cf3d6af949434323587940c41bb1a52faf935edbd37b39e26",
+    "engine.py": "f5ec48ac549470f1291ed45cc30ecbb37a611c49f077ce1d8bade3cf30d6acdd",
+    "fixtures.json": "930a922984c5c4ad899ff133a41d85d39b37437abd1df39fdbd013412f719ec7",
+    "mock.py": "a870f2ae350a229724bcf130154d86312dde3a49332acb2d3b3c80780c096a4b",
+    "providers.py": "4634b3f62c7b58d2e9e2da6eeb1ea08c86765d77e1472dfc746a6132a12d419c",
+    "routing.py": "4c472dee2a16c6f60a433b93d158aa6d38bd3685190ccc9192c6d9cbe1fa9d69",
+    "tools.py": "eef882031a1664c14382a99a8db15863bbe7448822f76e9810c614fd466c116c",
+    "__init__.py": "3bd2a04be78d3ab14a34608bed1602b0170358e0ccc2ba8cfd6f5988615ef085"
+  },
+  "model": "lora",
+  "mode": "literal",
+  "records": [
+    {
+      "id": "agent-catalog-0",
+      "family": "agent-catalog",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P10\",\"field\":\"hub\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "East"
+        ],
+        "citations": [
+          "sku:P10:hub"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P10",
+              "field": "hub"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P10:hub",
+              "value": "East"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.596
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.65,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1549.611,
+          "used": 133,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.839,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.01,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.331,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.055,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1578.926,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 115,
+          "output": 18,
+          "cap": 80,
+          "ms": 1549.393
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.173
+        }
+      ]
+    },
+    {
+      "id": "agent-catalog-1",
+      "family": "agent-catalog",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P30\",\"field\":\"price\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "17"
+        ],
+        "citations": [
+          "sku:P30:price"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P30",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P30:price",
+              "value": "17"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.465
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.04,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1818.106,
+          "used": 133,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.672,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.009,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.239,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.054,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1839.592,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 115,
+          "output": 18,
+          "cap": 80,
+          "ms": 1817.922
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.119
+        }
+      ]
+    },
+    {
+      "id": "agent-catalog-2",
+      "family": "agent-catalog",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P40\",\"field\":\"stock\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "4"
+        ],
+        "citations": [
+          "sku:P40:stock"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P40",
+              "field": "stock"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P40:stock",
+              "value": "4"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 1.052
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.035,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 2647.763,
+          "used": 133,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 1.367,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.012,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.288,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.08,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 2682.388,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 115,
+          "output": 18,
+          "cap": 80,
+          "ms": 2647.581
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.135
+        }
+      ]
+    },
+    {
+      "id": "agent-catalog-3",
+      "family": "agent-catalog",
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P60\",\"field\":\"price\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "14"
+        ],
+        "citations": [
+          "sku:P60:price"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P60",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P60:price",
+              "value": "14"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.467
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.039,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 2068.572,
+          "used": 133,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.941,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.009,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.204,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.049,
+          "used": 133,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 2106.582,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 115,
+          "output": 18,
+          "cap": 80,
+          "ms": 2068.382
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.097
+        }
+      ]
+    },
+    {
+      "id": "agent-numbers-0",
+      "family": "agent-numbers",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":562,\"b\":137}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "425"
+        ],
+        "citations": [
+          "math:subtract:562:137"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "subtract",
+              "a": 562,
+              "b": 137
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:subtract:562:137",
+              "value": "425"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.549
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.034,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 2082.829,
+          "used": 146,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.692,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.007,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.19,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.04,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 2099.339,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 122,
+          "output": 24,
+          "cap": 80,
+          "ms": 2082.677
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.092
+        }
+      ]
+    },
+    {
+      "id": "agent-numbers-1",
+      "family": "agent-numbers",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":324,\"b\":108}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "3"
+        ],
+        "citations": [
+          "math:divide:324:108"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "divide",
+              "a": 324,
+              "b": 108
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:divide:324:108",
+              "value": "3"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.617
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.028,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 2218.349,
+          "used": 146,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.854,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.01,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.237,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.056,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 2241.411,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 122,
+          "output": 24,
+          "cap": 80,
+          "ms": 2218.195
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.116
+        }
+      ]
+    },
+    {
+      "id": "agent-numbers-2",
+      "family": "agent-numbers",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":417,\"b\":215}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "632"
+        ],
+        "citations": [
+          "math:add:417:215"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 417,
+              "b": 215
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:417:215",
+              "value": "632"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 10.513
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.037,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 7966.931,
+          "used": 146,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 10.896,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.025,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.554,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.129,
+          "used": 146,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 8030.134,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 122,
+          "output": 24,
+          "cap": 80,
+          "ms": 7966.688
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.259
+        }
+      ]
+    },
+    {
+      "id": "agent-numbers-3",
+      "family": "agent-numbers",
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":142,\"b\":6}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "852"
+        ],
+        "citations": [
+          "math:multiply:142:6"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "multiply",
+              "a": 142,
+              "b": 6
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:multiply:142:6",
+              "value": "852"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.83
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.086,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 6694.226,
+          "used": 142,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 1.084,
+          "used": 142,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.011,
+          "used": 142,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.31,
+          "used": 142,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.069,
+          "used": 142,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 6729.703,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 120,
+          "output": 22,
+          "cap": 80,
+          "ms": 6693.937
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.136
+        }
+      ]
+    },
+    {
+      "id": "agent-schedule-0",
+      "family": "agent-schedule",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2035-01-30\",\"days\":3}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "2035-02-02"
+        ],
+        "citations": [
+          "date:2035-01-30:3"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2035-01-30",
+              "days": 3
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2035-01-30:3",
+              "value": "2035-02-02"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.453
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.04,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 3362.959,
+          "used": 152,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.617,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.007,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.189,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.04,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 3384.685,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 127,
+          "output": 25,
+          "cap": 80,
+          "ms": 3362.535
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.096
+        }
+      ]
+    },
+    {
+      "id": "agent-schedule-1",
+      "family": "agent-schedule",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2036-02-28\",\"days\":2}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "2036-03-01"
+        ],
+        "citations": [
+          "date:2036-02-28:2"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2036-02-28",
+              "days": 2
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2036-02-28:2",
+              "value": "2036-03-01"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.435
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.029,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 2118.371,
+          "used": 152,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.686,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.009,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.209,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.047,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 2181.671,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 127,
+          "output": 25,
+          "cap": 80,
+          "ms": 2118.19
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.098
+        }
+      ]
+    },
+    {
+      "id": "agent-schedule-2",
+      "family": "agent-schedule",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2037-12-30\",\"days\":4}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "2038-01-03"
+        ],
+        "citations": [
+          "date:2037-12-30:4"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2037-12-30",
+              "days": 4
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2037-12-30:4",
+              "value": "2038-01-03"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.42
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.033,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1867.465,
+          "used": 152,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.624,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.005,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.151,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.034,
+          "used": 152,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1884.218,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 127,
+          "output": 25,
+          "cap": 80,
+          "ms": 1867.309
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.072
+        }
+      ]
+    },
+    {
+      "id": "agent-schedule-3",
+      "family": "agent-schedule",
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2038-06-19\",\"days\":12}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "2038-07-01"
+        ],
+        "citations": [
+          "date:2038-06-19:12"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2038-06-19",
+              "days": 12
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2038-06-19:12",
+              "value": "2038-07-01"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.452
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.025,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1800.603,
+          "used": 154,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.643,
+          "used": 154,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.007,
+          "used": 154,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.199,
+          "used": 154,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.039,
+          "used": 154,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1816.865,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 128,
+          "output": 26,
+          "cap": 80,
+          "ms": 1800.467
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.101
+        }
+      ]
+    },
+    {
+      "id": "agent-documents-0",
+      "family": "agent-documents",
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"A\",\"right\":\"B\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "cap"
+        ],
+        "citations": [
+          "diff:A:B"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "compare",
+            "args": {
+              "left": "A",
+              "right": "B"
+            }
+          },
+          "evidence": [
+            {
+              "id": "diff:A:B",
+              "value": "cap"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.399
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.023,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1312.299,
+          "used": 129,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.675,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.007,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.168,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.038,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1328.423,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 113,
+          "output": 16,
+          "cap": 80,
+          "ms": 1312.144
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.081
+        }
+      ]
+    },
+    {
+      "id": "agent-documents-1",
+      "family": "agent-documents",
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"B\",\"right\":\"C\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "region"
+        ],
+        "citations": [
+          "diff:B:C"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "compare",
+            "args": {
+              "left": "B",
+              "right": "C"
+            }
+          },
+          "evidence": [
+            {
+              "id": "diff:B:C",
+              "value": "region"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.357
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.022,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1370.673,
+          "used": 129,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.49,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.005,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.126,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.029,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1382.616,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 113,
+          "output": 16,
+          "cap": 80,
+          "ms": 1370.556
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.061
+        }
+      ]
+    },
+    {
+      "id": "agent-documents-2",
+      "family": "agent-documents",
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"C\",\"right\":\"D\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "owner"
+        ],
+        "citations": [
+          "diff:C:D"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "compare",
+            "args": {
+              "left": "C",
+              "right": "D"
+            }
+          },
+          "evidence": [
+            {
+              "id": "diff:C:D",
+              "value": "owner"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.311
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.016,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 839.754,
+          "used": 129,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.486,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.006,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.128,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.029,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 853.412,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 113,
+          "output": 16,
+          "cap": 80,
+          "ms": 839.65
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.063
+        }
+      ]
+    },
+    {
+      "id": "agent-documents-3",
+      "family": "agent-documents",
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"E\",\"right\":\"F\"}}",
+      "score": {
+        "valid": true,
+        "invalid": false,
+        "tool": true,
+        "args": true,
+        "exact": true
+      },
+      "completion": true,
+      "answer": {
+        "status": "ok",
+        "values": [
+          "owner"
+        ],
+        "citations": [
+          "diff:E:F"
+        ]
+      },
+      "reason": null,
+      "obs": [
+        {
+          "call": {
+            "tool": "compare",
+            "args": {
+              "left": "E",
+              "right": "F"
+            }
+          },
+          "evidence": [
+            {
+              "id": "diff:E:F",
+              "value": "owner"
+            }
+          ],
+          "error": null,
+          "attempts": 1,
+          "ms": 0.501
+        }
+      ],
+      "trace": [
+        {
+          "node": "classify",
+          "next": "act",
+          "ms": 0.016,
+          "used": 0,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "tools",
+          "ms": 1273.027,
+          "used": 129,
+          "calls": 0,
+          "error": null
+        },
+        {
+          "node": "tools",
+          "next": "observe",
+          "ms": 0.923,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "observe",
+          "next": "act",
+          "ms": 0.009,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "act",
+          "next": "finish",
+          "ms": 0.238,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        },
+        {
+          "node": "finish",
+          "next": "__end__",
+          "ms": 0.057,
+          "used": 129,
+          "calls": 1,
+          "error": null
+        }
+      ],
+      "latency_ms": 1294.59,
+      "usage": [
+        {
+          "phase": "act",
+          "attempt": 1,
+          "input": 113,
+          "output": 16,
+          "cap": 80,
+          "ms": 1272.802
+        },
+        {
+          "phase": "final",
+          "attempt": 1,
+          "input": 0,
+          "output": 0,
+          "cap": 80,
+          "ms": 0.123
+        }
+      ]
+    }
+  ],
+  "peak_mib": 959.17333984375,
+  "reserved_mib": 986.0,
+  "median_ms": 1991.7785
+}

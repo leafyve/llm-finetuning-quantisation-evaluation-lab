@@ -1,0 +1,1544 @@
+{
+  "kind": "base",
+  "mode": "base",
+  "batch_size": 8,
+  "repeats": 1,
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 207,
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.05,
+    "learning_rate": 0.0004,
+    "batch_size": 2,
+    "gradient_accumulation": 4,
+    "epochs": 3,
+    "sequence_length": 192,
+    "max_new_tokens": 48,
+    "eval_batch_size": 8
+  },
+  "summary": {
+    "n": 64,
+    "exact": 0.296875,
+    "valid": 0.3125,
+    "tool": 0.3125,
+    "args": 0.359375,
+    "args_given_tool": 0.95,
+    "mean_prompt_tokens": 113.921875,
+    "generated_tokens": 1332,
+    "capped": 1,
+    "load_seconds": 2.496062099991832,
+    "peak_mib": 997.474609375,
+    "median_batch_ms": 4314.485100010643,
+    "seconds": 38.13406229985412,
+    "requests_per_second": 1.6782895957099442,
+    "tokens_per_second": 34.929402210713214
+  },
+  "batch_seconds": [
+    3.20754879998276,
+    6.433293199981563,
+    4.2860654999967664,
+    7.346772799966857,
+    3.856688599975314,
+    4.342904700024519,
+    4.656640699948184,
+    4.004147999978159
+  ],
+  "predictions": [
+    {
+      "id": "math-6-0",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (50, 33).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 50,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":50,\"b\":33}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-2",
+      "family": "search-6",
+      "query": "Which hub is listed against P74?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"hub\",\"args\":{\"sku\":\"P74\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-7-6",
+      "family": "compare-7",
+      "query": "Put M beside K and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "M",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"put M beside K\",\"args\":{\"K\":\"K\",\"M\":\"M\"}}",
+      "tokens": 19,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-6-0",
+      "family": "compare-6",
+      "query": "Highlight changes going from file H to file W.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "H",
+          "right": "W"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"H\",\"to\":\"W\",\"direction\":\"reverse\"}}",
+      "tokens": 20,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-5",
+      "family": "search-6",
+      "query": "Which hub is listed against P27?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P27",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"hub\",\"args\":{\"sku\":\"P27\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-7",
+      "family": "search-6",
+      "query": "Which stock is listed against P90?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P90",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"P90\",\"args\":{\"field\":\"stock\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-7-2",
+      "family": "search-7",
+      "query": "Check inventory record P14 for stock.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P14",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"inventory\",\"args\":{\"sku\":\"P14\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": true
+      }
+    },
+    {
+      "id": "math-6-2",
+      "family": "math-6",
+      "query": "Apply operation multiply to the pair (63, 21).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 63,
+          "b": 21
+        }
+      },
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":63,\"b\":21}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-4",
+      "family": "math-6",
+      "query": "Apply operation add to the pair (18, 34).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 18,
+          "b": 34
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":18,\"b\":34}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-7-5",
+      "family": "compare-7",
+      "query": "Put C beside D and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "C",
+          "right": "D"
+        }
+      },
+      "output": "{\"tool\":\"replace\",\"args\":{\"old\":\"C\",\"new\":\"D\",\"list\":[\"C\",\"D\"]}}",
+      "tokens": 23,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-7-7",
+      "family": "compare-7",
+      "query": "Put I beside A and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "I",
+          "right": "A"
+        }
+      },
+      "output": "{\"tool\":\"put I beside A\",\"args\":{\"A\":\"I\",\"I\":\"A\",\"discrepancies\":[\"A is not a letter.\",\"A and I are not the same letter.\"]}}",
+      "tokens": 41,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-7-7",
+      "family": "math-7",
+      "query": "I want the result of 39 / 32.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 39,
+          "b": 32
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":32,\"b\":39}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": true,
+        "tool": true,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-3",
+      "family": "math-6",
+      "query": "Apply operation divide to the pair (51, 13).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 51,
+          "b": 13
+        }
+      },
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":51,\"b\":13}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-7-2",
+      "family": "compare-7",
+      "query": "Put Q beside J and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "Q",
+          "right": "J"
+        }
+      },
+      "output": "{\"tool\":\"put Q beside J\",\"args\":{\"J\":\"Q\",\"Q\":\"J\",\"left\":\"J\",\"right\":\"Q\"}}",
+      "tokens": 27,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-1",
+      "family": "math-6",
+      "query": "Apply operation subtract to the pair (43, 12).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 43,
+          "b": 12
+        }
+      },
+      "output": "{\"tool\":\"subtract\",\"args\":{\"a\":43,\"b\":12}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-3",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-01-04 later by 70 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-04",
+          "days": 70
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-04\",\"days\":70}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-7-5",
+      "family": "search-7",
+      "query": "Check inventory record P39 for stock.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P39",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"inventory\",\"args\":{\"sku\":\"P39\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": true
+      }
+    },
+    {
+      "id": "date-6-6",
+      "family": "date-6",
+      "query": "Shift the deadline of 2024-04-17 later by 12 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2024-04-17",
+          "days": 12
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2024-04-17\",\"days\":12}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-6-0",
+      "family": "search-6",
+      "query": "Which price is listed against P98?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P98",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"P98\"}",
+      "tokens": 8,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-7-7",
+      "family": "date-7",
+      "query": "Go 26 calendar days past 2027-02-21.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-02-21",
+          "days": 26
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-02-21\",\"days\":26}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 120,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-6-5",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-02-08 later by 14 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-02-08",
+          "days": 14
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-02-08\",\"days\":14}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-1",
+      "family": "compare-7",
+      "query": "Put I beside O and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "I",
+          "right": "O"
+        }
+      },
+      "output": "{\"tool\":\"replace\",\"args\":{\"old\":\"I\",\"new\":\"O\"},\"args\":{\"left\":\"O\",\"right\":\"I\"}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-1",
+      "family": "date-6",
+      "query": "Shift the deadline of 2026-08-18 later by 1 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-08-18",
+          "days": 1
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-08-18\",\"days\":1}}",
+      "tokens": 25,
+      "capped": false,
+      "prompt_tokens": 122,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-6-0",
+      "family": "date-6",
+      "query": "Shift the deadline of 2028-05-27 later by 36 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2028-05-27",
+          "days": 36
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2028-05-27\",\"days\":36}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-7-2",
+      "family": "math-7",
+      "query": "I want the result of 74 * 29.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 74,
+          "b": 29
+        }
+      },
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":74,\"b\":29}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-5",
+      "family": "math-6",
+      "query": "Apply operation subtract to the pair (26, 39).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 26,
+          "b": 39
+        }
+      },
+      "output": "{\"tool\":\"subtract\",\"args\":{\"a\":26,\"b\":39}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-7-5",
+      "family": "date-7",
+      "query": "Go 6 calendar days past 2026-03-20.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-03-20",
+          "days": 6
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-03-20\",\"days\":6}}",
+      "tokens": 25,
+      "capped": false,
+      "prompt_tokens": 119,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-7-7",
+      "family": "search-7",
+      "query": "Check inventory record P33 for price.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P33",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"inventory\",\"args\":{\"sku\":\"P33\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": true
+      }
+    },
+    {
+      "id": "search-6-6",
+      "family": "search-6",
+      "query": "Which price is listed against P47?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P47",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"P47\",\"args\":{\"price\":\"P47\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-4",
+      "family": "date-6",
+      "query": "Shift the deadline of 2027-01-29 later by 69 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-01-29",
+          "days": 69
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-01-29\",\"days\":69}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-4",
+      "family": "compare-7",
+      "query": "Put A beside F and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "A",
+          "right": "F"
+        }
+      },
+      "output": "{\"tool\":\"put A beside F\",\"args\":{\"A\":\"F\",\"B\":\"F\",\"C\":\"F\",\"D\":\"F\",\"E\":\"F\",\"F\":\"F\",\"G\":\"F\",\"H\":\"F\",\"I\":\"F\",\"J\":\"",
+      "tokens": 48,
+      "capped": true,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-7-1",
+      "family": "search-7",
+      "query": "Check inventory record P42 for price.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P42",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"check inventory record P42\",\"args\":{\"price\":true,\"field\":\"price\"}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-6-2",
+      "family": "compare-6",
+      "query": "Highlight changes going from file E to file V.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "E",
+          "right": "V"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"E\",\"to\":\"V\",\"direction\":\"reverse\"}}",
+      "tokens": 20,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-7-1",
+      "family": "date-7",
+      "query": "Go 12 calendar days past 2026-01-19.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-01-19",
+          "days": 12
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-01-19\",\"days\":12}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 120,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-6-5",
+      "family": "compare-6",
+      "query": "Highlight changes going from file L to file U.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "L",
+          "right": "U"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"L\",\"to\":\"U\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-6-1",
+      "family": "compare-6",
+      "query": "Highlight changes going from file A to file L.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "A",
+          "right": "L"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"fileA\": \"file A\", \"fileL\": \"file L\"}}",
+      "tokens": 23,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-7-3",
+      "family": "search-7",
+      "query": "Check inventory record P15 for hub.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P15",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"check inventory record P15 for hub\"}",
+      "tokens": 13,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-7-1",
+      "family": "math-7",
+      "query": "I want the result of 58 - 18.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 58,
+          "b": 18
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":58,\"b\":18}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-7-3",
+      "family": "math-7",
+      "query": "I want the result of 12 / 5.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 12,
+          "b": 5
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":12,\"b\":5}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-7-6",
+      "family": "date-7",
+      "query": "Go 44 calendar days past 2026-02-02.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-02-02",
+          "days": 44
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-02-02\",\"days\":44}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 120,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-6-3",
+      "family": "compare-6",
+      "query": "Highlight changes going from file H to file L.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "H",
+          "right": "L"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"H\",\"to\":\"L\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-6-4",
+      "family": "compare-6",
+      "query": "Highlight changes going from file H to file C.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "H",
+          "right": "C"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"H\",\"to\":\"C\",\"direction\":\"reverse\"}}",
+      "tokens": 20,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-4",
+      "family": "search-6",
+      "query": "Which stock is listed against P75?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P75",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"P75\",\"args\":{\"field\":\"stock\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-7-0",
+      "family": "math-7",
+      "query": "I want the result of 92 + 6.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 92,
+          "b": 6
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":92,\"b\":6}}",
+      "tokens": 17,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-6-7",
+      "family": "date-6",
+      "query": "Shift the deadline of 2028-03-24 later by 80 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2028-03-24",
+          "days": 80
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2028-03-24\",\"days\":80}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-6-6",
+      "family": "compare-6",
+      "query": "Highlight changes going from file U to file X.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "U",
+          "right": "X"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"U\",\"to\":\"X\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-7-2",
+      "family": "date-7",
+      "query": "Go 22 calendar days past 2026-03-08.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-03-08",
+          "days": 22
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-03-08\",\"days\":22}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 120,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-7-3",
+      "family": "compare-7",
+      "query": "Put G beside R and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "G",
+          "right": "R"
+        }
+      },
+      "output": "{\"tool\":\"put G beside R\",\"args\":{\"left\":\"G\",\"right\":\"R\",\"op\":\"add\"}}",
+      "tokens": 23,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-1",
+      "family": "search-6",
+      "query": "Which stock is listed against P52?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P52",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"P52\",\"args\":{\"field\":\"price\"}}",
+      "tokens": 14,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-7-6",
+      "family": "math-7",
+      "query": "I want the result of 62 * 38.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 62,
+          "b": 38
+        }
+      },
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":62,\"b\":38}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-7-5",
+      "family": "math-7",
+      "query": "I want the result of 94 - 13.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 94,
+          "b": 13
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":94,\"b\":13}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-6-7",
+      "family": "math-6",
+      "query": "Apply operation divide to the pair (81, 16).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 81,
+          "b": 16
+        }
+      },
+      "output": "{\"tool\":\"divide\",\"args\":{\"a\":81,\"b\":16}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-6-6",
+      "family": "math-6",
+      "query": "Apply operation multiply to the pair (29, 26).",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 29,
+          "b": 26
+        }
+      },
+      "output": "{\"tool\":\"multiply\",\"args\":{\"a\":29,\"b\":26}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-7-0",
+      "family": "compare-7",
+      "query": "Put J beside U and list discrepancies.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "J",
+          "right": "U"
+        }
+      },
+      "output": "{\"tool\":\"put J beside U\",\"args\":{\"U\":\"UJ\",\"J\":\"JU\"}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-7-4",
+      "family": "search-7",
+      "query": "Check inventory record P63 for price.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P63",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"inventory\",\"args\":{\"sku\":\"P63\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": true
+      }
+    },
+    {
+      "id": "date-7-4",
+      "family": "date-7",
+      "query": "Go 40 calendar days past 2027-09-24.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-09-24",
+          "days": 40
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-09-24\",\"days\":40}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 120,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-7-0",
+      "family": "date-7",
+      "query": "Go 18 calendar days past 2024-08-20.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2024-08-20",
+          "days": 18
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2024-08-20\",\"days\":18}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 120,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-7-6",
+      "family": "search-7",
+      "query": "Check inventory record P57 for hub.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P57",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"check inventory record P57 for hub\"}",
+      "tokens": 13,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "date-7-3",
+      "family": "date-7",
+      "query": "Go 9 calendar days past 2025-04-20.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2025-04-20",
+          "days": 9
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2025-04-20\",\"days\":9}}",
+      "tokens": 25,
+      "capped": false,
+      "prompt_tokens": 119,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-6-2",
+      "family": "date-6",
+      "query": "Shift the deadline of 2027-06-17 later by 85 days.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-06-17",
+          "days": 85
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-06-17\",\"days\":85}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 123,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-7-0",
+      "family": "search-7",
+      "query": "Check inventory record P70 for hub.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P70",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"check inventory record P70 for hub\"}",
+      "tokens": 13,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "compare-6-7",
+      "family": "compare-6",
+      "query": "Highlight changes going from file H to file I.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "H",
+          "right": "I"
+        }
+      },
+      "output": "{\"tool\":\"highlight\",\"args\":{\"file\":\"H\",\"to\":\"I\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 111,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "math-7-4",
+      "family": "math-7",
+      "query": "I want the result of 90 + 24.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 90,
+          "b": 24
+        }
+      },
+      "output": "{\"tool\":\"add\",\"args\":{\"a\":90,\"b\":24}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    },
+    {
+      "id": "search-6-3",
+      "family": "search-6",
+      "query": "Which price is listed against P45?",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P45",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"P45\",\"args\":{\"price\":\"P45\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 110,
+      "repeat": 0,
+      "scores": {
+        "exact": false,
+        "valid": false,
+        "tool": false,
+        "args": false
+      }
+    }
+  ],
+  "split": "validation",
+  "split_sha256": "ebef1d4f388314fcbaf4902cb0b0ec68697afea1306d72fa35489e19c042c55b"
+}

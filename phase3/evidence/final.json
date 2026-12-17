@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "replenish-0",
+    "family": "replenish",
+    "group": "known",
+    "query": "Pull the stock figure for P10. If 41 more arrived, what would the new total be?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 41
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "invoice-0",
+    "family": "invoice",
+    "group": "known",
+    "query": "Read off the unit price associated with P40. Scale this price by 108 for a bulk order.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P40",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 108
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "delay-0",
+    "family": "delay",
+    "group": "known",
+    "query": "My delay is the sum of 108 and 41. Work it out before applying it in days to 2051-02-24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 108,
+            "b": 41
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-24",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pickup-0",
+    "family": "pickup",
+    "group": "known",
+    "query": "First determine the day 41 days beyond 2052-12-21. Second, which hub serves P40?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-21",
+            "days": 41
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P40",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "stock-window-0",
+    "family": "stock-window",
+    "group": "revisited",
+    "query": "Check how many P10 units are in stock. Using one day per unit, give the date that far past 2052-12-21.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-21",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "price-window-0",
+    "family": "price-window",
+    "group": "revisited",
+    "query": "Obtain the listed price for P40, then use that number as the days to add to 2051-02-24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P40",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-24",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pair-0",
+    "family": "pair",
+    "group": "revisited",
+    "query": "Give me two readings in sequence: P10's hub followed by the quantity in stock at P40.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P40",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "same-item-0",
+    "family": "same-item",
+    "group": "revisited",
+    "query": "For P10, fetch its price first and its stock second. Keep the two lookups separate.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-dates-0",
+    "family": "two-dates",
+    "group": "novel",
+    "query": "Report both dates in order. Start with 2051-02-24 plus 41 days. Finish with 2052-12-21 plus 15 days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-24",
+            "days": 41
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-21",
+            "days": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bill-0",
+    "family": "bill",
+    "group": "novel",
+    "query": "Do 108 minus 41 before you check which hub handles P10. I need both outputs.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 108,
+            "b": 41
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "schedule-0",
+    "family": "schedule",
+    "group": "novel",
+    "query": "Offset 2052-12-21 by 41 days ahead. As a separate calculation, multiply 108 by 7.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-21",
+            "days": 41
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": 108,
+            "b": 7
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-0",
+    "family": "audit",
+    "group": "novel",
+    "query": "Show the changes from file A to file C and afterwards work out the day 41 days after 2051-02-24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "A",
+            "right": "C"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-24",
+            "days": 41
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "single-date-0",
+    "family": "single-date",
+    "group": "single",
+    "query": "Starting at 2052-12-21, where does a wait of 108 days take me?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2052-12-21",
+        "days": 108
+      }
+    }
+  },
+  {
+    "id": "single-math-0",
+    "family": "single-math",
+    "group": "single",
+    "query": "What's left when 41 is deducted from 108?",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "subtract",
+        "a": 108,
+        "b": 41
+      }
+    }
+  },
+  {
+    "id": "cascade-0",
+    "family": "cascade",
+    "group": "stress",
+    "query": "Get stock for P10, add 41 to it, then advance 2051-02-24 by the sum in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 41
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-24",
+            "days": "$2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bundle-0",
+    "family": "bundle",
+    "group": "stress",
+    "query": "In order, give me the hub for P10, the price for P40, and the result of 108 plus 41.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P40",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 108,
+            "b": 41
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "replenish-1",
+    "family": "replenish",
+    "group": "known",
+    "query": "Pull the stock figure for P30. If 42 more arrived, what would the new total be?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 42
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "invoice-1",
+    "family": "invoice",
+    "group": "known",
+    "query": "Read off the unit price associated with P20. Scale this price by 109 for a bulk order.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P20",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 109
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "delay-1",
+    "family": "delay",
+    "group": "known",
+    "query": "My delay is the sum of 109 and 42. Work it out before applying it in days to 2051-02-25.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 109,
+            "b": 42
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-25",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pickup-1",
+    "family": "pickup",
+    "group": "known",
+    "query": "First determine the day 42 days beyond 2052-12-22. Second, which hub serves P20?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-22",
+            "days": 42
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P20",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "stock-window-1",
+    "family": "stock-window",
+    "group": "revisited",
+    "query": "Check how many P30 units are in stock. Using one day per unit, give the date that far past 2052-12-22.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-22",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "price-window-1",
+    "family": "price-window",
+    "group": "revisited",
+    "query": "Obtain the listed price for P20, then use that number as the days to add to 2051-02-25.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P20",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-25",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pair-1",
+    "family": "pair",
+    "group": "revisited",
+    "query": "Give me two readings in sequence: P30's hub followed by the quantity in stock at P20.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P20",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "same-item-1",
+    "family": "same-item",
+    "group": "revisited",
+    "query": "For P30, fetch its price first and its stock second. Keep the two lookups separate.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-dates-1",
+    "family": "two-dates",
+    "group": "novel",
+    "query": "Report both dates in order. Start with 2051-02-25 plus 42 days. Finish with 2052-12-22 plus 15 days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-25",
+            "days": 42
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-22",
+            "days": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bill-1",
+    "family": "bill",
+    "group": "novel",
+    "query": "Do 109 minus 42 before you check which hub handles P30. I need both outputs.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 109,
+            "b": 42
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "schedule-1",
+    "family": "schedule",
+    "group": "novel",
+    "query": "Offset 2052-12-22 by 42 days ahead. As a separate calculation, multiply 109 by 7.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-22",
+            "days": 42
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": 109,
+            "b": 7
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-1",
+    "family": "audit",
+    "group": "novel",
+    "query": "Show the changes from file B to file D and afterwards work out the day 42 days after 2051-02-25.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "B",
+            "right": "D"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-25",
+            "days": 42
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "single-date-1",
+    "family": "single-date",
+    "group": "single",
+    "query": "Starting at 2052-12-22, where does a wait of 109 days take me?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2052-12-22",
+        "days": 109
+      }
+    }
+  },
+  {
+    "id": "single-math-1",
+    "family": "single-math",
+    "group": "single",
+    "query": "What's left when 42 is deducted from 109?",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "subtract",
+        "a": 109,
+        "b": 42
+      }
+    }
+  },
+  {
+    "id": "cascade-1",
+    "family": "cascade",
+    "group": "stress",
+    "query": "Get stock for P30, add 42 to it, then advance 2051-02-25 by the sum in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 42
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-25",
+            "days": "$2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bundle-1",
+    "family": "bundle",
+    "group": "stress",
+    "query": "In order, give me the hub for P30, the price for P20, and the result of 109 plus 42.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P20",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 109,
+            "b": 42
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "replenish-2",
+    "family": "replenish",
+    "group": "known",
+    "query": "Pull the stock figure for P60. If 43 more arrived, what would the new total be?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 43
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "invoice-2",
+    "family": "invoice",
+    "group": "known",
+    "query": "Read off the unit price associated with P10. Scale this price by 110 for a bulk order.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 110
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "delay-2",
+    "family": "delay",
+    "group": "known",
+    "query": "My delay is the sum of 110 and 43. Work it out before applying it in days to 2051-02-26.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 110,
+            "b": 43
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-26",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pickup-2",
+    "family": "pickup",
+    "group": "known",
+    "query": "First determine the day 43 days beyond 2052-12-23. Second, which hub serves P10?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-23",
+            "days": 43
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "stock-window-2",
+    "family": "stock-window",
+    "group": "revisited",
+    "query": "Check how many P60 units are in stock. Using one day per unit, give the date that far past 2052-12-23.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-23",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "price-window-2",
+    "family": "price-window",
+    "group": "revisited",
+    "query": "Obtain the listed price for P10, then use that number as the days to add to 2051-02-26.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-26",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pair-2",
+    "family": "pair",
+    "group": "revisited",
+    "query": "Give me two readings in sequence: P60's hub followed by the quantity in stock at P10.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "same-item-2",
+    "family": "same-item",
+    "group": "revisited",
+    "query": "For P60, fetch its price first and its stock second. Keep the two lookups separate.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-dates-2",
+    "family": "two-dates",
+    "group": "novel",
+    "query": "Report both dates in order. Start with 2051-02-26 plus 43 days. Finish with 2052-12-23 plus 15 days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-26",
+            "days": 43
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-23",
+            "days": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bill-2",
+    "family": "bill",
+    "group": "novel",
+    "query": "Do 110 minus 43 before you check which hub handles P60. I need both outputs.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 110,
+            "b": 43
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "schedule-2",
+    "family": "schedule",
+    "group": "novel",
+    "query": "Offset 2052-12-23 by 43 days ahead. As a separate calculation, multiply 110 by 7.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-23",
+            "days": 43
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": 110,
+            "b": 7
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2",
+    "family": "audit",
+    "group": "novel",
+    "query": "Show the changes from file C to file E and afterwards work out the day 43 days after 2051-02-26.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "C",
+            "right": "E"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-26",
+            "days": 43
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "single-date-2",
+    "family": "single-date",
+    "group": "single",
+    "query": "Starting at 2052-12-23, where does a wait of 110 days take me?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2052-12-23",
+        "days": 110
+      }
+    }
+  },
+  {
+    "id": "single-math-2",
+    "family": "single-math",
+    "group": "single",
+    "query": "What's left when 43 is deducted from 110?",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "subtract",
+        "a": 110,
+        "b": 43
+      }
+    }
+  },
+  {
+    "id": "cascade-2",
+    "family": "cascade",
+    "group": "stress",
+    "query": "Get stock for P60, add 43 to it, then advance 2051-02-26 by the sum in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 43
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-26",
+            "days": "$2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bundle-2",
+    "family": "bundle",
+    "group": "stress",
+    "query": "In order, give me the hub for P60, the price for P10, and the result of 110 plus 43.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P60",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P10",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 110,
+            "b": 43
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "replenish-3",
+    "family": "replenish",
+    "group": "known",
+    "query": "Pull the stock figure for P50. If 44 more arrived, what would the new total be?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 44
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "invoice-3",
+    "family": "invoice",
+    "group": "known",
+    "query": "Read off the unit price associated with P30. Scale this price by 111 for a bulk order.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": "$1",
+            "b": 111
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "delay-3",
+    "family": "delay",
+    "group": "known",
+    "query": "My delay is the sum of 111 and 44. Work it out before applying it in days to 2051-02-27.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 111,
+            "b": 44
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-27",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pickup-3",
+    "family": "pickup",
+    "group": "known",
+    "query": "First determine the day 44 days beyond 2052-12-24. Second, which hub serves P30?",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-24",
+            "days": 44
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "stock-window-3",
+    "family": "stock-window",
+    "group": "revisited",
+    "query": "Check how many P50 units are in stock. Using one day per unit, give the date that far past 2052-12-24.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-24",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "price-window-3",
+    "family": "price-window",
+    "group": "revisited",
+    "query": "Obtain the listed price for P30, then use that number as the days to add to 2051-02-27.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-27",
+            "days": "$1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pair-3",
+    "family": "pair",
+    "group": "revisited",
+    "query": "Give me two readings in sequence: P50's hub followed by the quantity in stock at P30.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "same-item-3",
+    "family": "same-item",
+    "group": "revisited",
+    "query": "For P50, fetch its price first and its stock second. Keep the two lookups separate.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "stock"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-dates-3",
+    "family": "two-dates",
+    "group": "novel",
+    "query": "Report both dates in order. Start with 2051-02-27 plus 44 days. Finish with 2052-12-24 plus 15 days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-27",
+            "days": 44
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-24",
+            "days": 15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bill-3",
+    "family": "bill",
+    "group": "novel",
+    "query": "Do 111 minus 44 before you check which hub handles P50. I need both outputs.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 111,
+            "b": 44
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "hub"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "schedule-3",
+    "family": "schedule",
+    "group": "novel",
+    "query": "Offset 2052-12-24 by 44 days ahead. As a separate calculation, multiply 111 by 7.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "date",
+          "args": {
+            "start": "2052-12-24",
+            "days": 44
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "multiply",
+            "a": 111,
+            "b": 7
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-3",
+    "family": "audit",
+    "group": "novel",
+    "query": "Show the changes from file D to file F and afterwards work out the day 44 days after 2051-02-27.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "compare",
+          "args": {
+            "left": "D",
+            "right": "F"
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-27",
+            "days": 44
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "single-date-3",
+    "family": "single-date",
+    "group": "single",
+    "query": "Starting at 2052-12-24, where does a wait of 111 days take me?",
+    "gold": {
+      "tool": "date",
+      "args": {
+        "start": "2052-12-24",
+        "days": 111
+      }
+    }
+  },
+  {
+    "id": "single-math-3",
+    "family": "single-math",
+    "group": "single",
+    "query": "What's left when 44 is deducted from 111?",
+    "gold": {
+      "tool": "math",
+      "args": {
+        "op": "subtract",
+        "a": 111,
+        "b": 44
+      }
+    }
+  },
+  {
+    "id": "cascade-3",
+    "family": "cascade",
+    "group": "stress",
+    "query": "Get stock for P50, add 44 to it, then advance 2051-02-27 by the sum in days.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "stock"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": "$1",
+            "b": 44
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2051-02-27",
+            "days": "$2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "bundle-3",
+    "family": "bundle",
+    "group": "stress",
+    "query": "In order, give me the hub for P50, the price for P30, and the result of 111 plus 44.",
+    "gold": {
+      "calls": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P50",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P30",
+            "field": "price"
+          }
+        },
+        {
+          "tool": "math",
+          "args": {
+            "op": "add",
+            "a": 111,
+            "b": 44
+          }
+        }
+      ]
+    }
+  }
+]

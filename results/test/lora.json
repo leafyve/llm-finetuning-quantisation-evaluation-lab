@@ -1,0 +1,1544 @@
+{
+  "kind": "lora",
+  "mode": "base",
+  "batch_size": 8,
+  "repeats": 1,
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 207,
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.05,
+    "learning_rate": 0.0004,
+    "batch_size": 2,
+    "gradient_accumulation": 4,
+    "epochs": 3,
+    "sequence_length": 192,
+    "max_new_tokens": 48,
+    "eval_batch_size": 8
+  },
+  "summary": {
+    "n": 64,
+    "exact": 1.0,
+    "valid": 1.0,
+    "tool": 1.0,
+    "args": 1.0,
+    "args_given_tool": 1.0,
+    "mean_prompt_tokens": 116.5625,
+    "generated_tokens": 1306,
+    "capped": 0,
+    "load_seconds": 2.327049499959685,
+    "peak_mib": 1001.64892578125,
+    "median_batch_ms": 1183.5874000098556,
+    "seconds": 9.411190900078509,
+    "requests_per_second": 6.800414599970138,
+    "tokens_per_second": 138.77096043064063
+  },
+  "batch_seconds": [
+    1.166383100033272,
+    1.2667870000004768,
+    1.201728500018362,
+    1.2007916999864392,
+    1.216213500010781,
+    1.1342580000055023,
+    1.0991357000311837,
+    1.125893399992492
+  ],
+  "predictions": [
+    {
+      "id": "search-9-3",
+      "family": "search-9",
+      "query": "For catalogue entry P59, read out the price column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P59",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P59\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-0",
+      "family": "math-9",
+      "query": "My calculator reads 31 + 7 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 31,
+          "b": 7
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":31,\"b\":7}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-7",
+      "family": "date-9",
+      "query": "From a reference point of 2028-02-19, jump forward 56 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2028-02-19",
+          "days": 56
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2028-02-19\",\"days\":56}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-4",
+      "family": "math-9",
+      "query": "My calculator reads 59 + 25 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 59,
+          "b": 25
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":59,\"b\":25}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-7",
+      "family": "search-9",
+      "query": "For catalogue entry P11, read out the stock column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P11",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P11\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-4",
+      "family": "compare-9",
+      "query": "Use O as the original and U as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "O",
+          "right": "U"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"O\",\"right\":\"U\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-1",
+      "family": "compare-9",
+      "query": "Use V as the original and P as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "V",
+          "right": "P"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"V\",\"right\":\"P\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-3",
+      "family": "math-8",
+      "query": "Work this out: 34 divided by 6.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 34,
+          "b": 6
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":34,\"b\":6}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-5",
+      "family": "compare-9",
+      "query": "Use X as the original and V as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "X",
+          "right": "V"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"X\",\"right\":\"V\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-2",
+      "family": "search-8",
+      "query": "Tell me how P21 is listed under price.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P21",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P21\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-5",
+      "family": "compare-8",
+      "query": "Where do records Y and Z disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "Y",
+          "right": "Z"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"Y\",\"right\":\"Z\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-3",
+      "family": "math-9",
+      "query": "My calculator reads 37 / 7 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 37,
+          "b": 7
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":37,\"b\":7}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-4",
+      "family": "date-9",
+      "query": "From a reference point of 2024-09-21, jump forward 10 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2024-09-21",
+          "days": 10
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2024-09-21\",\"days\":10}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-1",
+      "family": "date-9",
+      "query": "From a reference point of 2024-01-25, jump forward 49 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2024-01-25",
+          "days": 49
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2024-01-25\",\"days\":49}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-6",
+      "family": "math-8",
+      "query": "Work this out: 36 times 39.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 36,
+          "b": 39
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":36,\"b\":39}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-4",
+      "family": "search-9",
+      "query": "For catalogue entry P66, read out the stock column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P66",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P66\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-5",
+      "family": "date-9",
+      "query": "From a reference point of 2026-07-24, jump forward 84 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-07-24",
+          "days": 84
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-07-24\",\"days\":84}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-3",
+      "family": "date-8",
+      "query": "A trial begins 2027-07-08 and expires exactly 19 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-07-08",
+          "days": 19
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-07-08\",\"days\":19}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-6",
+      "family": "math-9",
+      "query": "My calculator reads 87 * 18 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 87,
+          "b": 18
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":87,\"b\":18}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-1",
+      "family": "math-9",
+      "query": "My calculator reads 41 - 33 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 41,
+          "b": 33
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":41,\"b\":33}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-0",
+      "family": "compare-8",
+      "query": "Where do records N and O disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "N",
+          "right": "O"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"N\",\"right\":\"O\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-5",
+      "family": "math-9",
+      "query": "My calculator reads 27 - 17 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 27,
+          "b": 17
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":27,\"b\":17}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-6",
+      "family": "date-8",
+      "query": "A trial begins 2028-05-21 and expires exactly 80 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2028-05-21",
+          "days": 80
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2028-05-21\",\"days\":80}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-5",
+      "family": "search-8",
+      "query": "Tell me how P06 is listed under price.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P06",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P06\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-4",
+      "family": "compare-8",
+      "query": "Where do records B and T disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "B",
+          "right": "T"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"B\",\"right\":\"T\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-5",
+      "family": "search-9",
+      "query": "For catalogue entry P53, read out the hub column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P53",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P53\",\"field\":\"hub\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-1",
+      "family": "date-8",
+      "query": "A trial begins 2027-01-04 and expires exactly 89 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-01-04",
+          "days": 89
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-01-04\",\"days\":89}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-7",
+      "family": "compare-9",
+      "query": "Use K as the original and A as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "K",
+          "right": "A"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"K\",\"right\":\"A\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-2",
+      "family": "compare-9",
+      "query": "Use G as the original and J as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "G",
+          "right": "J"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"G\",\"right\":\"J\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-7",
+      "family": "math-8",
+      "query": "Work this out: 71 divided by 39.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 71,
+          "b": 39
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":71,\"b\":39}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-6",
+      "family": "search-8",
+      "query": "Tell me how P34 is listed under stock.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P34",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P34\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-0",
+      "family": "date-9",
+      "query": "From a reference point of 2028-02-09, jump forward 87 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2028-02-09",
+          "days": 87
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2028-02-09\",\"days\":87}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-0",
+      "family": "search-8",
+      "query": "Tell me how P54 is listed under stock.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P54",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P54\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-2",
+      "family": "search-9",
+      "query": "For catalogue entry P37, read out the hub column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P37",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P37\",\"field\":\"hub\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-1",
+      "family": "math-8",
+      "query": "Work this out: 64 minus 21.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 64,
+          "b": 21
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":64,\"b\":21}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-6",
+      "family": "compare-8",
+      "query": "Where do records E and J disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "E",
+          "right": "J"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"E\",\"right\":\"J\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-1",
+      "family": "search-9",
+      "query": "For catalogue entry P00, read out the stock column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P00",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P00\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-0",
+      "family": "search-9",
+      "query": "For catalogue entry P68, read out the price column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P68",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P68\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-9-6",
+      "family": "search-9",
+      "query": "For catalogue entry P71, read out the price column.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P71",
+          "field": "price"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P71\",\"field\":\"price\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 114,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-0",
+      "family": "date-8",
+      "query": "A trial begins 2026-12-16 and expires exactly 38 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2026-12-16",
+          "days": 38
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2026-12-16\",\"days\":38}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-1",
+      "family": "compare-8",
+      "query": "Where do records Q and H disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "Q",
+          "right": "H"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"Q\",\"right\":\"H\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-7",
+      "family": "math-9",
+      "query": "My calculator reads 40 / 4 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "divide",
+          "a": 40,
+          "b": 4
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"divide\",\"a\":40,\"b\":4}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-6",
+      "family": "compare-9",
+      "query": "Use I as the original and Y as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "I",
+          "right": "Y"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"I\",\"right\":\"Y\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-3",
+      "family": "compare-9",
+      "query": "Use F as the original and W as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "F",
+          "right": "W"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"F\",\"right\":\"W\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-3",
+      "family": "search-8",
+      "query": "Tell me how P87 is listed under stock.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P87",
+          "field": "stock"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P87\",\"field\":\"stock\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-3",
+      "family": "date-9",
+      "query": "From a reference point of 2027-05-13, jump forward 64 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-05-13",
+          "days": 64
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-05-13\",\"days\":64}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-2",
+      "family": "compare-8",
+      "query": "Where do records E and M disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "E",
+          "right": "M"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"E\",\"right\":\"M\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-1",
+      "family": "search-8",
+      "query": "Tell me how P93 is listed under hub.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P93",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P93\",\"field\":\"hub\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-7",
+      "family": "compare-8",
+      "query": "Where do records Z and P disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "Z",
+          "right": "P"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"Z\",\"right\":\"P\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-2",
+      "family": "date-9",
+      "query": "From a reference point of 2025-08-05, jump forward 4 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2025-08-05",
+          "days": 4
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2025-08-05\",\"days\":4}}",
+      "tokens": 25,
+      "capped": false,
+      "prompt_tokens": 127,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-5",
+      "family": "math-8",
+      "query": "Work this out: 30 minus 26.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "subtract",
+          "a": 30,
+          "b": 26
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"subtract\",\"a\":30,\"b\":26}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-4",
+      "family": "search-8",
+      "query": "Tell me how P67 is listed under hub.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P67",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P67\",\"field\":\"hub\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-9-0",
+      "family": "compare-9",
+      "query": "Use L as the original and P as the revision for a diff.",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "L",
+          "right": "P"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"L\",\"right\":\"P\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 115,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-9-6",
+      "family": "date-9",
+      "query": "From a reference point of 2027-12-16, jump forward 88 days on the calendar.",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2027-12-16",
+          "days": 88
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2027-12-16\",\"days\":88}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 128,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-5",
+      "family": "date-8",
+      "query": "A trial begins 2024-10-19 and expires exactly 16 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2024-10-19",
+          "days": 16
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2024-10-19\",\"days\":16}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-4",
+      "family": "date-8",
+      "query": "A trial begins 2025-09-23 and expires exactly 83 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2025-09-23",
+          "days": 83
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2025-09-23\",\"days\":83}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-2",
+      "family": "math-8",
+      "query": "Work this out: 33 times 18.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 33,
+          "b": 18
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":33,\"b\":18}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-2",
+      "family": "date-8",
+      "query": "A trial begins 2024-06-07 and expires exactly 28 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2024-06-07",
+          "days": 28
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2024-06-07\",\"days\":28}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "search-8-7",
+      "family": "search-8",
+      "query": "Tell me how P95 is listed under hub.",
+      "gold": {
+        "tool": "search",
+        "args": {
+          "sku": "P95",
+          "field": "hub"
+        }
+      },
+      "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P95\",\"field\":\"hub\"}}",
+      "tokens": 18,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "date-8-7",
+      "family": "date-8",
+      "query": "A trial begins 2028-02-22 and expires exactly 26 days later. When does it expire?",
+      "gold": {
+        "tool": "date",
+        "args": {
+          "start": "2028-02-22",
+          "days": 26
+        }
+      },
+      "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2028-02-22\",\"days\":26}}",
+      "tokens": 26,
+      "capped": false,
+      "prompt_tokens": 129,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-9-2",
+      "family": "math-9",
+      "query": "My calculator reads 99 * 29 = ?",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 99,
+          "b": 29
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":99,\"b\":29}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "compare-8-3",
+      "family": "compare-8",
+      "query": "Where do records Z and K disagree?",
+      "gold": {
+        "tool": "compare",
+        "args": {
+          "left": "Z",
+          "right": "K"
+        }
+      },
+      "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"Z\",\"right\":\"K\"}}",
+      "tokens": 16,
+      "capped": false,
+      "prompt_tokens": 109,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-4",
+      "family": "math-8",
+      "query": "Work this out: 97 plus 27.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 97,
+          "b": 27
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":97,\"b\":27}}",
+      "tokens": 22,
+      "capped": false,
+      "prompt_tokens": 113,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    },
+    {
+      "id": "math-8-0",
+      "family": "math-8",
+      "query": "Work this out: 91 plus 4.",
+      "gold": {
+        "tool": "math",
+        "args": {
+          "op": "add",
+          "a": 91,
+          "b": 4
+        }
+      },
+      "output": "{\"tool\":\"math\",\"args\":{\"op\":\"add\",\"a\":91,\"b\":4}}",
+      "tokens": 21,
+      "capped": false,
+      "prompt_tokens": 112,
+      "repeat": 0,
+      "scores": {
+        "exact": true,
+        "valid": true,
+        "tool": true,
+        "args": true
+      }
+    }
+  ],
+  "split": "test",
+  "split_sha256": "2b4d0bf6147fdb3d9f45e674d9cc09e859b2c297ad4de5e9c209d97ba2033f16"
+}

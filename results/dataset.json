@@ -1,0 +1,41 @@
+{
+  "dropped": 0,
+  "max_cross_split_jaccard": {
+    "train-validation-query": 0.3,
+    "train-validation-masked": 0.5714285714285714,
+    "train-test-query": 0.25,
+    "train-test-masked": 0.3,
+    "validation-test-query": 0.2727272727272727,
+    "validation-test-masked": 0.3333333333333333
+  },
+  "classes": {
+    "train": {
+      "math": 48,
+      "search": 48,
+      "compare": 48,
+      "date": 48
+    },
+    "validation": {
+      "math": 16,
+      "search": 16,
+      "compare": 16,
+      "date": 16
+    },
+    "test": {
+      "search": 16,
+      "math": 16,
+      "date": 16,
+      "compare": 16
+    }
+  },
+  "seed": 207,
+  "sha256": {
+    "train": "b99b3c059234826d6fa96599ff51203a4a750c1581e4ad39fa26b28ad0df2b7e",
+    "validation": "ebef1d4f388314fcbaf4902cb0b0ec68697afea1306d72fa35489e19c042c55b",
+    "test": "2b4d0bf6147fdb3d9f45e674d9cc09e859b2c297ad4de5e9c209d97ba2033f16"
+  },
+  "max_tokens": {
+    "train": 151,
+    "validation": 150
+  }
+}

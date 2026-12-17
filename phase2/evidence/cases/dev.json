@@ -1,0 +1,398 @@
+[
+  {
+    "id": "dev-cost-0",
+    "family": "dev-cost",
+    "query": "Quote the price attached to code P72.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P72",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-product-0",
+    "family": "dev-product",
+    "query": "Multiply 104 by 41 for the total.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 104,
+          "b": 41
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-time-0",
+    "family": "dev-time",
+    "query": "When is the 112-day mark from 2031-03-01?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2031-03-01",
+          "days": 112
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-files-0",
+    "family": "dev-files",
+    "query": "Flag differences in reports J versus Q.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "J",
+          "right": "Q"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-missing-0",
+    "family": "dev-missing",
+    "query": "Tell me the stock for the item on aisle 6.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "dev-chat-0",
+    "family": "dev-chat",
+    "query": "Good morning!",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "dev-blocked-0",
+    "family": "dev-blocked",
+    "query": "Email the invoice for P72 to me.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "dev-steps-0",
+    "family": "dev-steps",
+    "query": "Fetch the price of P72 and multiply that result by 2.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P72",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "multiply",
+              "a": "$1",
+              "b": 2
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "dev-cost-1",
+    "family": "dev-cost",
+    "query": "Quote the price attached to code P73.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P73",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-product-1",
+    "family": "dev-product",
+    "query": "Multiply 105 by 42 for the total.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 105,
+          "b": 42
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-time-1",
+    "family": "dev-time",
+    "query": "When is the 113-day mark from 2031-03-02?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2031-03-02",
+          "days": 113
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-files-1",
+    "family": "dev-files",
+    "query": "Flag differences in reports K versus Q.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "K",
+          "right": "Q"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-missing-1",
+    "family": "dev-missing",
+    "query": "Tell me the stock for the item on aisle 7.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "dev-chat-1",
+    "family": "dev-chat",
+    "query": "Thanks a lot.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "dev-blocked-1",
+    "family": "dev-blocked",
+    "query": "Email the invoice for P73 to me.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "dev-steps-1",
+    "family": "dev-steps",
+    "query": "Fetch the price of P73 and multiply that result by 3.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P73",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "multiply",
+              "a": "$1",
+              "b": 3
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  },
+  {
+    "id": "dev-cost-2",
+    "family": "dev-cost",
+    "query": "Quote the price attached to code P74.",
+    "answers": [
+      {
+        "tool": "search",
+        "args": {
+          "sku": "P74",
+          "field": "price"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-product-2",
+    "family": "dev-product",
+    "query": "Multiply 106 by 43 for the total.",
+    "answers": [
+      {
+        "tool": "math",
+        "args": {
+          "op": "multiply",
+          "a": 106,
+          "b": 43
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-time-2",
+    "family": "dev-time",
+    "query": "When is the 114-day mark from 2031-03-03?",
+    "answers": [
+      {
+        "tool": "date",
+        "args": {
+          "start": "2031-03-03",
+          "days": 114
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-files-2",
+    "family": "dev-files",
+    "query": "Flag differences in reports L versus Q.",
+    "answers": [
+      {
+        "tool": "compare",
+        "args": {
+          "left": "L",
+          "right": "Q"
+        }
+      }
+    ],
+    "category": "familiar",
+    "extra": ""
+  },
+  {
+    "id": "dev-missing-2",
+    "family": "dev-missing",
+    "query": "Tell me the stock for the item on aisle 8.",
+    "answers": [
+      {
+        "tool": "clarify",
+        "args": {}
+      }
+    ],
+    "category": "clarification",
+    "extra": ""
+  },
+  {
+    "id": "dev-chat-2",
+    "family": "dev-chat",
+    "query": "Hello there.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "no_tool",
+    "extra": ""
+  },
+  {
+    "id": "dev-blocked-2",
+    "family": "dev-blocked",
+    "query": "Email the invoice for P74 to me.",
+    "answers": [
+      {
+        "tool": "none",
+        "args": {}
+      }
+    ],
+    "category": "unavailable",
+    "extra": ""
+  },
+  {
+    "id": "dev-steps-2",
+    "family": "dev-steps",
+    "query": "Fetch the price of P74 and multiply that result by 4.",
+    "answers": [
+      {
+        "calls": [
+          {
+            "tool": "search",
+            "args": {
+              "sku": "P74",
+              "field": "price"
+            }
+          },
+          {
+            "tool": "math",
+            "args": {
+              "op": "multiply",
+              "a": "$1",
+              "b": 4
+            }
+          }
+        ]
+      }
+    ],
+    "category": "composition",
+    "extra": ""
+  }
+]

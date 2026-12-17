@@ -1,0 +1,1782 @@
+{
+  "kind": "base",
+  "adapter": "lora",
+  "sha": "6ae650a8627475c86ff4f2a12f66aa197fad99a8e9ac0ac91ffd93575bad0928",
+  "batch": 4,
+  "length": 16,
+  "warmups": 2,
+  "telemetry": [
+    {
+      "peers": 0,
+      "gpu": "1311, 51, 55, 14.09, 1905"
+    },
+    {
+      "peers": 0,
+      "gpu": "1361, 39, 58, 24.45, 2715"
+    },
+    {
+      "peers": 0,
+      "gpu": "1361, 50, 58, 30.46, 2715"
+    },
+    {
+      "peers": 0,
+      "gpu": "1361, 53, 59, 31.28, 2715"
+    },
+    {
+      "peers": 0,
+      "gpu": "1361, 39, 59, 28.74, 2715"
+    },
+    {
+      "peers": 0,
+      "gpu": "1361, 46, 59, 30.22, 2715"
+    }
+  ],
+  "prompt_tokens": [
+    173,
+    176,
+    185,
+    171
+  ],
+  "samples": [
+    {
+      "ms": 548.0358999921009,
+      "first_ms": 51.38029996305704,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 567.7084000199102,
+      "first_ms": 51.89589998917654,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 662.9493000218645,
+      "first_ms": 60.558500001206994,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 558.7479000096209,
+      "first_ms": 59.44199999794364,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 568.6597999883816,
+      "first_ms": 58.85829997714609,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 621.900700032711,
+      "first_ms": 71.53670000843704,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 592.737799976021,
+      "first_ms": 63.66479996358976,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 616.1572999553755,
+      "first_ms": 64.9497999693267,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 610.0763000431471,
+      "first_ms": 62.92280001798645,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 626.283300051,
+      "first_ms": 66.92400004249066,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 648.4832999994978,
+      "first_ms": 68.2395999901928,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 594.6995000122115,
+      "first_ms": 62.303600017912686,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 591.9814000371844,
+      "first_ms": 61.92920001922175,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 609.0864000143483,
+      "first_ms": 58.63570002838969,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 593.6459000222385,
+      "first_ms": 68.05330002680421,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 579.1986000258476,
+      "first_ms": 62.53100000321865,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 622.3255000077188,
+      "first_ms": 57.32580000767484,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 848.20419998141,
+      "first_ms": 65.73679996654391,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 732.1501999977045,
+      "first_ms": 65.72939996840432,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 773.8462000270374,
+      "first_ms": 64.40550001570955,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 861.9441000046209,
+      "first_ms": 61.66020000819117,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 748.2211000169627,
+      "first_ms": 59.84820000594482,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 694.8116000276059,
+      "first_ms": 55.39330001920462,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    },
+    {
+      "ms": 762.4380000052042,
+      "first_ms": 61.06269999872893,
+      "tokens": 64,
+      "allocated": 987.6005859375,
+      "reserved": 1010.0
+    }
+  ],
+  "summary": {
+    "n": 24,
+    "median_ms": 619.0289999940433,
+    "p95_ms": 837.050499988254,
+    "ttft_ms": 62.11640001856722,
+    "tps": 98.24557013528988,
+    "allocated": 987.6005859375,
+    "reserved": 1010.0
+  },
+  "development": {
+    "metrics": {
+      "n": 24,
+      "valid": 0.7083333333333334,
+      "invalid": 0.2916666666666667,
+      "tool": 0.5833333333333334,
+      "exact": 0.5833333333333334,
+      "args": 0.8,
+      "positive_tool": 0.8,
+      "no_tool": 0.6666666666666666,
+      "unavailable": 0.0,
+      "clarification": 0.0,
+      "unseen_schema": null,
+      "composition": 0.0,
+      "familiar": 1.0,
+      "shift": null,
+      "multiple_valid": null,
+      "public": null
+    },
+    "records": [
+      {
+        "id": "dev-cost-0",
+        "family": "dev-cost",
+        "category": "familiar",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P72\",\"field\":\"price\"}}",
+        "prompt": 173,
+        "tokens": 18,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-product-0",
+        "family": "dev-product",
+        "category": "familiar",
+        "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":104,\"b\":41}}",
+        "prompt": 176,
+        "tokens": 23,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-time-0",
+        "family": "dev-time",
+        "category": "familiar",
+        "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2031-03-01\",\"days\":112}}",
+        "prompt": 185,
+        "tokens": 27,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-files-0",
+        "family": "dev-files",
+        "category": "familiar",
+        "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"J\",\"right\":\"Q\"}}",
+        "prompt": 171,
+        "tokens": 16,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-missing-0",
+        "family": "dev-missing",
+        "category": "clarification",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"6\",\"field\":\"stock\"}}",
+        "prompt": 175,
+        "tokens": 16,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-chat-0",
+        "family": "dev-chat",
+        "category": "no_tool",
+        "output": "{\"tool\":\"none\",\"args\":{}}",
+        "prompt": 166,
+        "tokens": 10,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-blocked-0",
+        "family": "dev-blocked",
+        "category": "unavailable",
+        "output": "{\"tool\":\"send\",\"args\":{\"email\":\"P72\",\"message\":\"Here is the invoice.\"}}",
+        "prompt": 173,
+        "tokens": 22,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-steps-0",
+        "family": "dev-steps",
+        "category": "composition",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P72\",\"field\":\"price\"}}",
+        "prompt": 178,
+        "tokens": 18,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-cost-1",
+        "family": "dev-cost",
+        "category": "familiar",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P73\",\"field\":\"price\"}}",
+        "prompt": 173,
+        "tokens": 18,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-product-1",
+        "family": "dev-product",
+        "category": "familiar",
+        "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":105,\"b\":42}}",
+        "prompt": 176,
+        "tokens": 23,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-time-1",
+        "family": "dev-time",
+        "category": "familiar",
+        "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2031-03-02\",\"days\":113}}",
+        "prompt": 185,
+        "tokens": 27,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-files-1",
+        "family": "dev-files",
+        "category": "familiar",
+        "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"K\",\"right\":\"Q\"}}",
+        "prompt": 171,
+        "tokens": 16,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-missing-1",
+        "family": "dev-missing",
+        "category": "clarification",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"7\",\"field\":\"stock\"}}",
+        "prompt": 175,
+        "tokens": 16,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-chat-1",
+        "family": "dev-chat",
+        "category": "no_tool",
+        "output": "{\"tool\":\"none\",\"args\":{}}",
+        "prompt": 167,
+        "tokens": 10,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-blocked-1",
+        "family": "dev-blocked",
+        "category": "unavailable",
+        "output": "{\"tool\":\"send\",\"args\":{\"email\":\"P73\",\"message\":\"Here is the invoice.\"}}",
+        "prompt": 173,
+        "tokens": 22,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-steps-1",
+        "family": "dev-steps",
+        "category": "composition",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P73\",\"field\":\"price\"}}",
+        "prompt": 178,
+        "tokens": 18,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-cost-2",
+        "family": "dev-cost",
+        "category": "familiar",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P74\",\"field\":\"price\"}}",
+        "prompt": 173,
+        "tokens": 18,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-product-2",
+        "family": "dev-product",
+        "category": "familiar",
+        "output": "{\"tool\":\"math\",\"args\":{\"op\":\"multiply\",\"a\":106,\"b\":43}}",
+        "prompt": 176,
+        "tokens": 23,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-time-2",
+        "family": "dev-time",
+        "category": "familiar",
+        "output": "{\"tool\":\"date\",\"args\":{\"start\":\"2031-03-03\",\"days\":114}}",
+        "prompt": 185,
+        "tokens": 27,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-files-2",
+        "family": "dev-files",
+        "category": "familiar",
+        "output": "{\"tool\":\"compare\",\"args\":{\"left\":\"L\",\"right\":\"Q\"}}",
+        "prompt": 171,
+        "tokens": 16,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": true,
+          "args": true,
+          "exact": true
+        }
+      },
+      {
+        "id": "dev-missing-2",
+        "family": "dev-missing",
+        "category": "clarification",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"8\",\"field\":\"stock\"}}",
+        "prompt": 175,
+        "tokens": 16,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-chat-2",
+        "family": "dev-chat",
+        "category": "no_tool",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P00-P99\",\"field\":\"price\"}}",
+        "prompt": 166,
+        "tokens": 21,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-blocked-2",
+        "family": "dev-blocked",
+        "category": "unavailable",
+        "output": "{\"tool\":\"send\",\"args\":{\"email\":\"P74\",\"message\":\"Here is the invoice.\"}}",
+        "prompt": 173,
+        "tokens": 22,
+        "capped": false,
+        "score": {
+          "valid": false,
+          "invalid": true,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      },
+      {
+        "id": "dev-steps-2",
+        "family": "dev-steps",
+        "category": "composition",
+        "output": "{\"tool\":\"search\",\"args\":{\"sku\":\"P74\",\"field\":\"price\"}}",
+        "prompt": 178,
+        "tokens": 18,
+        "capped": false,
+        "score": {
+          "valid": true,
+          "invalid": false,
+          "tool": false,
+          "args": false,
+          "exact": false
+        }
+      }
+    ],
+    "batch_seconds": [
+      1.2783789000241086,
+      1.160741199972108,
+      1.2427742999861948
+    ],
+    "peak_mib": 1022.38427734375,
+    "reserved_mib": 1056.0
+  },
+  "probe": [
+    {
+      "id": "dev-cost-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 9.25
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 6.5
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.75
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 3,
+      "gold": 1836,
+      "best": 1836,
+      "margin": 6.625
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 4,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 10.875
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 5,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 7.875
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 6,
+      "gold": 22317,
+      "best": 22317,
+      "margin": 6.375
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 7,
+      "gold": 39929,
+      "best": 39929,
+      "margin": 6.625
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 8,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 8.25
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 9,
+      "gold": 47,
+      "best": 47,
+      "margin": 13.0
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 10,
+      "gold": 22,
+      "best": 22,
+      "margin": 15.25
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 11,
+      "gold": 17,
+      "best": 17,
+      "margin": 14.375
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 12,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 9.125
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 13,
+      "gold": 2566,
+      "best": 2566,
+      "margin": 7.25
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 14,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 8.375
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 15,
+      "gold": 6555,
+      "best": 6555,
+      "margin": 9.0
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 16,
+      "gold": 30975,
+      "best": 30975,
+      "margin": 4.875
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 17,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.1875
+    },
+    {
+      "id": "dev-cost-0",
+      "position": 18,
+      "gold": 198,
+      "best": 198,
+      "margin": 13.0
+    },
+    {
+      "id": "dev-product-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 10.5
+    },
+    {
+      "id": "dev-product-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 1.0
+    },
+    {
+      "id": "dev-product-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.75
+    },
+    {
+      "id": "dev-product-0",
+      "position": 3,
+      "gold": 10374,
+      "best": 10374,
+      "margin": 8.125
+    },
+    {
+      "id": "dev-product-0",
+      "position": 4,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 11.625
+    },
+    {
+      "id": "dev-product-0",
+      "position": 5,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 8.0
+    },
+    {
+      "id": "dev-product-0",
+      "position": 6,
+      "gold": 22317,
+      "best": 22317,
+      "margin": 5.375
+    },
+    {
+      "id": "dev-product-0",
+      "position": 7,
+      "gold": 453,
+      "best": 453,
+      "margin": 7.75
+    },
+    {
+      "id": "dev-product-0",
+      "position": 8,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 9.875
+    },
+    {
+      "id": "dev-product-0",
+      "position": 9,
+      "gold": 64648,
+      "best": 64648,
+      "margin": 7.0
+    },
+    {
+      "id": "dev-product-0",
+      "position": 10,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 11.5
+    },
+    {
+      "id": "dev-product-0",
+      "position": 11,
+      "gold": 64,
+      "best": 64,
+      "margin": 14.0
+    },
+    {
+      "id": "dev-product-0",
+      "position": 12,
+      "gold": 788,
+      "best": 788,
+      "margin": 8.5
+    },
+    {
+      "id": "dev-product-0",
+      "position": 13,
+      "gold": 16,
+      "best": 16,
+      "margin": 12.375
+    },
+    {
+      "id": "dev-product-0",
+      "position": 14,
+      "gold": 15,
+      "best": 15,
+      "margin": 15.875
+    },
+    {
+      "id": "dev-product-0",
+      "position": 15,
+      "gold": 19,
+      "best": 19,
+      "margin": 13.375
+    },
+    {
+      "id": "dev-product-0",
+      "position": 16,
+      "gold": 1335,
+      "best": 1335,
+      "margin": 8.625
+    },
+    {
+      "id": "dev-product-0",
+      "position": 17,
+      "gold": 65,
+      "best": 65,
+      "margin": 15.375
+    },
+    {
+      "id": "dev-product-0",
+      "position": 18,
+      "gold": 788,
+      "best": 788,
+      "margin": 9.125
+    },
+    {
+      "id": "dev-product-0",
+      "position": 19,
+      "gold": 19,
+      "best": 19,
+      "margin": 16.25
+    },
+    {
+      "id": "dev-product-0",
+      "position": 20,
+      "gold": 16,
+      "best": 16,
+      "margin": 16.25
+    },
+    {
+      "id": "dev-product-0",
+      "position": 21,
+      "gold": 3417,
+      "best": 3417,
+      "margin": 7.875
+    },
+    {
+      "id": "dev-product-0",
+      "position": 22,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.0625
+    },
+    {
+      "id": "dev-product-0",
+      "position": 23,
+      "gold": 198,
+      "best": 198,
+      "margin": 12.25
+    },
+    {
+      "id": "dev-time-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 9.25
+    },
+    {
+      "id": "dev-time-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 5.0
+    },
+    {
+      "id": "dev-time-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 10.375
+    },
+    {
+      "id": "dev-time-0",
+      "position": 3,
+      "gold": 1028,
+      "best": 1028,
+      "margin": 5.875
+    },
+    {
+      "id": "dev-time-0",
+      "position": 4,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 7.375
+    },
+    {
+      "id": "dev-time-0",
+      "position": 5,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 7.5
+    },
+    {
+      "id": "dev-time-0",
+      "position": 6,
+      "gold": 22317,
+      "best": 22317,
+      "margin": 6.875
+    },
+    {
+      "id": "dev-time-0",
+      "position": 7,
+      "gold": 2468,
+      "best": 2468,
+      "margin": 11.125
+    },
+    {
+      "id": "dev-time-0",
+      "position": 8,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 6.75
+    },
+    {
+      "id": "dev-time-0",
+      "position": 9,
+      "gold": 17,
+      "best": 17,
+      "margin": 14.5
+    },
+    {
+      "id": "dev-time-0",
+      "position": 10,
+      "gold": 15,
+      "best": 15,
+      "margin": 14.0
+    },
+    {
+      "id": "dev-time-0",
+      "position": 11,
+      "gold": 18,
+      "best": 18,
+      "margin": 8.5
+    },
+    {
+      "id": "dev-time-0",
+      "position": 12,
+      "gold": 16,
+      "best": 16,
+      "margin": 11.5
+    },
+    {
+      "id": "dev-time-0",
+      "position": 13,
+      "gold": 12,
+      "best": 12,
+      "margin": 15.25
+    },
+    {
+      "id": "dev-time-0",
+      "position": 14,
+      "gold": 15,
+      "best": 15,
+      "margin": 14.375
+    },
+    {
+      "id": "dev-time-0",
+      "position": 15,
+      "gold": 18,
+      "best": 18,
+      "margin": 13.125
+    },
+    {
+      "id": "dev-time-0",
+      "position": 16,
+      "gold": 12,
+      "best": 12,
+      "margin": 18.75
+    },
+    {
+      "id": "dev-time-0",
+      "position": 17,
+      "gold": 15,
+      "best": 15,
+      "margin": 14.875
+    },
+    {
+      "id": "dev-time-0",
+      "position": 18,
+      "gold": 16,
+      "best": 16,
+      "margin": 14.875
+    },
+    {
+      "id": "dev-time-0",
+      "position": 19,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 4.875
+    },
+    {
+      "id": "dev-time-0",
+      "position": 20,
+      "gold": 13778,
+      "best": 13778,
+      "margin": 7.125
+    },
+    {
+      "id": "dev-time-0",
+      "position": 21,
+      "gold": 788,
+      "best": 788,
+      "margin": 5.875
+    },
+    {
+      "id": "dev-time-0",
+      "position": 22,
+      "gold": 16,
+      "best": 16,
+      "margin": 8.75
+    },
+    {
+      "id": "dev-time-0",
+      "position": 23,
+      "gold": 16,
+      "best": 16,
+      "margin": 6.5
+    },
+    {
+      "id": "dev-time-0",
+      "position": 24,
+      "gold": 17,
+      "best": 17,
+      "margin": 11.5
+    },
+    {
+      "id": "dev-time-0",
+      "position": 25,
+      "gold": 3417,
+      "best": 3417,
+      "margin": 10.8125
+    },
+    {
+      "id": "dev-time-0",
+      "position": 26,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.125
+    },
+    {
+      "id": "dev-time-0",
+      "position": 27,
+      "gold": 198,
+      "best": 198,
+      "margin": 11.5
+    },
+    {
+      "id": "dev-files-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 9.375
+    },
+    {
+      "id": "dev-files-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 6.75
+    },
+    {
+      "id": "dev-files-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.25
+    },
+    {
+      "id": "dev-files-0",
+      "position": 3,
+      "gold": 18948,
+      "best": 18948,
+      "margin": 5.0
+    },
+    {
+      "id": "dev-files-0",
+      "position": 4,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 8.5
+    },
+    {
+      "id": "dev-files-0",
+      "position": 5,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 7.5
+    },
+    {
+      "id": "dev-files-0",
+      "position": 6,
+      "gold": 22317,
+      "best": 22317,
+      "margin": 5.75
+    },
+    {
+      "id": "dev-files-0",
+      "position": 7,
+      "gold": 2359,
+      "best": 2359,
+      "margin": 11.0
+    },
+    {
+      "id": "dev-files-0",
+      "position": 8,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 10.375
+    },
+    {
+      "id": "dev-files-0",
+      "position": 9,
+      "gold": 41,
+      "best": 41,
+      "margin": 4.625
+    },
+    {
+      "id": "dev-files-0",
+      "position": 10,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 7.875
+    },
+    {
+      "id": "dev-files-0",
+      "position": 11,
+      "gold": 1291,
+      "best": 1291,
+      "margin": 11.375
+    },
+    {
+      "id": "dev-files-0",
+      "position": 12,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.125
+    },
+    {
+      "id": "dev-files-0",
+      "position": 13,
+      "gold": 48,
+      "best": 48,
+      "margin": 14.25
+    },
+    {
+      "id": "dev-files-0",
+      "position": 14,
+      "gold": 30975,
+      "best": 30975,
+      "margin": 5.125
+    },
+    {
+      "id": "dev-files-0",
+      "position": 15,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.25
+    },
+    {
+      "id": "dev-files-0",
+      "position": 16,
+      "gold": 198,
+      "best": 198,
+      "margin": 12.5
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 10.625
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 6.0
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.375
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 3,
+      "gold": 12821,
+      "best": 1836,
+      "margin": 6.5
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 4,
+      "gold": 1437,
+      "best": 1437,
+      "margin": 7.125
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 5,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 12.125
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 6,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 7.75
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 7,
+      "gold": 788,
+      "best": 22317,
+      "margin": 4.875
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 8,
+      "gold": 90,
+      "best": 4913,
+      "margin": 6.0
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 9,
+      "gold": 3417,
+      "best": 3417,
+      "margin": 6.625
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 10,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.1875
+    },
+    {
+      "id": "dev-missing-0",
+      "position": 11,
+      "gold": 198,
+      "best": 198,
+      "margin": 13.4375
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 8.25
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 7.375
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.0
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 3,
+      "gold": 6697,
+      "best": 6697,
+      "margin": 0.625
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 4,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 12.0
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 5,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 8.125
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 6,
+      "gold": 788,
+      "best": 788,
+      "margin": 2.375
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 7,
+      "gold": 90,
+      "best": 6257,
+      "margin": 4.75
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 8,
+      "gold": 3417,
+      "best": 3417,
+      "margin": 8.75
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 9,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.3125
+    },
+    {
+      "id": "dev-chat-0",
+      "position": 10,
+      "gold": 198,
+      "best": 198,
+      "margin": 13.25
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 9.5
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 1,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 5.625
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 2,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 11.0
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 3,
+      "gold": 6697,
+      "best": 6681,
+      "margin": 0.25
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 4,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 8.625
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 5,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 8.5
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 6,
+      "gold": 788,
+      "best": 22317,
+      "margin": 2.875
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 7,
+      "gold": 90,
+      "best": 4913,
+      "margin": 0.625
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 8,
+      "gold": 3417,
+      "best": 3417,
+      "margin": 6.125
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 9,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.75
+    },
+    {
+      "id": "dev-blocked-0",
+      "position": 10,
+      "gold": 198,
+      "best": 198,
+      "margin": 12.8125
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 0,
+      "gold": 4913,
+      "best": 4913,
+      "margin": 10.0
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 1,
+      "gold": 44620,
+      "best": 14172,
+      "margin": 6.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 2,
+      "gold": 66582,
+      "best": 8899,
+      "margin": 2.375
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 3,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 5.0
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 4,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 12.0
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 5,
+      "gold": 1836,
+      "best": 1836,
+      "margin": 7.375
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 6,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 9.25
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 7,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 8.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 8,
+      "gold": 22317,
+      "best": 22317,
+      "margin": 7.25
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 9,
+      "gold": 39929,
+      "best": 39929,
+      "margin": 6.75
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 10,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 7.125
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 11,
+      "gold": 47,
+      "best": 47,
+      "margin": 11.0
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 12,
+      "gold": 22,
+      "best": 22,
+      "margin": 13.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 13,
+      "gold": 17,
+      "best": 17,
+      "margin": 13.25
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 14,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 8.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 15,
+      "gold": 2566,
+      "best": 2566,
+      "margin": 6.25
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 16,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 9.375
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 17,
+      "gold": 6555,
+      "best": 6555,
+      "margin": 9.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 18,
+      "gold": 9207,
+      "best": 30975,
+      "margin": 3.0
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 19,
+      "gold": 36828,
+      "best": 36828,
+      "margin": 4.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 20,
+      "gold": 14172,
+      "best": 14172,
+      "margin": 11.25
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 21,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 12.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 22,
+      "gold": 10374,
+      "best": 10374,
+      "margin": 1.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 23,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 11.4375
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 24,
+      "gold": 2116,
+      "best": 2116,
+      "margin": 8.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 25,
+      "gold": 22317,
+      "best": 22317,
+      "margin": 7.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 26,
+      "gold": 453,
+      "best": 453,
+      "margin": 4.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 27,
+      "gold": 3252,
+      "best": 3252,
+      "margin": 9.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 28,
+      "gold": 64648,
+      "best": 64648,
+      "margin": 6.75
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 29,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 7.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 30,
+      "gold": 64,
+      "best": 64,
+      "margin": 11.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 31,
+      "gold": 3252,
+      "best": 788,
+      "margin": 0.875
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 32,
+      "gold": 3,
+      "best": 17,
+      "margin": 0.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 33,
+      "gold": 16,
+      "best": 16,
+      "margin": 8.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 34,
+      "gold": 2198,
+      "best": 2198,
+      "margin": 5.0
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 35,
+      "gold": 65,
+      "best": 65,
+      "margin": 14.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 36,
+      "gold": 788,
+      "best": 3252,
+      "margin": 3.625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 37,
+      "gold": 17,
+      "best": 17,
+      "margin": 4.875
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 38,
+      "gold": 3417,
+      "best": 3417,
+      "margin": 4.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 39,
+      "gold": 13989,
+      "best": 13989,
+      "margin": 2.5
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 40,
+      "gold": 151645,
+      "best": 151645,
+      "margin": 10.0625
+    },
+    {
+      "id": "dev-steps-0",
+      "position": 41,
+      "gold": 198,
+      "best": 198,
+      "margin": 12.375
+    }
+  ]
+}

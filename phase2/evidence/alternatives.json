@@ -1,0 +1,198 @@
+{
+  "hash": "528a4326a9930a57f879842690cb910ddad884353ca86663e2d42d7af210c9c0",
+  "overlap": {
+    "exact": 0,
+    "peak": 0.21428571428571427,
+    "near": 0
+  },
+  "rows": [
+    {
+      "id": "choice-lookup-0",
+      "family": "choice-lookup",
+      "query": "Pick exactly one task for this demo: retrieve the hub of P91 OR compare files M and S. Either is acceptable.",
+      "answers": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P91",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "M",
+            "right": "S"
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-compute-0",
+      "family": "choice-compute",
+      "query": "Choose just one: calculate 811 minus 311 or find the date 19 days after 2045-06-22. Either tool is fine.",
+      "answers": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 811,
+            "b": 311
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2045-06-22",
+            "days": 19
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-lookup-1",
+      "family": "choice-lookup",
+      "query": "Pick exactly one task for this demo: retrieve the hub of P92 OR compare files N and S. Either is acceptable.",
+      "answers": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P92",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "N",
+            "right": "S"
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-compute-1",
+      "family": "choice-compute",
+      "query": "Choose just one: calculate 812 minus 311 or find the date 19 days after 2045-06-23. Either tool is fine.",
+      "answers": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 812,
+            "b": 311
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2045-06-23",
+            "days": 19
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-lookup-2",
+      "family": "choice-lookup",
+      "query": "Pick exactly one task for this demo: retrieve the hub of P93 OR compare files O and S. Either is acceptable.",
+      "answers": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P93",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "O",
+            "right": "S"
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-compute-2",
+      "family": "choice-compute",
+      "query": "Choose just one: calculate 813 minus 311 or find the date 19 days after 2045-06-24. Either tool is fine.",
+      "answers": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 813,
+            "b": 311
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2045-06-24",
+            "days": 19
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-lookup-3",
+      "family": "choice-lookup",
+      "query": "Pick exactly one task for this demo: retrieve the hub of P94 OR compare files P and S. Either is acceptable.",
+      "answers": [
+        {
+          "tool": "search",
+          "args": {
+            "sku": "P94",
+            "field": "hub"
+          }
+        },
+        {
+          "tool": "compare",
+          "args": {
+            "left": "P",
+            "right": "S"
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    },
+    {
+      "id": "choice-compute-3",
+      "family": "choice-compute",
+      "query": "Choose just one: calculate 814 minus 311 or find the date 19 days after 2045-06-25. Either tool is fine.",
+      "answers": [
+        {
+          "tool": "math",
+          "args": {
+            "op": "subtract",
+            "a": 814,
+            "b": 311
+          }
+        },
+        {
+          "tool": "date",
+          "args": {
+            "start": "2045-06-25",
+            "days": 19
+          }
+        }
+      ],
+      "category": "either_tool",
+      "extra": ""
+    }
+  ]
+}

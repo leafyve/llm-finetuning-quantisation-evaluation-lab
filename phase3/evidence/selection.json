@@ -1,0 +1,29 @@
+{
+  "protocol": "c147269d425c78c5af5863d2473059fa661da1be841c86d62d3bbfb1e8e4a826",
+  "configs": {
+    "early-207": {
+      "name": "planner-207",
+      "folder": "checkpoint-24",
+      "mode": "plan",
+      "sha": "8d3fa8ab2eca6cd9fcf60fe1a62c06b77673426b0c12f527926dc6438ce0b2e9"
+    },
+    "matched-207": {
+      "name": "planner-207",
+      "folder": "adapter",
+      "mode": "examples",
+      "sha": "e4c9c55050beef26b3b92f4c0a4d6a39cc74a2d82f53ad565bc21c3c36b82d2a"
+    },
+    "early-901": {
+      "name": "planner-901",
+      "folder": "checkpoint-48",
+      "mode": "plan",
+      "sha": "99b64968ba66def250bcdcc21b1318ac4505f6b65bb754a3ac2f73ba0e2c3bfd"
+    },
+    "matched-901": {
+      "name": "planner-901",
+      "folder": "adapter",
+      "mode": "examples",
+      "sha": "fda2ed69e7eb4bdbe9098e045183c03fcec71e6ea3db833666570ac0c751b59d"
+    }
+  }
+}

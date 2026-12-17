@@ -1,0 +1,973 @@
+{
+  "engine": {
+    "tools.py": "eef882031a1664c14382a99a8db15863bbe7448822f76e9810c614fd466c116c",
+    "contracts.py": "973bd88cd9f62e9cf3d6af949434323587940c41bb1a52faf935edbd37b39e26",
+    "fixtures.json": "930a922984c5c4ad899ff133a41d85d39b37437abd1df39fdbd013412f719ec7",
+    "bm25.py": "5042c6ff001c79106ce4597ffb55c9df325888be6f57ab22574adcaf2049a7c8"
+  },
+  "plans": "a19c882d146a0c794a4d2c764c24c88cb5d522232ed6688bddefe84c8872a171",
+  "rows": [
+    {
+      "id": "replenish-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P40",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P40:price",
+              "value": "32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delay-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 108,
+              "b": 41
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:108:41",
+              "value": "149"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pickup-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-21",
+              "days": 41
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-21:41",
+              "value": "2053-01-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stock-window-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-21",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-21:1",
+              "value": "2052-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P40",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P40:price",
+              "value": "32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2023-01-01",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2023-01-01:1",
+              "value": "2023-01-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "same-item-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "subtract",
+              "a": 108,
+              "b": 41
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:subtract:108:41",
+              "value": "67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2012-12-21",
+              "days": 41
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2012-12-21:41",
+              "value": "2013-01-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-21",
+              "days": 108
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-21:108",
+              "value": "2053-04-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-0",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 10,
+              "b": 41
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:10:41",
+              "value": "51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bundle-0",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "replenish-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P20",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P20:price",
+              "value": "25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delay-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 109,
+              "b": 42
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:109:42",
+              "value": "151"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pickup-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-22",
+              "days": 42
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-22:42",
+              "value": "2053-02-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stock-window-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-22",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-22:1",
+              "value": "2052-12-23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P20",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P20:price",
+              "value": "25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2023-01-01",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2023-01-01:1",
+              "value": "2023-01-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "same-item-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "subtract",
+              "a": 109,
+              "b": 42
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:subtract:109:42",
+              "value": "67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2012-12-22",
+              "days": 42
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2012-12-22:42",
+              "value": "2013-02-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-22",
+              "days": 109
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-22:109",
+              "value": "2053-04-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-1",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 1,
+              "b": 42
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:1:42",
+              "value": "43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bundle-1",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "replenish-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P10",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P10:price",
+              "value": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delay-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 110,
+              "b": 43
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:110:43",
+              "value": "153"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pickup-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-23",
+              "days": 43
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-23:43",
+              "value": "2053-02-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stock-window-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-23",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-23:1",
+              "value": "2052-12-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P10",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P10:price",
+              "value": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2023-01-01",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2023-01-01:1",
+              "value": "2023-01-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "same-item-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "subtract",
+              "a": 110,
+              "b": 43
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:subtract:110:43",
+              "value": "67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2012-12-23",
+              "days": 43
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2012-12-23:43",
+              "value": "2013-02-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "single-date-2",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-23",
+              "days": 110
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-23:110",
+              "value": "2053-04-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bundle-2",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "replenish-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "invoice-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P30",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P30:price",
+              "value": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delay-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "add",
+              "a": 111,
+              "b": 44
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:add:111:44",
+              "value": "155"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pickup-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-24",
+              "days": 44
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-24:44",
+              "value": "2053-02-06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stock-window-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-24",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-24:1",
+              "value": "2052-12-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-window-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "search",
+            "args": {
+              "sku": "P30",
+              "field": "price"
+            }
+          },
+          "evidence": [
+            {
+              "id": "sku:P30:price",
+              "value": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2023-01-01",
+              "days": 1
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2023-01-01:1",
+              "value": "2023-01-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "same-item-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "two-dates-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bill-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "math",
+            "args": {
+              "op": "subtract",
+              "a": 111,
+              "b": 44
+            }
+          },
+          "evidence": [
+            {
+              "id": "math:subtract:111:44",
+              "value": "67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2012-12-24",
+              "days": 44
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2012-12-24:44",
+              "value": "2013-02-06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "compare",
+            "args": {
+              "left": "D",
+              "right": "F"
+            }
+          },
+          "evidence": [
+            {
+              "id": "diff:D:F",
+              "value": "cap"
+            },
+            {
+              "id": "diff:D:F",
+              "value": "owner"
+            },
+            {
+              "id": "diff:D:F",
+              "value": "region"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-date-3",
+      "error": null,
+      "trace": [
+        {
+          "call": {
+            "tool": "date",
+            "args": {
+              "start": "2052-12-24",
+              "days": 111
+            }
+          },
+          "evidence": [
+            {
+              "id": "date:2052-12-24:111",
+              "value": "2053-04-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-math-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "cascade-3",
+      "error": "schema",
+      "trace": []
+    },
+    {
+      "id": "bundle-3",
+      "error": "schema",
+      "trace": []
+    }
+  ]
+}
